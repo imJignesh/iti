@@ -102,6 +102,7 @@ export const trainersData = {
     { name: "FREEZY", img: "/images/team/freezy.webp", subtitle: "Biology, Chemistry", experience: "4+ YEARS", color: "green" },
     { name: "AASHIMA", img: "/images/team/aashima.webp", subtitle: "Spanish", experience: "5+ YEARS", color: "blue" },
     { name: "ANUJA", img: "/images/team/Anuja.webp", subtitle: "English & French", experience: "10+ YEARS", color: "green" },
+    { name: "BUSHRA", img: "/images/team/bushra-tutor.webp", subtitle: "Economics & Business", experience: "5+ YEARS", color: "green" },
     { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Chemistry, Physics, Biology", experience: "9+ YEARS", color: "blue" },
     { name: "DEEPAK", img: "/images/team/deepak.webp", subtitle: "Physics & Maths", experience: "13+ YEARS", color: "green" },
   ],
@@ -303,7 +304,7 @@ export const trainersData = {
   ],
 };
 
-const tutorsToShowLast = ["MASAB", "ABDUL", "KRITIKA", "DR. HAYA"];
+const tutorsToShowLast = ["MASAB", "ABDUL", "DR. HAYA"]; // tutors without a photo
 
 export const moveSelectedTutorsToEnd = (tutors) => {
   const regularTutors = tutors.filter(({ name }) => !tutorsToShowLast.includes(name));

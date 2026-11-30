@@ -5,7 +5,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-const tutorsToShowLast = ["MASAB", "ABDUL", "KRITIKA", "DR. HAYA"];
+const tutorsToShowLast = ["MASAB", "ABDUL", "DR. HAYA"]; // tutors without a photo
 
 export default function Trainers({ trainers, title, subHeading = "OUR TUTORS" }) {
   const [showAll, setShowAll] = useState(false);
