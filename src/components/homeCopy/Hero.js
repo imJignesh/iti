@@ -34,7 +34,7 @@ const Hero = () => {
                     <div className="container">
                         <div className="row heroMain">
                             <div className="col-12 col-lg-7 col-xl-7 pe-lg-5 heroLeft">
-                                <p className="heroEyebrow">Improve Your Grades Today</p>
+                                <p className="homeEyebrow">Improve Your Grades Today</p>
 
                                 <h1 className="heroTitle">
                                     Tuition Centres in Dubai for <span className="highlight">IGCSE, <span style={{ whiteSpace: "nowrap" }}>A-Level</span>, IB &amp; AP</span>
@@ -227,26 +227,9 @@ const Hero = () => {
                     opacity: 1;
                 }
 
-                .heroEyebrow {
-                    margin: 0 0 14px;
-                    font-size: 1.05rem;
-                    font-weight: 700;
-                    letter-spacing: 0.18em;
-                    line-height: 1.4;
-                    text-transform: uppercase;
-                    color: #078f7c;
-                }
-
                 @media (max-width: 575px) {
                     .hero {
                         background-size: 100%;
-                    }
-
-                    .heroEyebrow {
-                        margin: 14px auto 0;
-                        font-size: 0.8rem;
-                        letter-spacing: 0.14em;
-                        text-align: center;
                     }
                 }
 
@@ -267,9 +250,6 @@ const Hero = () => {
                     .heroLeft .heroParagraph {
                         font-size: 1.3vw;
                     }
-                }
-
-                @media (max-width: 1280px) {
                 }
 
                 @media (max-width: 1024px) {
@@ -302,10 +282,6 @@ const Hero = () => {
                     }
 
                     .heroLeft :global(div) {
-                        text-align: center;
-                    }
-
-                    .heroEyebrow {
                         text-align: center;
                     }
 

@@ -414,13 +414,17 @@ option {
 }
 
 .homeCopy .SubHeading,
-.homeCopy .heroEyebrow,
-.homeCopy [class*="eyebrow"] {
+.homeCopy .homeEyebrow {
   font-size: 1.05rem !important;
   font-weight: 700 !important;
   letter-spacing: 0.18em !important;
   line-height: 1.4 !important;
   text-transform: uppercase;
+}
+
+.homeCopy .homeEyebrow {
+  margin: 0 0 14px;
+  color: #078f7c;
 }
 
 .homeCopy .SubHeading {
@@ -457,11 +461,22 @@ option {
   }
 
   .homeCopy .SubHeading,
-  .homeCopy .heroEyebrow,
-  .homeCopy [class*="eyebrow"] {
+  .homeCopy .homeEyebrow {
     font-size: 0.8rem !important;
     letter-spacing: 0.14em !important;
     white-space: normal;
+  }
+}
+
+@media (max-width: 991px) {
+  .homeCopy .heroLeft .homeEyebrow {
+    text-align: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .homeCopy .heroLeft .homeEyebrow {
+    margin: 14px auto 0;
   }
 }
 

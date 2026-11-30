@@ -13,23 +13,6 @@
   padding-bottom: 30px;
 }
 
-.eyebrow {
-  margin: 0 0 14px;
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  line-height: 1.4;
-  text-transform: uppercase;
-  color: #078f7c;
-}
-
-@media (max-width: 575px) {
-  .eyebrow {
-    font-size: 0.8rem;
-    letter-spacing: 0.14em;
-  }
-}
-
 /* Local Class: .courseTitle */
 .courseHeadings .courseTitle {
   font-size: 2rem;

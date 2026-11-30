@@ -78,8 +78,7 @@ const Course = () => {
                         className="fade-in-section"
                         style={{ "--reveal-delay": "0.1s" }}
                     >
-                        {/* Same eyebrow style as the hero */}
-                        <div className={styles.eyebrow}>Tutoring Programs</div>
+                                                <div className="homeEyebrow">Tutoring Programs</div>
                     </div>
                     <div
                         data-scroll
