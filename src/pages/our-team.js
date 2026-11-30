@@ -84,9 +84,9 @@ const trainersData = [
     {
         name: "KRITIKA",
         experience: "3+ Years",
-        image: "/images/team/kritika-placeholder.png",
-        width: 470,
-        height: 581,
+        image: "/images/team/kritika-tutor-card.webp",
+        width: 409,
+        height: 504,
         description: "Kritika, with 3 years of teaching experience, is a passionate Mathematics educator holding a Bachelor’s in Physics (Honours) from Punjab University & a Bachelor of Education. She strives to make math engaging & empowering, connecting concepts to real-world applications through her physics background. Known for creating a supportive & motivating learning environment, Kritika encourages curiosity, confidence, & critical thinking. Outside the classroom, she enjoys stargazing & exploring innovative teaching methods to inspire a lifelong love for learning.",
     },
     {
