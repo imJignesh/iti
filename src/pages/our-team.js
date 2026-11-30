@@ -44,7 +44,7 @@ const trainersData = [
     {
         name: "ASHWANI",
         experience: "7+ Years",
-        image: "/images/team/ashwani-team.webp",
+        image: "/images/team/ashwani-team-v2.webp",
         width: 470,
         height: 581,
         description: "Ashwani, with 7 years of teaching experience, is a Mathematics educator holding an M.Ed degree. Initially skeptical about teaching, he discovered a true passion for guiding students and uncovering their hidden skills. Rather than simply delivering knowledge, he believes in working alongside students to solve problems, encouraging critical and logical thinking. For Ashwani, teaching is a lifelong journey that keeps him young, as he continues to learn and grow with his students.",
@@ -68,7 +68,7 @@ const trainersData = [
     {
         name: "HARSHA",
         experience: "10+ Years",
-        image: "/images/team/harsha-team.webp",
+        image: "/images/team/harsha-team-v2.webp",
         width: 470,
         height: 581,
         description: "Harsha, with over 10 years of teaching experience, is an Economics & Business Studies educator holding an M.Com, B.Com, B.Ed, & a Postgraduate Diploma in Banking Operations. She guides students from Year 10 to Year 13, guiding them toward top results while building real-world understanding. Known for her interactive, practical lessons enriched with discussions & problem-solving, Harsha connects classroom theory to real-life decisions. Her goal is to inspire curiosity, confidence, & skills that students carry well beyond school.",
@@ -124,7 +124,7 @@ const trainersData = [
     {
         name: "ANUJA",
         experience: "10+ Years",
-        image: "/images/team/Anuja-team.webp",
+        image: "/images/team/Anuja-team-v2.webp",
         width: 409,
         height: 504,
         description: "Ms. Anuja Agrawal brings over 10 years of rich teaching experience, specializing in English and French. With a BA in Psychology & Education, an MSc in Advanced Integrated Communications, & a PGDM in Business Management & Design Thinking, she blends academic depth with practical insights. Certified in Neuro-Linguistic Programming & Emotional Intelligence, she fosters impactful learning experiences. A passionate linguist with B2 French (Alliance Française) & A2 Spanish, Ms. Anuja also finds joy in traveling & exploring diverse cultures.",
@@ -140,7 +140,7 @@ const trainersData = [
     {
         name: "DEEPAK",
         experience: "13+ Years",
-        image: "/images/team/deepak-team.webp",
+        image: "/images/team/deepak-team-v2.webp",
         width: 470,
         height: 581,
         description: "Deepak Irukullawar has 13 years of experience teaching Physics & Mathematics for IB, A Levels, & IGCSE. With a Master’s in Structural Engineering & Construction and certifications in Child Protection & Safeguarding and Dealing with People of Determination, he ensures a safe & supportive learning environment. Passionate about research & industry collaboration, he brings real-world applications into his teaching, helping students connect theory with practice for stronger academic mastery.",
