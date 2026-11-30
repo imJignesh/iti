@@ -388,3 +388,79 @@ option {
     padding-top: 100px !important;
   }
 }
+
+/* Homepage only: one text colour and size for body copy, one eyebrow style */
+.homeCopy .heroParagraph,
+.homeCopy .heroParagraph b,
+.homeCopy [class*="courseHeadings"] p,
+.homeCopy [class*="aboutDesc"],
+.homeCopy [class*="testHeadings"] p,
+.homeCopy .galleryHeader p,
+.homeCopy [class*="testimonialText"],
+.homeCopy .border-bottom div,
+.homeCopy .blogCardDesc {
+  color: var(--blue-color) !important;
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+.homeCopy [class*="courseHeadings"] p {
+  opacity: 1 !important;
+}
+
+.homeCopy .border-bottom h3 {
+  color: var(--blue-color) !important;
+}
+
+.homeCopy .SubHeading,
+.homeCopy .heroEyebrow,
+.homeCopy [class*="eyebrow"] {
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  line-height: 1.4 !important;
+  text-transform: uppercase;
+}
+
+.homeCopy .SubHeading {
+  padding: 0 !important;
+  margin-bottom: 14px;
+  background: none !important;
+  color: #078f7c !important;
+  -webkit-text-fill-color: #078f7c !important;
+}
+
+.homeCopy .SubHeading::before,
+.homeCopy .SubHeading::after {
+  display: none !important;
+}
+
+/* eyebrows that sit on the dark blue sections */
+.homeCopy [class*="subjectLeft"] .SubHeading,
+.homeCopy .usp-left .SubHeading {
+  color: #9fe3d3 !important;
+  -webkit-text-fill-color: #9fe3d3 !important;
+}
+
+@media (max-width: 575px) {
+  .homeCopy .heroParagraph,
+  .homeCopy .heroParagraph b,
+  .homeCopy [class*="courseHeadings"] p,
+  .homeCopy [class*="aboutDesc"],
+  .homeCopy [class*="testHeadings"] p,
+  .homeCopy .galleryHeader p,
+  .homeCopy [class*="testimonialText"],
+  .homeCopy .border-bottom div,
+  .homeCopy .blogCardDesc {
+    font-size: 14px !important;
+  }
+
+  .homeCopy .SubHeading,
+  .homeCopy .heroEyebrow,
+  .homeCopy [class*="eyebrow"] {
+    font-size: 0.8rem !important;
+    letter-spacing: 0.14em !important;
+    white-space: normal;
+  }
+}
