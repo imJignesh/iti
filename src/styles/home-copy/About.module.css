@@ -443,3 +443,22 @@ a.aboutBtn {
     font-size: 18px;
   }
 }
+/* "12+ YEARS" card: keep the number on one line and the longer label compact */
+.statCardYears .statBig {
+  white-space: nowrap;
+}
+
+.statCardYears .statSmall {
+  max-width: 18ch;
+}
+
+@media (max-width: 575px) {
+  .statCardYears .statBig {
+    font-size: 1.1rem;
+  }
+
+  .statCardYears .statSmall {
+    font-size: 0.62rem;
+    line-height: 1.35;
+  }
+}

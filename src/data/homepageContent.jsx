@@ -41,7 +41,7 @@ const faqEntries = [
   },
   {
     question: "What results can I expect from Ignite?",
-    answer: "Every student is different, so we cannot promise exact grades. What we can share is our record. We have taught 2300+ students from the UAE, 89% of our students were accepted to top universities and our Google rating is 4.9. Many students tell us that their marks and confidence went up after joining. You can read their words in the reviews above.",
+    answer: "Every student is different, so we cannot promise exact grades. What we can share is our record. We have taught 2600+ students from the UAE, 89% of our students were accepted to top universities and our Google rating is 4.9. Many students tell us that their marks and confidence went up after joining. You can read their words in the reviews above.",
   },
 ];
 

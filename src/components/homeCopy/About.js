@@ -7,7 +7,7 @@ import styles from '@/styles/home-copy/About.module.css';
 const About = () => {
   const [studentCount, setStudentCount] = useState(0);
   const [acceptanceRate, setAcceptanceRate] = useState(0);
-  const targetStudents = 2300;
+  const targetStudents = 2600;
   const targetRate = 89;
   const duration = 2000;
   const steps = 50;
@@ -114,9 +114,9 @@ const About = () => {
                 className={`${styles.statCard} ${styles.statCardYears}`}
               >
                 {/*  Apply local module classes */}
-                <div className={styles.statBig}>10 YEARS</div>
+                <div className={styles.statBig}>12+ YEARS</div>
                 <div className={styles.statSmall}>
-                  OF TUTORING EXPERIENCE
+                  OF EXPERIENCE TEACHING INTERNATIONAL CURRICULUMS
                 </div>
               </div>
               <div
@@ -160,7 +160,7 @@ const About = () => {
               </div>
             </div>
 
-            <h3
+            <h2
               data-scroll
               data-scroll-class="is-inview"
 
@@ -168,7 +168,7 @@ const About = () => {
               style={{ "--reveal-delay": "0.2s" }}
             >
               A Trusted Tutoring Centre in Dubai for Exam <span className="aboutHighlight">Success</span>
-            </h3>
+            </h2>
 
             <p
               data-scroll
@@ -177,7 +177,7 @@ const About = () => {
               className={`fade-in-section ${styles.aboutDesc}`}
               style={{ "--reveal-delay": "0.2s" }}
             >
-              At Ignite, we believe every student can do well with the right help. For 10 years, we have run one of the trusted tutoring centres in Dubai, helping students understand their subjects and feel confident in exams. Our tutors use simple, clear teaching methods that bring out each student’s best, both in class and at home. If you are comparing the best coaching institute in Dubai for your child, we suggest you start with a free demo class and judge the teaching for yourself.
+              At Ignite, we believe every student can do well with the right help. For over 12 years, we have run one of the trusted tutoring centres in Dubai, helping students understand their subjects and feel confident in exams. Our tutors use simple, clear teaching methods that bring out each student’s best, both in class and at home. If you are comparing the best coaching institute in Dubai for your child, we suggest you start with a free demo class and judge the teaching for yourself.
             </p>
 
             <div
@@ -192,7 +192,7 @@ const About = () => {
                 {/*  Apply local module class */}
                 <div className={styles.aboutStatBlock}>
                   {/*  Apply local module classes */}
-                  <div className={styles.aboutStatBig}>2300+</div>
+                  <div className={styles.aboutStatBig}>2600+</div>
                   <div className={styles.aboutStatLabel}>
                     HAPPY STUDENTS FROM THE UAE
                   </div>

@@ -36,7 +36,7 @@ export const getMarqueeData = (key) => {
     homeCopy: {
       items: [
         "4.9★ GOOGLE RATING",
-        "10+ YEARS OF TUTORING EXPERIENCE",
+        "12+ YEARS OF TUTORING EXPERIENCE",
         "IB, IGCSE, A-LEVEL, AP & ACT",
         "CENTRES AT SHEIKH ZAYED ROAD & JLT",
         "ONLINE & IN-PERSON CLASSES",
