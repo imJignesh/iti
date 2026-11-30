@@ -16,8 +16,9 @@ const testData = [
     img: "/images/test-section1.webp",
     label: "AMERICAN COLLEGE TESTING",
     details: ["Online & In-Person"],
-    btn: "VIEW COURSES",
-    link: "/act-tutors-in-dubai/",
+    text: "One-to-one and group ACT preparation covering Maths, English and Science, with practice questions, mock exams and expert feedback.",
+    btn: "ACT tutors in Dubai",
+    link: "/act-tutors-in-dubai",
   },
   {
     number: "02.",
@@ -25,8 +26,9 @@ const testData = [
     img: "/images/test-section2.webp",
     label: "ADVANCED PLACEMENTS",
     details: ["Online & In-Person"],
-    btn: "VIEW COURSES",
-    link: "/advanced-placements-tutors-in-dubai/",
+    text: "Full AP syllabus coverage in weekly group classes from August to May, with in-house study resources and regular mock exams.",
+    btn: "AP tutors in Dubai",
+    link: "/advanced-placements-tutors-in-dubai",
   },
   {
     number: "03.",
@@ -34,8 +36,9 @@ const testData = [
     img: "/images/test-section3.webp",
     label: "UNIVERSITY CLINICAL APTITUDE TEST",
     details: ["Online & In-Person"],
-    btn: "VIEW COURSES",
-    link: "#", // Assuming UCAT doesn't have a specific link yet
+    text: "UCAT preparation is also available for students applying to medicine and dentistry courses.",
+    btn: "Enquire about UCAT",
+    link: "/join-free-demo-class",
   },
 ];
 
@@ -134,6 +137,7 @@ const Test = ({
                   </div>
                   <div className={`${styles.testCardDetailsWrap} ${isCardActive ? styles.mobileShowContent : styles.mobileHideContent}`}>
                     <h3 className={styles.testCardLabel}>{card.label}</h3>
+                    {card.text && <p className={styles.cardText}>{card.text}</p>}
                     <div className={styles.testCardDetails}>
                       {card.details &&
                         card.details.map((d, i) => <span key={i}>{d}</span>)}
@@ -190,6 +194,7 @@ const Test = ({
                     className={`${styles.cardContentArea} ${isCardActive ? styles.showContent : styles.hideContent}`}
                   >
                     <h3 className={styles.cardLabel}>{card.label}</h3>
+                    {card.text && <p className={styles.cardText}>{card.text}</p>}
                     <div className={styles.cardDetails}>
                       {card.details &&
                         card.details.map((d, i) => (
