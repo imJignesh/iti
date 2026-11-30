@@ -1,11 +1,30 @@
 import { useState, useEffect } from "react";
+import dynamic from "next/dynamic";
 import Head from "next/head";
+import { parsePhoneNumberFromString } from "libphonenumber-js";
 import LazySection from "@/components/LazySection";
 // Import the reusable schema component
 import SEO from "@/components/SEO";
 import { pageSchemas } from "@/data/pageSchemas";
 import JsonLd from "@/components/JsonLd";
 import ContactBanner from "@/components/contact/Banner";
+
+const GlobalPhoneInput = dynamic(() => import("@/components/GlobalPhoneInput"), {
+    ssr: false,
+});
+
+const COURSE_OPTIONS = [
+    "IB Diploma",
+    "IB MYP",
+    "IGCSE/GCSE",
+    "A Levels",
+    "Homeschooling",
+    "ACT",
+    "UCAT",
+    "Advanced Placements",
+    "STEM (Undergraduate)",
+    "STEM (Others)",
+];
 
 
 // 1. Accept the headerHeight prop
@@ -24,6 +43,7 @@ const Contact = ({ headerHeight }) => {
         heard_about: "",
         formType: "CONTACT_US", // Crucial for API routing
     });
+    const [phoneCountry, setPhoneCountry] = useState(null);
     const [errors, setErrors] = useState({});
     const [loading, setLoading] = useState(false);
     const [submissionStatus, setSubmissionStatus] = useState(null);
@@ -51,20 +71,34 @@ const Contact = ({ headerHeight }) => {
             newErrors.email = "Valid email is required.";
             isValid = false;
         }
-        // Assuming phone is required
+        const selectedIso2 = String(phoneCountry?.iso2 || "").toUpperCase();
+        const parsedPhone = formData.phone
+            ? parsePhoneNumberFromString(String(formData.phone), selectedIso2 || undefined)
+            : null;
+
         if (!formData.phone.trim()) {
             newErrors.phone = "Phone number is required.";
             isValid = false;
+        } else if (!parsedPhone || !parsedPhone.isPossible() || !parsedPhone.isValid()) {
+            const countryLabel = String(phoneCountry?.name || "country").trim() || "country";
+            newErrors.phone = `Please enter a valid ${countryLabel} phone number.`;
+            isValid = false;
         }
-        // Assuming at least one course/test selection is required
-        // if (!formData.tests_courses && !formData.courses) {
-        //     newErrors.tests_courses = "Please select a test or a course.";
-        //     newErrors.courses = "Please select a test or a course.";
-        //     isValid = false;
-        // }
+        if (!formData.courses) {
+            newErrors.courses = "Please select a course.";
+            isValid = false;
+        }
 
         setErrors(newErrors);
         return isValid;
+    };
+
+    const handlePhoneChange = (value) => {
+        setFormData((prevData) => ({
+            ...prevData,
+            phone: value,
+        }));
+        setErrors((prevErrors) => ({ ...prevErrors, phone: "" }));
     };
 
 
@@ -203,19 +237,14 @@ const Contact = ({ headerHeight }) => {
                             <div className="form-row">
                                 <div className="form-group">
                                     <label>CONTACT</label>
-                                    <div className="phone-input">
-                                        {/* Updated flag to better represent UAE */}
-                                        <span className="flag">🇦🇪</span>
-                                        {/* 💡 ADD props: name, value, onChange */}
-                                        <input
-                                            type="tel"
-                                            name="phone"
+                                    <div className="contact-phone-field">
+                                        <GlobalPhoneInput
                                             value={formData.phone}
-                                            onChange={handleChange}
-                                            placeholder="+971"
+                                            onChange={handlePhoneChange}
+                                            error={errors.phone}
+                                            onCountryChange={setPhoneCountry}
                                         />
                                     </div>
-                                    {errors.phone && <div className="error-message">{errors.phone}</div>}
                                 </div>
                                 <div className="form-group">
                                     <label>GRADE</label>
@@ -288,11 +317,10 @@ const Contact = ({ headerHeight }) => {
                                     value={formData.courses}
                                     onChange={handleChange}
                                 >
-                                    <option value="">Select</option>
-                                    {/* Options from contact-zoho.html */}
-                                    <option value="Maths">Maths</option>
-                                    <option value="English">English</option>
-                                    <option value="Third Choice">Third Choice</option>
+                                    <option value="" disabled>Select a course</option>
+                                    {COURSE_OPTIONS.map((course) => (
+                                        <option key={course} value={course}>{course}</option>
+                                    ))}
                                 </select>
                                 {errors.courses && <div className="error-message">{errors.courses}</div>}
                             </div>
@@ -328,6 +356,22 @@ const Contact = ({ headerHeight }) => {
                                 font-size: 0.85rem;
                                 margin-top: 5px;
                                 font-weight: bold;
+                            }
+                            .contact-phone-field,
+                            .contact-phone-field .position-relative,
+                            .contact-phone-field .react-tel-input {
+                                width: 100%;
+                            }
+                            .contact-phone-field .react-tel-input .form-control {
+                                width: 100% !important;
+                                height: auto !important;
+                                padding: 8px 0 8px 60px !important;
+                                border: none !important;
+                                border-bottom: 1px solid #cfd6e0 !important;
+                                border-radius: 0 !important;
+                                background: transparent !important;
+                                color: #152f63 !important;
+                                font-size: 15px !important;
                             }
                             .alert-danger {
                                 color: #721c24;
