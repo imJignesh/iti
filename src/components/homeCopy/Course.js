@@ -68,8 +68,8 @@ const Course = () => {
                         className="fade-in-section"
                         style={{ "--reveal-delay": "0.1s" }}
                     >
-                        {/* Global Class used as string */}
-                        <div className="SubHeading">TUTORING PROGRAMS</div>
+                        {/* Same eyebrow style as the hero */}
+                        <div className={styles.eyebrow}>Tutoring Programs</div>
                     </div>
                     <div
                         data-scroll
@@ -80,7 +80,7 @@ const Course = () => {
                     >
                         {/* Apply local module class. Global class used as string */}
                         <h2 className={styles.courseTitle}>
-                            Exam Preparation Centre in Dubai for Every <span className="highlight">Curriculum</span>
+                            Exam Preparation Centre in Dubai for <span className="highlight">International Curriculums</span>
                         </h2>
                     </div>
                     <div
