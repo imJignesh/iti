@@ -35,11 +35,12 @@ export const getMarqueeData = (key) => {
     },
     homeCopy: {
       items: [
-        "WHERE GRADE IMPROVEMENT BEGINS",
-        "WHERE GRADE IMPROVEMENT BEGINS",
-        "WHERE GRADE IMPROVEMENT BEGINS",
-        "WHERE GRADE IMPROVEMENT BEGINS",
-        "WHERE GRADE IMPROVEMENT BEGINS",
+        "4.9★ GOOGLE RATING",
+        "10+ YEARS OF TUTORING EXPERIENCE",
+        "IB, IGCSE, A-LEVEL, AP & ACT",
+        "CENTRES AT SHEIKH ZAYED ROAD & JLT",
+        "ONLINE & IN-PERSON CLASSES",
+        "FREE DEMO CLASS",
       ],
     },
     freedemo: {
