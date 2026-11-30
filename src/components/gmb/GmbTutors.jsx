@@ -4,7 +4,7 @@ const trainersData = [
   {
     name: "SHWETHA",
     img: "/images/team/shwetha.webp",
-    subtitle: "Biology",
+    subtitle: "Biology & Chemistry",
     experience: "6+ YEARS",
     color: "green",
   },

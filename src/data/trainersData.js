@@ -4,7 +4,7 @@
 export const trainersData = {
   "a-level": [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -25,7 +25,7 @@ export const trainersData = {
   ],
   ap: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -43,7 +43,7 @@ export const trainersData = {
   ],
   bc: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -73,6 +73,7 @@ export const trainersData = {
     { name: "RUSTHA", img: "/images/team/rustha.webp", subtitle: "Chemistry", experience: "3+ YEARS", color: "green" },
     { name: "FREEZY", img: "/images/team/freezy.webp", subtitle: "Chemistry", experience: "4+ YEARS", color: "green" },
     { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Chemistry", experience: "9+ YEARS", color: "blue" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Chemistry", experience: "6+ YEARS", color: "blue" },
   ],
   "computer-tutoring": [
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -88,7 +89,7 @@ export const trainersData = {
   ],
   home: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -106,7 +107,7 @@ export const trainersData = {
   ],
   homeCopy: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -124,7 +125,7 @@ export const trainersData = {
   ],
   ibc: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -142,7 +143,7 @@ export const trainersData = {
   ],
   "ibc-copy": [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -160,7 +161,7 @@ export const trainersData = {
   ],
   ibdp: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -178,7 +179,7 @@ export const trainersData = {
   ],
   igcse: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -203,7 +204,7 @@ export const trainersData = {
   ],
   myp: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -248,7 +249,7 @@ export const trainersData = {
   ],
   "tutors": [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -266,7 +267,7 @@ export const trainersData = {
   ],
   "private-tutors-dubai": [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
@@ -284,7 +285,7 @@ export const trainersData = {
   ],
   "tutors-jlt-dubai": [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },
-    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },
     { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics", experience: "8+ YEARS", color: "blue" },
     { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },

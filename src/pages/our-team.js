@@ -31,7 +31,7 @@ const trainersData = [
         image: "/images/team/shwetha-team.webp",
         width: 470,
         height: 581,
-        description: "Shwetha brings over six and a half years of teaching experience in Biology, backed by an M.Sc. and B.Ed. With a deep love for nature, books, & exploration, she blends curiosity & real-world wonder into her classroom. Her passion for trekking, quiet reflection, & travel fuels the creativity she brings to every lesson. Shwetha believes education goes beyond textbooks, it’s about inspiring growth, nurturing questions, & connecting learning to life. Known for her calm, thoughtful approach, she encourages students to discover meaning & enthusiasm in the world around them.",
+        description: "Shwetha teaches Biology & Chemistry and brings over six and a half years of teaching experience, backed by an M.Sc. and B.Ed. With a deep love for nature, books, & exploration, she blends curiosity & real-world wonder into her classroom. Her passion for trekking, quiet reflection, & travel fuels the creativity she brings to every lesson. Shwetha believes education goes beyond textbooks, it’s about inspiring growth, nurturing questions, & connecting learning to life. Known for her calm, thoughtful approach, she encourages students to discover meaning & enthusiasm in the world around them.",
     },
     {
         name: "SARANYA",
@@ -144,6 +144,14 @@ const trainersData = [
         width: 470,
         height: 581,
         description: "Deepak Irukullawar has 13 years of experience teaching Physics & Mathematics for IB, A Levels, & IGCSE. With a Master’s in Structural Engineering & Construction and certifications in Child Protection & Safeguarding and Dealing with People of Determination, he ensures a safe & supportive learning environment. Passionate about research & industry collaboration, he brings real-world applications into his teaching, helping students connect theory with practice for stronger academic mastery.",
+    },
+    {
+        name: "BUSHRA",
+        experience: "5 Years",
+        image: "/images/team/bushra-team.webp",
+        width: 409,
+        height: 504,
+        description: "Bushra Shaikh teaches Economics & Business Studies and holds Bachelor’s and Master’s degrees in Economics. She has five years of teaching experience across primary, secondary and senior secondary levels. She makes complex economic and business ideas easy to understand through interactive lessons, real-world examples and student-centred teaching. With a strong focus on analytical thinking, practical application and clear concepts, Bushra creates an engaging classroom that helps students build confidence, improve their problem-solving skills and develop a lasting interest in both subjects.",
     },
 ];
 
