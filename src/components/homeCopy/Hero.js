@@ -42,7 +42,7 @@ const Hero = () => {
 
                                 <div className="heroParagraph">
                                     <b>
-                                        Whether your child studies IGCSE, A-Level, IBDP, IB MYP or AP, our tuition centre in Dubai gives them the right help at the right time. Our tutors explain every topic clearly, so your child feels confident and exam-ready.
+                                        Curriculum-specific tutoring for IBDP, IB MYP, IGCSE, A-Levels and AP, conducted online or in person at our Dubai centres in Trade Centre and JLT.
                                     </b>
                                 </div>
                             </div>
