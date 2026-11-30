@@ -99,7 +99,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "IBDP Demo Class"
       }
     ]
@@ -129,7 +129,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "AP Demo Class"
       }
     ]
@@ -159,7 +159,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "ACT Demo Class"
       }
     ]
@@ -189,7 +189,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "A-Level Demo Class"
       }
     ]
@@ -219,7 +219,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get a Free Demo Class + Free Study Resources",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "IGCSE Demo Class"
       }
     ]
@@ -249,7 +249,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get a Free Demo Class + Free Study Resources",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "MYP Demo Class"
       }
     ]
@@ -279,7 +279,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get a Free Demo Class + Free Study Resources",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Homeschooling Demo Class"
       }
     ]
@@ -309,7 +309,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Accounting Tutors"
       }
     ]
@@ -339,7 +339,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Biology Tutors"
       }
     ]
@@ -369,7 +369,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Get A Free Demo Class for Business Tutoring"
       }
     ]
@@ -399,7 +399,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Chemistry Tutors"
       }
     ]
@@ -429,7 +429,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Computer Science Tutors"
       }
     ]
@@ -459,7 +459,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Economics Tutors"
       }
     ]
@@ -489,7 +489,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "English Tutors"
       }
     ]
@@ -519,7 +519,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "French Tutors"
       }
     ]
@@ -549,7 +549,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Maths Tutors"
       }
     ]
@@ -579,7 +579,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Physics Tutors"
       }
     ]
@@ -609,7 +609,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Psychology Tutors"
       }
     ]
@@ -639,7 +639,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Spanish Tutors"
       }
     ]
@@ -699,7 +699,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Private Tutors"
       }
     ]
@@ -729,7 +729,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Tutors in Dubai"
       }
     ]
@@ -759,7 +759,7 @@ export const subjectPages = {
     buttons: [
       {
         text: "Get A Free Demo",
-        href: "/join-free-demo-class/",
+        href: "/join-free-demo-class",
         ariaLabel: "Tutors in JLT Dubai"
       }
     ]

@@ -95,7 +95,7 @@ export default function ReviewsSection({ testimonials = [], title = "" }) {
           style={{ "--reveal-delay": "0.1s" }}
         >
           <div className={styles.testimonialHeader}>
-            <h2 className="SubHeading">REVIEWS & TESTIMONIALS</h2>
+            <div className="SubHeading eyebrowTag">REVIEWS & TESTIMONIALS</div>
           </div>
         </div>
 
@@ -126,7 +126,7 @@ export default function ReviewsSection({ testimonials = [], title = "" }) {
             decoding="async"
           />
 
-          <h3
+          <h2
             data-scroll
             data-scroll-class="is-inview"
             data-scroll-repeat="true"
@@ -134,7 +134,7 @@ export default function ReviewsSection({ testimonials = [], title = "" }) {
             style={{ "--reveal-delay": "0.2s" }}
           >
             {title || "IGNITE TRAINING INSTITUTE - TUTORS IN DUBAI"}
-          </h3>
+          </h2>
 
           <p
             data-scroll

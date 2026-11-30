@@ -219,7 +219,7 @@ const About = () => {
               className={`fade-in-section ${styles.aboutDesc} ${styles.mobilePaddingTop}`}
               style={{ "--reveal-delay": "0.2s" }}
             >
-              <a href="/join-free-demo-class/" className="nodecoration mobile-mt-2">
+              <a href="/join-free-demo-class" className="nodecoration mobile-mt-2">
                 {/* Global classes used as strings */}
                 <button className="buttonSkyBlue mainCardBtn">
                   GET A FREE DEMO{" "}

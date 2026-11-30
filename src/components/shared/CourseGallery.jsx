@@ -45,10 +45,10 @@ export default function CourseGallery({ config }) {
     <section className="aLevelGallery" aria-labelledby={`${id}-title`}>
       <div className="container">
         <div className="galleryHeader text-center">
-          <h2 className="SubHeading testSubheading">{subHeading}</h2>
-          <h3 id={`${id}-title`} className="testTitle">
+          <div className="SubHeading testSubheading eyebrowTag">{subHeading}</div>
+          <h2 id={`${id}-title`} className="testTitle">
             {titlePrefix} <span className="highlight">{titleHighlight}</span>
-          </h3>
+          </h2>
           <p>{description}</p>
         </div>
 

@@ -84,12 +84,12 @@ export default function FaqSection({
           <div className={`col-lg-6 d-flex flex-column justify-content-center ${isMobile ? 'text-center' : ''}`}>
             {/* FAQ Header */}
             <div className="testimonialHeader" style={{ marginBottom: isMobile ? "0px" : "20px" }}>
-              <h2 className="SubHeading" style={{ fontSize: isHighDpi ? "28px" : isMobile ? "" : "28px" }}>{subHeading}
-              </h2>
+              <div className="SubHeading eyebrowTag" style={{ fontSize: isHighDpi ? "28px" : isMobile ? "" : "28px" }}>{subHeading}
+              </div>
             </div>
 
             {/* Main Title */}
-            <h3
+            <h2
               data-scroll
               data-scroll-class="is-inview"
               data-scroll-repeat="true"
@@ -103,7 +103,7 @@ export default function FaqSection({
               }}
             >
               {renderTitle(title)}
-            </h3>
+            </h2>
 
             <p
               className="fade-in-section"

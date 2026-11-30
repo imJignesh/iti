@@ -54,11 +54,11 @@ export default function Hero() {
                                 </div>
 
                                 <div className="actions">
-                                    <a href="/join-free-demo-class/" className="action demo">
+                                    <a href="/join-free-demo-class" className="action demo">
                                         <span>Get A Free Demo</span>
                                         <img src="/images/right-arrow-skyblue.webp" width="40" height="40" alt="" loading="eager" />
                                     </a>
-                                    <a href="/courses/" className="action classes">
+                                    <a href="/courses" className="action classes">
                                         <span>Explore Classes</span>
                                         <img src="/images/right-arrow-blue.webp" width="40" height="40" alt="" loading="eager" />
                                     </a>

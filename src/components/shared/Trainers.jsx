@@ -542,14 +542,14 @@ export default function Trainers({ trainers, title, subHeading = "OUR TUTORS" })
       <section className="trainersSection">
         <div className="container">
           <div>
-            <h2 className="SubHeading trainersSubheading fade-in-section" data-scroll data-scroll-class="is-inview" style={{ "--reveal-delay": "0.1s" }}>
+            <div className="SubHeading trainersSubheading fade-in-section eyebrowTag" data-scroll data-scroll-class="is-inview" style={{ "--reveal-delay": "0.1s" }}>
               {subHeading}
-            </h2>
+            </div>
           </div>
 
-          <h3 className="trainersTitle fade-in-section" data-scroll data-scroll-class="is-inview" style={{ "--reveal-delay": "0.2s" }}>
+          <h2 className="trainersTitle fade-in-section" data-scroll data-scroll-class="is-inview" style={{ "--reveal-delay": "0.2s" }}>
             {currentTitle}
-          </h3>
+          </h2>
 
           <div data-scroll data-scroll-class="is-inview" className="fade-in-section" style={{ "--reveal-delay": "0.2s" }}>
             <div className="trainersSwiperWrapper">

@@ -69,9 +69,9 @@ const Test = ({
             style={{ "--reveal-delay": "0.1s" }}
           >
             {/* Global Class used as string, local class used with styles */}
-            <h2 className={`SubHeading ${styles.testSubheading}`}>{eyebrow}</h2>
+            <div className={`eyebrowTag SubHeading ${styles.testSubheading}`}>{eyebrow}</div>
           </div>
-          <h3
+          <h2
             data-scroll
             data-scroll-class="is-inview"
 
@@ -81,7 +81,7 @@ const Test = ({
           >
             {heading}{" "}
             <span className="highlight">{headingHighlight}</span>
-          </h3>
+          </h2>
 
           <div
             data-scroll

@@ -22,7 +22,7 @@ export default function IgniteAchievementsSideBySide({ config }) {
     description,
     stats,
     buttonText = "GET FREE DEMO",
-    buttonLink = "/join-free-demo-class/",
+    buttonLink = "/join-free-demo-class",
     backgroundImage = "/assets/Rectangle125.webp",
     altText = "achievements",
   } = config;

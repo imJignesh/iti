@@ -60,6 +60,8 @@
     display: none;
 }
 
+.blogLeft h2,
+
 .blogLeft h3 {
     width: 80%;
 }
@@ -264,6 +266,8 @@
     .blogCardDesc {
         font-size: 0.8rem;
     }
+
+    .blogLeft h2,
 
     .blogLeft h3 {
         width: 100%;

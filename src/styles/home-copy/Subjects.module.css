@@ -113,14 +113,14 @@
 }
 
 /* Use :global(h2) for the global element tag */
-.subjectLeft h2 {
+.subjectLeft div:where(:global(.SubHeading)) {
   -webkit-text-fill-color: white;
   margin-bottom: 30px;
 }
 
 /* Use :global(h2:before) for pseudo-elements on global tag */
-.subjectLeft h2::before,
-.subjectLeft h2:after {
+.subjectLeft div:where(:global(.SubHeading))::before,
+.subjectLeft div:where(:global(.SubHeading)):after {
   filter: contrast(0) brightness(2);
 }
 
@@ -226,7 +226,7 @@
 }
 
 @media (max-width: 1199px) {
-  .subjectLeft h2 {
+  .subjectLeft div:where(:global(.SubHeading)) {
     font-size: 18px;
   }
 
@@ -265,7 +265,7 @@
     padding: 70px 20px;
   }
 
-  .subjectLeft h2 {
+  .subjectLeft div:where(:global(.SubHeading)) {
     margin-bottom: 10px;
   }
 
@@ -337,7 +337,7 @@
     transform: rotate(180deg);
   }
 
-  .subjectLeft h2 {
+  .subjectLeft div:where(:global(.SubHeading)) {
     font-size: 15px;
   }
 

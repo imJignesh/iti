@@ -71,7 +71,7 @@ const deprioritizeContentImages = (html = '') => html.replace(/<img\b([^>]*)>/gi
 // const getSidebarHtmlImage = () => {
 //     return `
 //         <div class="sidebar-image mb-3 sticky-gif">
-//         <a href="/join-free-demo-class/">
+//         <a href="/join-free-demo-class">
 //             <img
 //                 src="/images/blog-sidebar.webp"
 //                 alt="Get a Free Counseling"
@@ -215,7 +215,7 @@ const TOCPostContent = ({ content, toc }) => {
 
         const video1Html = `
             <div class="blog-video-wrapper my-5 highlight-on-scroll" data-scroll data-scroll-call="video-highlight" data-scroll-repeat="true">
-                <a href="/join-free-demo-class/" style="display: block; line-height: 0;">
+                <a href="/join-free-demo-class" style="display: block; line-height: 0;">
                      <picture>
                         <source media="(min-width: 768px)" srcset="/videos/blog-bnr-2-desktop.webp" />
                         <img src="/videos/blog-bnr-2-mobile.webp" alt="Join Free Demo Class" loading="lazy" decoding="async" fetchpriority="low" class="img-fluid gif-1 desktop-gif-banner w-100 rounded" style="object-fit: cover;" />
@@ -226,7 +226,7 @@ const TOCPostContent = ({ content, toc }) => {
 
         const video2Html = `
             <div class="blog-video-wrapper my-5 ${gif2PlaceholderClass} highlight-on-scroll" data-scroll data-scroll-call="video-highlight" data-scroll-repeat="true">
-                <a href="/join-free-demo-class/" style="display: block; line-height: 0;">
+                <a href="/join-free-demo-class" style="display: block; line-height: 0;">
                      <picture>
                         <source media="(min-width: 768px)" srcset="/videos/blog-bnr-3-desktop.webp" />
                         <img src="/videos/blog-bnr-3-mobile.webp" alt="Join Free Demo Class" loading="lazy" decoding="async" fetchpriority="low" class="img-fluid gif-2 desktop-gif-banner w-100 rounded" style="object-fit: cover;" />

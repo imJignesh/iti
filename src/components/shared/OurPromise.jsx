@@ -171,7 +171,7 @@ function OurPromise({ config = {}, titleContent }) {
           style={{ "--reveal-delay": "0.2s" }}
         >
           <a
-            href="/about-us/"
+            href="/about-us"
             style={{ textDecoration: "none" }}
           >
             <button

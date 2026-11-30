@@ -84,7 +84,7 @@ export default function About() {
                                 <span>OF STUDENTS ACCEPTED TO TOP UNIVERSITIES</span>
                             </div>
                         </div>
-                        <a className={`button ${reveal}`} style={{ "--delay": "0.5s" }} href="/join-free-demo-class/">
+                        <a className={`button ${reveal}`} style={{ "--delay": "0.5s" }} href="/join-free-demo-class">
                             <span>Get A Free Demo</span>
                             <Image src="/images/right-arrow-blue.webp" width={40} height={40} alt="" />
                         </a>

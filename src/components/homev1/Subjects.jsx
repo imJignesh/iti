@@ -2,51 +2,51 @@ import { useEffect, useRef, useState } from "react";
 
 const desktopSubjectRows = [
   [
-    { name: "English", link: "/english-tutor-in-dubai/" },
-    { name: "French", link: "/french-tutor-in-dubai/" },
+    { name: "English", link: "/english-tutor-in-dubai" },
+    { name: "French", link: "/french-tutor-in-dubai" },
   ],
   [
-    { name: "Spanish", link: "/spanish-tutor-in-dubai/" },
-    { name: "Computer Science", link: "/computer-science-tutor-in-dubai/" },
-    { name: "Economics", link: "/economics-tutor-in-dubai/" },
+    { name: "Spanish", link: "/spanish-tutor-in-dubai" },
+    { name: "Computer Science", link: "/computer-science-tutor-in-dubai" },
+    { name: "Economics", link: "/economics-tutor-in-dubai" },
   ],
   [
-    { name: "Biology", link: "/biology-tutor-in-dubai/" },
-    { name: "Chemistry", link: "/chemistry-tutor-in-dubai/" },
+    { name: "Biology", link: "/biology-tutor-in-dubai" },
+    { name: "Chemistry", link: "/chemistry-tutor-in-dubai" },
   ],
   [
-    { name: "Physics", link: "/physics-tutor-in-dubai/" },
-    { name: "Maths", link: "/maths-tutor-in-dubai/" },
-    { name: "Accounting", link: "/accounting-tutor-in-dubai/" },
+    { name: "Physics", link: "/physics-tutor-in-dubai" },
+    { name: "Maths", link: "/maths-tutor-in-dubai" },
+    { name: "Accounting", link: "/accounting-tutor-in-dubai" },
   ],
   [
-    { name: "Business Studies", link: "/business-studies-tutor-in-dubai/" },
-    { name: "Psychology", link: "/psychology-tutor-in-dubai/" },
+    { name: "Business Studies", link: "/business-studies-tutor-in-dubai" },
+    { name: "Psychology", link: "/psychology-tutor-in-dubai" },
   ],
 ];
 
 const mobileSubjectRows = [
   [
-    { name: "English", link: "/english-tutor-in-dubai/" },
-    { name: "French", link: "/french-tutor-in-dubai/" },
+    { name: "English", link: "/english-tutor-in-dubai" },
+    { name: "French", link: "/french-tutor-in-dubai" },
   ],
   [
-    { name: "Computer Science", link: "/computer-science-tutor-in-dubai/" },
-    { name: "Maths", link: "/maths-tutor-in-dubai/" },
+    { name: "Computer Science", link: "/computer-science-tutor-in-dubai" },
+    { name: "Maths", link: "/maths-tutor-in-dubai" },
   ],
   [
-    { name: "Economics", link: "/economics-tutor-in-dubai/" },
-    { name: "Accounting", link: "/accounting-tutor-in-dubai/" },
+    { name: "Economics", link: "/economics-tutor-in-dubai" },
+    { name: "Accounting", link: "/accounting-tutor-in-dubai" },
   ],
   [
-    { name: "Chemistry", link: "/chemistry-tutor-in-dubai/" },
-    { name: "Physics", link: "/physics-tutor-in-dubai/" },
-    { name: "Business Studies", link: "/business-studies-tutor-in-dubai/" },
-    { name: "Spanish", link: "/spanish-tutor-in-dubai/" },
+    { name: "Chemistry", link: "/chemistry-tutor-in-dubai" },
+    { name: "Physics", link: "/physics-tutor-in-dubai" },
+    { name: "Business Studies", link: "/business-studies-tutor-in-dubai" },
+    { name: "Spanish", link: "/spanish-tutor-in-dubai" },
   ],
   [
-    { name: "Psychology", link: "/psychology-tutor-in-dubai/" },
-    { name: "Biology", link: "/biology-tutor-in-dubai/" },
+    { name: "Psychology", link: "/psychology-tutor-in-dubai" },
+    { name: "Biology", link: "/biology-tutor-in-dubai" },
   ],
 ];
 

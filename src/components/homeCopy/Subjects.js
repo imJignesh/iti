@@ -6,51 +6,51 @@ import styles from '@/styles/home-copy/Subjects.module.css';
 
 const desktopSubjectRows = [
   [
-    { name: "English", link: "/english-tutor-in-dubai/" },
-    { name: "French", link: "/french-tutor-in-dubai/" },
+    { name: "English", link: "/english-tutor-in-dubai" },
+    { name: "French", link: "/french-tutor-in-dubai" },
   ],
   [
-    { name: "Spanish", link: "/spanish-tutor-in-dubai/" },
-    { name: "Computer Science", link: "/computer-science-tutor-in-dubai/" },
-    { name: "Economics", link: "/economics-tutor-in-dubai/" },
+    { name: "Spanish", link: "/spanish-tutor-in-dubai" },
+    { name: "Computer Science", link: "/computer-science-tutor-in-dubai" },
+    { name: "Economics", link: "/economics-tutor-in-dubai" },
   ],
   [
-    { name: "Biology", link: "/biology-tutor-in-dubai/" },
-    { name: "Chemistry", link: "/chemistry-tutor-in-dubai/" },
+    { name: "Biology", link: "/biology-tutor-in-dubai" },
+    { name: "Chemistry", link: "/chemistry-tutor-in-dubai" },
   ],
   [
-    { name: "Physics", link: "/physics-tutor-in-dubai/" },
-    { name: "Maths", link: "/maths-tutor-in-dubai/" },
-    { name: "Accounting", link: "/accounting-tutor-in-dubai/" },
+    { name: "Physics", link: "/physics-tutor-in-dubai" },
+    { name: "Maths", link: "/maths-tutor-in-dubai" },
+    { name: "Accounting", link: "/accounting-tutor-in-dubai" },
   ],
   [
-    { name: "Business Studies", link: "/business-studies-tutor-in-dubai/" },
-    { name: "Psychology", link: "/psychology-tutor-in-dubai/" },
+    { name: "Business Studies", link: "/business-studies-tutor-in-dubai" },
+    { name: "Psychology", link: "/psychology-tutor-in-dubai" },
   ],
 ];
 
 const mobileSubjectRows = [
   [
-    { name: "English", link: "/english-tutor-in-dubai/" },
-    { name: "French", link: "/french-tutor-in-dubai/" },
+    { name: "English", link: "/english-tutor-in-dubai" },
+    { name: "French", link: "/french-tutor-in-dubai" },
   ],
   [
-    { name: "Spanish", link: "/spanish-tutor-in-dubai/" },
-    { name: "Computer Science", link: "/computer-science-tutor-in-dubai/" },
+    { name: "Spanish", link: "/spanish-tutor-in-dubai" },
+    { name: "Computer Science", link: "/computer-science-tutor-in-dubai" },
   ],
   [
-    { name: "Economics", link: "/economics-tutor-in-dubai/" },
-    { name: "Biology", link: "/biology-tutor-in-dubai/" },
+    { name: "Economics", link: "/economics-tutor-in-dubai" },
+    { name: "Biology", link: "/biology-tutor-in-dubai" },
   ],
   [
-    { name: "Chemistry", link: "/chemistry-tutor-in-dubai/" },
-    { name: "Physics", link: "/physics-tutor-in-dubai/" },
-    { name: "Maths", link: "/maths-tutor-in-dubai/" },
-    { name: "Accounting", link: "/accounting-tutor-in-dubai/" },
+    { name: "Chemistry", link: "/chemistry-tutor-in-dubai" },
+    { name: "Physics", link: "/physics-tutor-in-dubai" },
+    { name: "Maths", link: "/maths-tutor-in-dubai" },
+    { name: "Accounting", link: "/accounting-tutor-in-dubai" },
   ],
   [
-    { name: "Business Studies", link: "/business-studies-tutor-in-dubai/" },
-    { name: "Psychology", link: "/psychology-tutor-in-dubai/" },
+    { name: "Business Studies", link: "/business-studies-tutor-in-dubai" },
+    { name: "Psychology", link: "/psychology-tutor-in-dubai" },
   ],
 ];
 
@@ -105,16 +105,16 @@ export default function Subjects({ }) {
             height={120}
           />
           <div className={`col-4 ${styles.subjectLeft}`}>
-            <h2
+            <div
               data-scroll
               data-scroll-class="is-inview"
 
-              className="fade-in-section SubHeading"
+              className="fade-in-section SubHeading eyebrowTag"
               style={{ "--reveal-delay": "0.1s" }}
             >
               SUBJECT TUTORING
-            </h2>
-            <h3
+            </div>
+            <h2
               data-scroll
               data-scroll-class="is-inview"
 
@@ -122,7 +122,7 @@ export default function Subjects({ }) {
               style={{ "--reveal-delay": "0.2s" }}
             >
               Expert Help for Every <span className={styles.subjectHighlight}>Subject</span>
-            </h3>
+            </h2>
             <p
               data-scroll
               data-scroll-class="is-inview"

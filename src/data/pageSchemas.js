@@ -106,7 +106,7 @@ export const pageSchemas = {
         "@id": "https://ignitetraininginstitute.com/our-team#webpage",
         "url": "https://ignitetraininginstitute.com/our-team",
         "name": "Meet Our Expert Trainers | Know Our Team Better",
-        "description": "Get to know Ignite Training Institute’s expert mentors in the UAE, shaping bright futures with 2000+ trained students & remarkable academic results",
+        "description": "Get to know Ignite Training Institute’s expert mentors in the UAE, shaping bright futures with 2600+ trained students & remarkable academic results",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },

@@ -77,7 +77,7 @@ const Hero = ({ disableVideo = false }) => {
                                 </div>
 
                                 <div className="buttonGroup">
-                                    <a href="/join-free-demo-class/" className="buttonBlue">
+                                    <a href="/join-free-demo-class" className="buttonBlue">
                                         Get A Free Demo{" "}
                                         <img
                                             src="/images/right-arrow-skyblue.webp"
@@ -87,7 +87,7 @@ const Hero = ({ disableVideo = false }) => {
                                             loading="eager"
                                         />
                                     </a>
-                                    <a href="/courses/" className="buttonSkyBlue">
+                                    <a href="/courses" className="buttonSkyBlue">
                                         Explore Classes{" "}
                                         <img
                                             src="/images/right-arrow-blue.webp"

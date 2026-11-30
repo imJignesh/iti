@@ -34,7 +34,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "ib tutor in dubai"
   },
@@ -70,7 +70,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "british curriculum tutors in dubai"
   },
@@ -106,7 +106,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "ib curriculum copy tutor"
   },
@@ -143,7 +143,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "subject tutoring dubai"
   },
@@ -180,7 +180,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "private tutors in dubai"
   },
@@ -216,7 +216,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "tutors in dubai"
   },
@@ -252,7 +252,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "tutors in jlt dubai"
   },
@@ -288,7 +288,7 @@ export const sideBySideConfigs = {
       }
     ],
     buttonText: "GET FREE DEMO",
-    buttonLink: "/join-free-demo-class/",
+    buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "test series dubai"
   },

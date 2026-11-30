@@ -38,14 +38,14 @@ export default function Usps({ config }) {
           top: 10vw;
         }
 
-        .usp-section .usp-left h2 {
+        .usp-section .usp-left div:where(.SubHeading) {
           -webkit-text-fill-color: var(--white-color);
           width: max-content;
           margin-bottom: 20px;
         }
 
-        .usp-section .usp-left h2::before,
-        .usp-section .usp-left h2::after {
+        .usp-section .usp-left div:where(.SubHeading)::before,
+        .usp-section .usp-left div:where(.SubHeading)::after {
           width: 16px;
           filter: contrast(0) brightness(2);
         }
@@ -249,8 +249,8 @@ export default function Usps({ config }) {
             max-width: 95vw;
           }
 
-          .usp-section .usp-left h2::before,
-          .usp-section .usp-left h2::after {
+          .usp-section .usp-left div:where(.SubHeading)::before,
+          .usp-section .usp-left div:where(.SubHeading)::after {
             width: 10px;
           }
 
@@ -268,7 +268,7 @@ export default function Usps({ config }) {
             gap: 20px;
           }
 
-          .usp-section .usp-left h2,
+          .usp-section .usp-left div:where(.SubHeading),
           .usp-section .usp-title {
             font-size: 15px;
             margin-bottom: 0;
@@ -361,17 +361,17 @@ export default function Usps({ config }) {
                 data-scroll-sticky
                 data-scroll-target=".usp-container"
               >
-                <h2
-                  className="fade-in-section SubHeading mb-0"
+                <div
+                  className="fade-in-section SubHeading mb-0 eyebrowTag"
                   data-scroll
                   data-scroll-class="is-inview"
                   data-scroll-repeat
                   style={{ "--reveal-delay": "0.1s" }}
                 >
                   {config.subheading || "OUR PROMISE"}
-                </h2>
+                </div>
 
-                <h3
+                <h2
                   className="usp-title fade-in-section mb-0"
                   data-scroll
                   data-scroll-class="is-inview"
@@ -379,7 +379,7 @@ export default function Usps({ config }) {
                   style={{ "--reveal-delay": "0.2s" }}
                 >
                   {config.heading}
-                </h3>
+                </h2>
 
                 {config.subtitle && (
                   <h4
@@ -404,7 +404,7 @@ export default function Usps({ config }) {
                 )}
 
                 <a
-                  href={config.ctaHref || "/about-us/"}
+                  href={config.ctaHref || "/about-us"}
                   className="usp-btn fade-in-section buttonSkyBlue"
                   data-scroll
                   data-scroll-class="is-inview"

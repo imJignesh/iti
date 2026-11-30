@@ -13,12 +13,12 @@ const courses = [
 ];
 
 const subjects = [
-    ["English", "/english-tutor-in-dubai/"], ["French", "/french-tutor-in-dubai/"],
-    ["Spanish", "/spanish-tutor-in-dubai/"], ["Computer Science", "/computer-science-tutor-in-dubai/"],
-    ["Economics", "/economics-tutor-in-dubai/"], ["Biology", "/biology-tutor-in-dubai/"],
-    ["Chemistry", "/chemistry-tutor-in-dubai/"], ["Physics", "/physics-tutor-in-dubai/"],
-    ["Maths", "/maths-tutor-in-dubai/"], ["Accounting", "/accounting-tutor-in-dubai/"],
-    ["Business Studies", "/business-studies-tutor-in-dubai/"], ["Psychology", "/psychology-tutor-in-dubai/"],
+    ["English", "/english-tutor-in-dubai"], ["French", "/french-tutor-in-dubai"],
+    ["Spanish", "/spanish-tutor-in-dubai"], ["Computer Science", "/computer-science-tutor-in-dubai"],
+    ["Economics", "/economics-tutor-in-dubai"], ["Biology", "/biology-tutor-in-dubai"],
+    ["Chemistry", "/chemistry-tutor-in-dubai"], ["Physics", "/physics-tutor-in-dubai"],
+    ["Maths", "/maths-tutor-in-dubai"], ["Accounting", "/accounting-tutor-in-dubai"],
+    ["Business Studies", "/business-studies-tutor-in-dubai"], ["Psychology", "/psychology-tutor-in-dubai"],
 ];
 
 const tests = [
@@ -54,8 +54,8 @@ export default function PsiStaticHome({ blogPosts = [] }) {
                 <div className={styles.heroMedia}>
                     <img src="/images/hero-banner-video-c1-poster.webp" alt="Ignite tutor guiding a student through a live online tutoring class" width="552" height="620" fetchPriority="high" />
                     <div className={styles.heroActions}>
-                        <a href="/join-free-demo-class/">Get A Free Demo</a>
-                        <a href="/courses/">Explore Classes</a>
+                        <a href="/join-free-demo-class">Get A Free Demo</a>
+                        <a href="/courses">Explore Classes</a>
                     </div>
                 </div>
             </StaticSection>
@@ -81,7 +81,7 @@ export default function PsiStaticHome({ blogPosts = [] }) {
             <StaticSection className={styles.about}>
                 <div><p className={styles.kicker}>ABOUT IGNITE</p><h2>Exam-Ready Support With Trusted Curricula <span>Experts</span></h2></div>
                 <p>Ignite&apos;s experienced tutors in Dubai help students thrive in IBDP, IB MYP, IGCSE, A-Levels, AP, &amp; more with personalised support &amp; structured programs.</p>
-                <a className={styles.textLink} href="/join-free-demo-class/">Get A Free Demo</a>
+                <a className={styles.textLink} href="/join-free-demo-class">Get A Free Demo</a>
             </StaticSection>
 
             <StaticSection>

@@ -66,16 +66,16 @@ const SharedBlog = ({
                                 data-scroll-class="is-inview"
                                 style={{ "--reveal-delay": "0.1s" }}
                             >
-                                <h2 className="SubHeading">{subHeading}</h2>
+                                <div className="SubHeading eyebrowTag">{subHeading}</div>
                             </div>
-                            <h3
+                            <h2
                                 data-scroll
                                 data-scroll-class="is-inview"
                                 className="fade-in-section blogTitle"
                                 style={{ "--reveal-delay": "0.2s" }}
                             >
                                 {title}
-                            </h3>
+                            </h2>
                             <div
                                 data-scroll
                                 data-scroll-class="is-inview"
@@ -223,7 +223,7 @@ const SharedBlog = ({
                     display: none;
                 }
 
-                .blogSection .blogLeft h3 {
+                .blogSection .blogLeft h2 {
                     width: 80%;
                     font-size: 2rem;
                 }
@@ -394,7 +394,7 @@ const SharedBlog = ({
                         margin-bottom: 20px;
                         padding-bottom: 20px;
                     }
-                    .blogSection .blogLeft h3 {
+                    .blogSection .blogLeft h2 {
                         width: 100%;
                     }
                     .blogSection .blogRight {

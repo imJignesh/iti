@@ -245,7 +245,7 @@ export const startStepsConfig = {
     subHeading: "How To Start",
     title: "Start A Level Tuition In Three Steps",
     ctaText: "Book Your Free Demo",
-    ctaHref: "/join-free-demo-class/",
+    ctaHref: "/join-free-demo-class",
     steps: [
       {
         number: "1",
@@ -268,7 +268,7 @@ export const startStepsConfig = {
     subHeading: "How To Start",
     title: "3 Easy Steps to Start IB Diploma Tutoring in Dubai",
     ctaText: "Book Your Free Demo",
-    ctaHref: "/join-free-demo-class/",
+    ctaHref: "/join-free-demo-class",
     steps: [
       {
         number: "1",
@@ -291,7 +291,7 @@ export const startStepsConfig = {
     subHeading: "How To Start",
     title: "3 Easy Steps to Start IGCSE Tuition",
     ctaText: "Book a Free Demo Class",
-    ctaHref: "/join-free-demo-class/",
+    ctaHref: "/join-free-demo-class",
     steps: [
       {
         number: "1",
@@ -314,7 +314,7 @@ export const startStepsConfig = {
     subHeading: "How To Start",
     title: "3 Easy Steps to Start MYP Tutoring",
     ctaText: "Book a Free Demo Class",
-    ctaHref: "/join-free-demo-class/",
+    ctaHref: "/join-free-demo-class",
     steps: [
       {
         number: "1",
@@ -337,7 +337,7 @@ export const startStepsConfig = {
     subHeading: "HOW TO START",
     title: "3 Easy Steps to Begin Homeschooling in UAE",
     ctaText: "Book a Free Demo Class",
-    ctaHref: "/join-free-demo-class/",
+    ctaHref: "/join-free-demo-class",
     steps: [
       {
         number: "1",

@@ -464,3 +464,10 @@ option {
     white-space: normal;
   }
 }
+
+/* section labels used to be <h2>; keep the same spacing now that they are plain elements */
+:where(.eyebrowTag) {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
