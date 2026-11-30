@@ -29,12 +29,12 @@ export const subjectPages = {
     buttons: [
       {
         text: "IBDP TUTORS",
-        href: "/courses/ibdp-tutors-in-dubai/",
+        href: "/courses/ibdp-tutors-in-dubai",
         ariaLabel: "IB Tutors"
       },
       {
         text: "IBDP MYP TUTORS",
-        href: "/courses/myp-tutors-in-dubai/",
+        href: "/courses/myp-tutors-in-dubai",
         ariaLabel: "IB MYP Tutors"
       }
     ]
