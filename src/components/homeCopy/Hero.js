@@ -34,14 +34,13 @@ const Hero = () => {
                     <div className="container">
                         <div className="row heroMain">
                             <div className="col-12 col-lg-7 col-xl-7 pe-lg-5 heroLeft">
-                                <div className="SubHeading">TUITION CENTRES IN DUBAI</div>
+                                <p className="heroEyebrow">Improve Your Grades Today</p>
 
                                 <h1 className="heroTitle">
-                                    Tuition Centres in Dubai for <span className="highlight">IGCSE, A-Level, IB &amp; AP</span>
+                                    Tuition Centres in Dubai for <span className="highlight">IGCSE, <span style={{ whiteSpace: "nowrap" }}>A-Level</span>, IB &amp; AP</span>
                                 </h1>
 
                                 <div className="heroParagraph">
-                                    <h3>Improve Your Grades Today!</h3>
                                     <b>
                                         Whether your child studies IGCSE, A-Level, IBDP, IB MYP or AP, our tuition centre in Dubai gives them the right help at the right time. Our tutors explain every topic clearly, so your child feels confident and exam-ready.
                                     </b>
@@ -158,9 +157,9 @@ const Hero = () => {
                 }
 
                 .heroTitle {
-                    margin: 40px 0 50px 0;
+                    margin: 0 0 28px 0;
                     display: block;
-                    font-size: 2rem;
+                    font-size: 2.4rem;
                     font-weight: 700;
                     line-height: 1.1;
                     text-transform: uppercase;
@@ -168,7 +167,7 @@ const Hero = () => {
                 }
 
                 .heroParagraph {
-                    padding-top: 30px;
+                    padding-top: 0;
                     font-size: 1vw;
                     font-weight: 400;
                     color: var(--blue-color);
@@ -182,15 +181,6 @@ const Hero = () => {
 
                 .heroParagraph strong {
                     display: none;
-                }
-
-                .heroParagraph h3 {
-                    text-transform: uppercase;
-                    display: block;
-                    font-size: 1.3rem;
-                    font-weight: 500;
-                    letter-spacing: 1px;
-                    margin-bottom: 30px;
                 }
 
                 .heroRight {
@@ -274,46 +264,14 @@ const Hero = () => {
                     overflow: hidden;
                 }
 
-                .SubHeading {
-                    font-size: 28px;
-                    font-weight: 600;
-                    line-height: 1.2;
+                .heroEyebrow {
+                    margin: 0 0 14px;
+                    font-size: 1.05rem;
+                    font-weight: 700;
+                    letter-spacing: 0.18em;
+                    line-height: 1.4;
                     text-transform: uppercase;
-                    background: linear-gradient(285.71deg, #3f88ba -4.32%, #161664 106.53%), linear-gradient(0deg, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2));
-                    -webkit-background-clip: text;
-                    background-clip: text;
-                    -webkit-text-fill-color: transparent;
-                    position: relative;
-                    padding: 0 40px;
-                    display: inline-block;
-                }
-
-                .SubHeading:before,
-                .SubHeading:after {
-                    content: "";
-                    width: 14px;
-                    height: 100%;
-                    position: absolute;
-                    top: 0;
-                    display: flex;
-                    align-items: center;
-                    justify-content: center;
-                    background: url(/images/heading-icon.webp) center no-repeat;
-                    background-size: contain;
-                }
-
-                .SubHeading:before {
-                    left: 0;
-                }
-
-                .SubHeading:after {
-                    right: 0;
-                }
-
-                @media (max-width: 1024px) {
-                    .SubHeading {
-                        font-size: 24px;
-                    }
+                    color: #078f7c;
                 }
 
                 @media (max-width: 575px) {
@@ -321,31 +279,11 @@ const Hero = () => {
                         background-size: 100%;
                     }
 
-                    .SubHeading {
-                        box-sizing: border-box;
-                        display: block;
-                        width: 88%;
-                        margin: 0 auto;
-                        padding: 16px 36px;
-                        font-size: clamp(12px, 4vw, 15px);
+                    .heroEyebrow {
+                        margin: 14px auto 0;
+                        font-size: 0.8rem;
+                        letter-spacing: 0.14em;
                         text-align: center;
-                        white-space: nowrap;
-                    }
-
-                    .SubHeading:before,
-                    .SubHeading:after {
-                        width: 14px;
-                        height: 24px;
-                        top: 50%;
-                        transform: translateY(-50%);
-                    }
-
-                    .SubHeading:before {
-                        left: 14px;
-                    }
-
-                    .SubHeading:after {
-                        right: 14px;
                     }
                 }
 
@@ -411,6 +349,10 @@ const Hero = () => {
                     }
 
                     .heroLeft :global(div) {
+                        text-align: center;
+                    }
+
+                    .heroEyebrow {
                         text-align: center;
                     }
 
@@ -579,10 +521,6 @@ const Hero = () => {
 
                     .heroRight {
                         padding-top: 20px;
-                    }
-
-                    .heroParagraph h3 {
-                        font-size: 0.9rem;
                     }
                     .heroLeft{
                         margin-top:0;
