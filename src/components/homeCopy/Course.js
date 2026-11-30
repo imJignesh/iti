@@ -10,45 +10,55 @@ const courseData = [
         title: "IBDP",
         label: "IBDP",
         subtitle: "International Baccalaureate Diploma Programme",
-        details: ["Total Courses: 4", "|", "Online & In-Person"],
+        details: ["Online & In-Person"],
         img: "/images/course-bg1.webp",
         link: "/courses/ibdp-tutors-in-dubai",
+        text: "Our IBDP tutors support Grades 11 and 12 at HL and SL, including IAs, the Extended Essay and TOK, with one-to-one and small-group finals preparation.",
+        cta: "IBDP tutors in Dubai",
     },
     {
         number: "02.",
         title: "IB MYP",
         label: "IB MYP",
         subtitle: "Middle Years Programme",
-        details: ["Total Courses: 2", "|", "Online & In-Person"],
+        details: ["Online & In-Person"],
         img: "/images/course-bg2.webp",
         link: "/courses/myp-tutors-in-dubai",
+        text: "Our IB MYP tutors support Grades 6 to 10 in maths, sciences, languages and the personal project, with final eAssessment preparation in groups.",
+        cta: "IB MYP tutors",
     },
     {
         number: "03.",
-        title: "A Levels",
-        label: "A Levels",
+        title: "A-Levels",
+        label: "A-Levels",
         subtitle: "Advanced Levels",
-        details: ["Total Courses: 3", "|", "Online & In-Person"],
+        details: ["Online & In-Person"],
         img: "/images/course-bg3.webp",
         link: "/courses/a-level-tutors-in-dubai",
+        text: "Our A-Level tutors support Years 12 and 13 through AS and A2, with past papers, mock exams and customised resit preparation courses.",
+        cta: "A-Level tutors in Dubai",
     },
     {
         number: "04.",
         title: "IGCSE",
         label: "IGCSE",
         subtitle: "International General Certificate Of Secondary Education",
-        details: ["Total Courses: 3", "|", "Online & In-Person"],
+        details: ["Online & In-Person"],
         img: "/images/course-bg4.webp",
         link: "/courses/igcse-tutors-in-dubai",
+        text: "Our IGCSE tutors teach Years 9 to 11 to your exam board, Cambridge, Edexcel or AQA, with one-to-one tutoring and finals preparation.",
+        cta: "IGCSE tutors in Dubai",
     },
     {
         number: "05.",
         title: "Homeschooling",
         label: "Homeschooling",
         subtitle: "Private Candidacy",
-        details: ["Total Courses: 2", "|", "Online & In-Person"],
+        details: ["Online & In-Person"],
         img: "/images/course-bg5.webp",
         link: "/courses/homeschooling-tutors-in-dubai",
+        text: "Our homeschooling tutors offer structured support for homeschooled students and private candidates.",
+        cta: "Homeschooling support",
     },
 ];
 
@@ -150,17 +160,16 @@ const Course = () => {
                                         {/* Apply local module class */}
                                         <h3 className={styles.mainCardTitle}>{card.subtitle}</h3>
                                     </div>
+                                    <p className={styles.mainCardText}>{card.text}</p>
                                     {/* Apply local module class */}
                                     <div className={styles.mainCardDetails}>
                                         {card.details.map((d, i) => (
                                             <span key={i}>{d}</span>
                                         ))}
                                     </div>
-                                    <a href={card.link} className="nodecoration">
-                                        {/* Global Class used as string, local module class used with styles */}
-                                        <button className={`buttonSkyBlue ${styles.mainCardBtn}`}>
-                                            VIEW COURSE{" "}
-                                            <Image
+                                    <a href={card.link} className={`buttonSkyBlue ${styles.mainCardBtn}`}>
+                                        {card.cta}{" "}
+                                        <Image
                                                 src="/images/right-arrow-blue.webp"
                                                 width={40}
                                                 height={40}
@@ -168,7 +177,6 @@ const Course = () => {
                                                 loading="lazy"
                                                 alt="right arrow"
                                             />
-                                        </button>
                                     </a>
                                 </div>
                             </div>
