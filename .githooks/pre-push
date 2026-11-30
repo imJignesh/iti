@@ -1,0 +1,47 @@
+#!/bin/sh
+
+remote_name="${1:-origin}"
+branch="$(git branch --show-current)"
+
+case "$branch" in
+  ignitedev|nirmal-seo-fixes)
+    ;;
+  *)
+    # dev and main are integration branches; other branches are out of scope.
+    exit 0
+    ;;
+esac
+
+echo "Checking remote blog updates for $branch..."
+
+if ! git fetch --quiet "$remote_name" "$branch"; then
+  echo "Push cancelled: unable to check $remote_name/$branch."
+  exit 1
+fi
+
+remote_ref="$remote_name/$branch"
+
+if ! git show-ref --verify --quiet "refs/remotes/$remote_ref"; then
+  # Allow the first push when the remote branch does not exist yet.
+  exit 0
+fi
+
+missing_blog_commit="$(
+  git rev-list -n 1 \
+    "HEAD..$remote_ref" \
+    -- src/data/blog public/images/blogs
+)"
+
+if [ -n "$missing_blog_commit" ]; then
+  echo ""
+  echo "Push cancelled: local blog data is behind $remote_ref."
+  echo ""
+  echo "Save or stash any uncommitted work, then run:"
+  echo "  git pull --rebase $remote_name $branch"
+  echo ""
+  echo "Retry the push afterward."
+  exit 1
+fi
+
+echo "Blog data is synchronized."
+exit 0
