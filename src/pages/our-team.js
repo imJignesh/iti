@@ -147,8 +147,8 @@ const trainersData = [
     },
     {
         name: "BUSHRA",
-        experience: "5 Years",
-        image: "/images/team/bushra-team.webp",
+        experience: "5+ Years",
+        image: "/images/team/bushra-team-v2.webp",
         width: 409,
         height: 504,
         description: "Bushra Shaikh teaches Economics & Business Studies and holds Bachelor’s and Master’s degrees in Economics. She has five years of teaching experience across primary, secondary and senior secondary levels. She makes complex economic and business ideas easy to understand through interactive lessons, real-world examples and student-centred teaching. With a strong focus on analytical thinking, practical application and clear concepts, Bushra creates an engaging classroom that helps students build confidence, improve their problem-solving skills and develop a lasting interest in both subjects.",
