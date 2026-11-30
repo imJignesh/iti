@@ -42,8 +42,31 @@ const Hero = () => {
 
                                 <div className="heroParagraph">
                                     <b>
-                                        Curriculum-specific tutoring for IBDP, IB MYP, IGCSE, A-Levels and AP, conducted online or in person at our Dubai centres in Trade Centre and JLT.
+                                        Curriculum-specific tutoring for IBDP, IB MYP, IGCSE, A-Levels and AP, conducted online or in person at our Dubai centres in Trade Centre and JLT. Our tutors explain every topic clearly and give your child the right help at the right time, so they feel confident and exam-ready.
                                     </b>
+                                </div>
+
+                                <div className="buttonGroup">
+                                    <a href="/join-free-demo-class/" className="buttonBlue">
+                                        Get A Free Demo{" "}
+                                        <img
+                                            src="/images/right-arrow-skyblue.webp"
+                                            width={40}
+                                            height={40}
+                                            alt="Right arrow"
+                                            loading="eager"
+                                        />
+                                    </a>
+                                    <a href="/courses/" className="buttonSkyBlue">
+                                        Explore Classes{" "}
+                                        <img
+                                            src="/images/right-arrow-blue.webp"
+                                            width={40}
+                                            height={40}
+                                            alt="Right arrow"
+                                            loading="eager"
+                                        />
+                                    </a>
                                 </div>
                             </div>
 
@@ -71,29 +94,6 @@ const Hero = () => {
                                     >
                                         <source src="/videos/hero-banner-video-c1.mp4" type="video/mp4" />
                                     </video>
-                                </div>
-
-                                <div className="buttonGroup">
-                                    <a href="/join-free-demo-class/" className="buttonBlue">
-                                        Get A Free Demo{" "}
-                                        <img
-                                            src="/images/right-arrow-skyblue.webp"
-                                            width={40}
-                                            height={40}
-                                            alt="Right arrow"
-                                            loading="eager"
-                                        />
-                                    </a>
-                                    <a href="/courses/" className="buttonSkyBlue">
-                                        Explore Classes{" "}
-                                        <img
-                                            src="/images/right-arrow-blue.webp"
-                                            width={40}
-                                            height={40}
-                                            alt="Right arrow"
-                                            loading="eager"
-                                        />
-                                    </a>
                                 </div>
                             </div>
                         </div>
@@ -227,43 +227,6 @@ const Hero = () => {
                     opacity: 1;
                 }
 
-                .buttonGroup {
-                    position: absolute;
-                    top: 0vw;
-                    bottom: 1vw;
-                    right: 2vw;
-                    z-index: 9;
-                    display: flex;
-                    gap: 1vw;
-                    justify-content: flex-end;
-                    flex-direction: column;
-                    width: 17.5vw;
-                }
-
-                .buttonGroup :global(img) {
-                    width: 1.7vw;
-                    height: auto;
-                }
-
-                .buttonGroup :global(.buttonBlue),
-                .buttonGroup :global(.buttonSkyBlue) {
-                    text-transform: uppercase;
-                    cursor: pointer;
-                    z-index: 1;
-                    border: 0;
-                    justify-content: space-between;
-                    align-items: center;
-                    gap: 1vw;
-                    padding: 1vw 1.5vw;
-                    font-size: 1.1vw;
-                    font-weight: 600;
-                    text-decoration: none;
-                    transition: all .3s;
-                    display: flex;
-                    position: relative;
-                    overflow: hidden;
-                }
-
                 .heroEyebrow {
                     margin: 0 0 14px;
                     font-size: 1.05rem;
@@ -307,9 +270,6 @@ const Hero = () => {
                 }
 
                 @media (max-width: 1280px) {
-                    .heroRight .buttonGroup {
-                        gap: 0.8vw;
-                    }
                 }
 
                 @media (max-width: 1024px) {
@@ -339,13 +299,6 @@ const Hero = () => {
 
                     .heroRight {
                         justify-content: center;
-                    }
-
-                    .heroRight .buttonGroup {
-                        top: 0vw;
-                        bottom: 1vw;
-                        right: 19vw;
-                        width: 31vw;
                     }
 
                     .heroLeft :global(div) {
@@ -394,11 +347,6 @@ const Hero = () => {
 
                         clip-path: none !important;
                         animation: none !important;
-                    }
-
-                    .heroRight .buttonGroup {
-                        left: 40%;
-                        right: 15%;
                     }
 
                     .heroTitle {
@@ -462,15 +410,6 @@ const Hero = () => {
                         margin: 0 auto;
                     }
 
-                    .heroRight .buttonGroup :global(.buttonBlue),
-                    .heroRight .buttonGroup :global(.buttonSkyBlue) {
-                        justify-content: space-around;
-                    }
-
-                    .heroRight .buttonGroup :global(img) {
-                        width: 7vw;
-                    }
-
                     .heroLeft .heroTitle {
                         font-size: 25px;
                         margin: 15px auto;
@@ -483,22 +422,6 @@ const Hero = () => {
                         max-width: 95vw;
                         display: inline-block;
                         padding-bottom: 10px;
-                    }
-
-                    .heroRight .buttonGroup {
-                        justify-content: flex-end;
-                        gap: 3vw;
-                        width: 55vw;
-                        bottom: 0;
-                        left: auto;
-                        right: 6vw;
-                    }
-
-                    .heroRight .buttonGroup :global(.buttonBlue),
-                    .heroRight .buttonGroup :global(.buttonSkyBlue) {
-                        font-size: 1rem;
-                        font-weight: 600;
-                        padding: 8px 15px;
                     }
 
                     .heroLeft :global(div) {
@@ -540,29 +463,8 @@ const Hero = () => {
                         display: inline-block;
                     }
 
-                    .heroRight .buttonGroup {
-                        justify-content: flex-end;
-                        gap: 1vw;
-                        width: 53vw;
-                        bottom: 0;
-                        left: auto;
-                        right: 8vw;
-                    }
-
                     .heroLeft :global(div) {
                         padding-top: 7px;
-                    }
-
-                    .heroRight .buttonGroup :global(.buttonBlue),
-                    .heroRight .buttonGroup :global(.buttonSkyBlue) {
-                        font-size: 0.8rem;
-                    }
-
-                  
-
-                    .buttonGroup :global(.buttonBlue),
-                    .buttonGroup :global(.buttonSkyBlue) {
-                        border-radius: 5vw;
                     }
                 }
 
@@ -583,11 +485,56 @@ const Hero = () => {
                     .heroLeft :global(div) {
                         padding-top: 0px;
                     }
+                }
 
-                    .heroRight .buttonGroup :global(.buttonBlue),
-                    .heroRight .buttonGroup :global(.buttonSkyBlue) {
-                        font-size: 0.8rem;
-                        padding: 8px 10px;
+                .buttonGroup {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 14px;
+                    margin-top: 28px;
+                }
+
+                .buttonGroup :global(.buttonBlue),
+                .buttonGroup :global(.buttonSkyBlue) {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 18px;
+                    min-width: 230px;
+                    padding: 10px 14px 10px 24px;
+                    border: 0;
+                    font-size: 1rem;
+                    font-weight: 600;
+                    text-transform: uppercase;
+                    text-decoration: none;
+                    cursor: pointer;
+                    overflow: hidden;
+                    transition: all 0.3s;
+                }
+
+                .buttonGroup :global(img) {
+                    width: 32px;
+                    height: auto;
+                }
+
+                @media (max-width: 991px) {
+                    .heroLeft .buttonGroup {
+                        justify-content: center;
+                        margin: 18px 0 22px;
+                    }
+                }
+
+                @media (max-width: 575px) {
+                    .buttonGroup :global(.buttonBlue),
+                    .buttonGroup :global(.buttonSkyBlue) {
+                        min-width: 0;
+                        width: min(260px, 80vw);
+                        font-size: 0.85rem;
+                        border-radius: 30px;
+                    }
+
+                    .buttonGroup :global(img) {
+                        width: 28px;
                     }
                 }
             `}</style>
