@@ -24,6 +24,7 @@ const SubjectsCard = dynamic(() => import('@/components/myp/SubjectCard'));
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import { getMarqueeData } from "@/data/marqueeConfig";
+import CourseCentres from "@/components/shared/CourseCentres";
 import {
   getCourseGalleryData,
   getStartStepsData,
@@ -167,6 +168,8 @@ const MYP = () => {
             <StartSteps config={getStartStepsData('myp')} />
           </section>
         </LazySection>
+
+        <CourseCentres title="Our IB MYP Centres in Dubai" intro="Take MYP lessons in person at either centre, or study online." />
 
         <LazySection>
           <section data-scroll-section>

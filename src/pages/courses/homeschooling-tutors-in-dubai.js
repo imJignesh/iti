@@ -28,6 +28,7 @@ import { getSubjectCardData } from '@/data/subjectCardConfig';
 import { getTrainersData } from '@/data/trainersData';
 import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import CourseCentres from "@/components/shared/CourseCentres";
 import {
   getCourseGalleryData,
   getStartStepsData,
@@ -557,6 +558,8 @@ const HomeSchooling = ({ headerHeight, faqConfig }) => {
         <LazySection>
           <StartSteps config={getStartStepsData('homeschooling')} />
         </LazySection>
+
+        <CourseCentres title="Where We Support Homeschoolers in Dubai" intro="Private candidates and homeschooled students can learn at either centre, or online." />
 
         <LazySection>
           <section data-scroll-section>

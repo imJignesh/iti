@@ -25,6 +25,7 @@ const ReviewsSection = dynamic(() => import('@/components/a-level/ReviewsSection
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import { getMarqueeData } from "@/data/marqueeConfig";
+import CourseCentres from "@/components/shared/CourseCentres";
 import {
   getCourseGalleryData,
   getStartStepsData,
@@ -258,6 +259,8 @@ const ALEVEL = ({ headerHeight }) => {
             <StartSteps config={getStartStepsData('aLevel')} />
           </section>
         </LazySection>
+
+        <CourseCentres title="Our A-Level Centres in Dubai" intro="Take AS and A-Level classes in person at either centre, or study online." />
 
         <LazySection>
           <section data-scroll-section>

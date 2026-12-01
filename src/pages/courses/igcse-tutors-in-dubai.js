@@ -20,6 +20,7 @@ const SubjectsCard = dynamic(() => import('@/components/igcse/SubjectCard'));
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import { getMarqueeData } from "@/data/marqueeConfig";
+import CourseCentres from "@/components/shared/CourseCentres";
 const UniImagesCard = dynamic(() => import('@/components/igcse/universityCrad'));
 const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
 const StartSteps = dynamic(() => import('@/components/shared/StartSteps'));
@@ -253,6 +254,8 @@ const IGCSE = ({ headerHeight }) => {
             <StartSteps config={getStartStepsData('igcse')} />
           </section>
         </LazySection>
+
+        <CourseCentres title="Our IGCSE Centres in Dubai" intro="Take IGCSE classes in person at either centre, or study online." />
 
         <LazySection>
           <section data-scroll-section>

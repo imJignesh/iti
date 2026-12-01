@@ -27,6 +27,7 @@ import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import SEO from "@/components/SEO";
 import JsonLd from "@/components/JsonLd";
 import { getMarqueeData } from "@/data/marqueeConfig";
+import CourseCentres from "@/components/shared/CourseCentres";
 import {
   getCourseGalleryData,
   getStartStepsData,
@@ -248,6 +249,8 @@ const IBDP = ({ headerHeight }) => {
             <StartSteps config={getStartStepsData('ibdp')} />
           </section>
         </LazySection>
+
+        <CourseCentres title="Our IBDP Centres in Dubai" intro="Take your IB Diploma lessons in person at either centre, or study online." />
 
         <LazySection>
           <section data-scroll-section>
