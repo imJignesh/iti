@@ -255,7 +255,7 @@ const IGCSE = ({ headerHeight }) => {
           </section>
         </LazySection>
 
-        <CourseCentres title="Our IGCSE Centres in Dubai" intro="Take IGCSE classes in person at either centre, or study online." />
+        <CourseCentres title="Our IGCSE Centres in Dubai" intro="Take IGCSE classes in person at either centre." />
 
         <LazySection>
           <section data-scroll-section>

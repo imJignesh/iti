@@ -260,7 +260,7 @@ const ALEVEL = ({ headerHeight }) => {
           </section>
         </LazySection>
 
-        <CourseCentres title="Our A-Level Centres in Dubai" intro="Take AS and A-Level classes in person at either centre, or study online." />
+        <CourseCentres title="Our A-Level Centres in Dubai" intro="Take AS and A-Level classes in person at either centre." />
 
         <LazySection>
           <section data-scroll-section>

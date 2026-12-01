@@ -169,7 +169,7 @@ const MYP = () => {
           </section>
         </LazySection>
 
-        <CourseCentres title="Our IB MYP Centres in Dubai" intro="Take MYP lessons in person at either centre, or study online." />
+        <CourseCentres title="Our IB MYP Centres in Dubai" intro="Take MYP lessons in person at either centre." />
 
         <LazySection>
           <section data-scroll-section>

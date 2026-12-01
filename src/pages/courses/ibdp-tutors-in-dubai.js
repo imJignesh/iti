@@ -250,7 +250,7 @@ const IBDP = ({ headerHeight }) => {
           </section>
         </LazySection>
 
-        <CourseCentres title="Our IBDP Centres in Dubai" intro="Take your IB Diploma lessons in person at either centre, or study online." />
+        <CourseCentres title="Our IBDP Centres in Dubai" intro="Take your IB Diploma lessons in person at either centre." />
 
         <LazySection>
           <section data-scroll-section>

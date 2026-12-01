@@ -559,7 +559,7 @@ const HomeSchooling = ({ headerHeight, faqConfig }) => {
           <StartSteps config={getStartStepsData('homeschooling')} />
         </LazySection>
 
-        <CourseCentres title="Where We Support Homeschoolers in Dubai" intro="Private candidates and homeschooled students can learn at either centre, or online." />
+        <CourseCentres title="Where We Support Homeschoolers in Dubai" intro="Private candidates and homeschooled students can learn at either centre." />
 
         <LazySection>
           <section data-scroll-section>
