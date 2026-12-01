@@ -22,8 +22,7 @@ export default function IgniteAchievementsCardGrid({ config }) {
     description,
     stats,
     buttonText = "GET A FREE DEMO",
-    buttonLink = "/join-free-demo/",
-    altText = "achievements",
+    buttonLink = "/join-free-demo-class",
   } = config;
 
   return (
@@ -176,7 +175,7 @@ export default function IgniteAchievementsCardGrid({ config }) {
                   marginLeft: "2.1rem "
                 }}
               >
-                <img src="/assets/arrowright.webp" alt={altText} width={16} height={16} />
+                <img src="/assets/arrowright.webp" alt="Arrow icon on the free demo button" width={16} height={16} />
               </div>
             </button>
           </a>

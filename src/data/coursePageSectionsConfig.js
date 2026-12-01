@@ -78,7 +78,7 @@ export const yearPlannerConfig = {
     subHeading: "IBDP SUCCESS STRATEGIES",
     title: "Make the IB Diploma Easier with These 6 Tips",
     description:
-      "The IB Diploma has a lot to handle: six subjects, internal assessments, the EE, and TOK. With a clear plan and the right support, it becomes much easier. Many students also work with IB tutors in Dubai to stay on track.",
+      <>The IB Diploma has a lot to handle: six subjects, internal assessments, the EE, and TOK. With a clear plan and the right support, it becomes much easier. Many students also work with <a href="/ib-curriculum-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB tutors in Dubai</a> to stay on track.</>,
     items: [
       {
         period: "MAKE A SIMPLE STUDY ROUTINE",
@@ -283,7 +283,7 @@ export const startStepsConfig = {
       {
         number: "3",
         title: "Follow your study plan",
-        text: "Learn one-on-one or in a small group, online or at our Sheikh Zayed Road or JLT centre.",
+        text: <>Learn one-on-one or in a small group, online or at our <a href="/tutors-in-sheikh-zayed-road-dubai" style={{ textDecoration: "underline", color: "inherit" }}>Sheikh Zayed Road</a> or <a href="/tutors-in-jlt-dubai" style={{ textDecoration: "underline", color: "inherit" }}>JLT</a> centre.</>,
       },
     ],
   },

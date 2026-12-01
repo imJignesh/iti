@@ -76,7 +76,7 @@ export const subjectPages = {
   },
 
   "ibdp": {
-    title: "Top-Rated IBDP Tutors in Dubai:<br /> Trusted by 2,000+ Students",
+    title: "Top-Rated IBDP Tutors in Dubai:<br /> Trusted by 2600+ Students",
     subtitle: "Max Out To 45 Scores In IBDP",
     description: "Want to score higher in your IB Diploma? Our expert IBDP tutors in Dubai are here to help. We cover all subjects with easy lessons, detailed study notes, and regular tests, so you stay confident and see real progress.",
     infoRow: [
@@ -93,7 +93,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed <br /> Road & JLT"
       }
     ],
     buttons: [

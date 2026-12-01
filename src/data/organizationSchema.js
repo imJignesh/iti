@@ -15,7 +15,7 @@ export const organizationSchemaNodes = [
     "image": "https://ignitetraininginstitute.com/images/hero-banner-video-c1-poster.webp",
     "description": "Ignite Training Institute is a tuition centre in Dubai that has helped students with exam preparation since 2015. We teach IGCSE, A-Level, IBDP, IB MYP and AP, and we also support ACT preparation and homeschooling (private candidacy) for students in Grades 6 to 13. Families choose our tutoring centre in Dubai for experienced tutors, clear study plans, past paper practice and mock exams, in one-to-one or small-group classes, online or in person. We have two centres, one on Sheikh Zayed Road near Emirates Towers Metro and one in Jumeirah Lakes Towers (JLT), and our tutors cover Cambridge, Edexcel and AQA. Book a free demo class to meet a tutor first.",
     "foundingDate": "2015",
-    "email": "hello@ignitetraininginstitute.com",
+    "email": "connect@ignitetraininginstitute.com",
     "telephone": "+971588589958",
     "founder": {
       "@id": "https://ignitetraininginstitute.com/#founder"
@@ -60,7 +60,7 @@ export const organizationSchemaNodes = [
         "@type": "ContactPoint",
         "contactType": "customer service",
         "telephone": "+971588589958",
-        "email": "hello@ignitetraininginstitute.com",
+        "email": "connect@ignitetraininginstitute.com",
         "areaServed": "AE",
         "availableLanguage": [
           "English",
@@ -110,7 +110,7 @@ export const organizationSchemaNodes = [
     "image": "https://ignitetraininginstitute.com/images/hero-banner-video-c1-poster.webp",
     "logo": "https://ignitetraininginstitute.com/images/logo.webp",
     "telephone": "+971588589958",
-    "email": "hello@ignitetraininginstitute.com",
+    "email": "connect@ignitetraininginstitute.com",
     "description": "Ignite Training Institute is a tuition centre on Sheikh Zayed Road, Dubai, in Al Moosa Tower 1, near Emirates Towers Metro. Students from DIFC, Trade Centre, Business Bay and nearby areas can join one-to-one or small-group classes with experienced tutors in IGCSE, A-Level, IBDP, IB MYP and AP. This tutoring centre in Dubai also supports ACT preparation and homeschooling for private candidates. Each student gets a clear study plan, past paper practice, mock exams and regular progress checks, with Cambridge, Edexcel and AQA covered. Classes run in person at the centre or online, and parents can book a free demo class before they decide to join.",
     "address": {
       "@type": "PostalAddress",
@@ -186,7 +186,7 @@ export const organizationSchemaNodes = [
     "image": "https://ignitetraininginstitute.com/images/hero-banner-video-c1-poster.webp",
     "logo": "https://ignitetraininginstitute.com/images/logo.webp",
     "telephone": "+971588589958",
-    "email": "hello@ignitetraininginstitute.com",
+    "email": "connect@ignitetraininginstitute.com",
     "description": "Ignite Training Institute is a tuition centre in Jumeirah Lakes Towers (JLT), Dubai, at Tiffany Tower, Level 11, Cluster W. Our JLT tutors serve families in Dubai Marina, JBR, The Greens and nearby communities with one-to-one and small-group tutoring for IGCSE, A-Level, IBDP, IB MYP and AP. As a tutoring centre in Dubai, we also support ACT preparation and homeschooling for private candidates. Every student follows a clear study plan with past paper practice, mock exams and regular progress checks, covering Cambridge, Edexcel and AQA. Students can join in person at the JLT centre or online, and a free demo class is available before enrolment.",
     "address": {
       "@type": "PostalAddress",

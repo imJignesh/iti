@@ -1,10 +1,22 @@
 "use client";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { Plus, Minus, ChevronDown, ChevronUp } from "lucide-react";
 
 export default function SubjectSupport({ config = {} }) {
   const [activeIndex, setActiveIndex] = useState(null);
   const [hoveredIndex, setHoveredIndex] = useState(null);
+
+  // Only one layout goes into the page, so headings and text are not repeated.
+  // The server renders the desktop one; phones switch after load.
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const query = window.matchMedia("(max-width: 768px)");
+    const update = () => setIsMobile(query.matches);
+    update();
+    query.addEventListener("change", update);
+    return () => query.removeEventListener("change", update);
+  }, []);
 
   const toggleAccordion = (index) => {
     setActiveIndex(activeIndex === index ? null : index);
@@ -22,6 +34,7 @@ export default function SubjectSupport({ config = {} }) {
 
   return (
     <>
+      {!isMobile && (
       <div className="px-3 fade-in-section desktop-version"
         data-scroll
         data-scroll-class="is-inview"
@@ -223,8 +236,10 @@ export default function SubjectSupport({ config = {} }) {
           </div>
         </div>
       </div>
+      )}
 
       {/* Mobile Version */}
+      {isMobile && (
       <div className="mobile-version py-4 px-3 fade-in-section"
         data-scroll
         data-scroll-class="is-inview"
@@ -362,7 +377,7 @@ export default function SubjectSupport({ config = {} }) {
                       }}
                     >
                       <div style={{ position: "relative", zIndex: 2 }}>
-                        <h3
+                        <div
                           className="fw-bold mb-3 d-flex justify-content-between align-items-center"
                           style={{
                             fontSize: "25px",
@@ -384,9 +399,9 @@ export default function SubjectSupport({ config = {} }) {
                           >
                             {activeIndex === index ? <ChevronUp size={24} /> : <ChevronDown size={24} />}
                           </span>
-                        </h3>
+                        </div>
 
-                        <h3 className="fw-bold mb-3" style={{
+                        <div className="fw-bold mb-3" style={{
                           fontSize: "1.1rem",
                           color: "#ffffff",
                           letterSpacing: "1px",
@@ -394,7 +409,7 @@ export default function SubjectSupport({ config = {} }) {
                           textTransform: "uppercase",
                         }}>
                           {item?.title}
-                        </h3>
+                        </div>
 
                         <hr style={{
                           border: "none",
@@ -477,6 +492,7 @@ export default function SubjectSupport({ config = {} }) {
           </div>
         </div>
       </div>
+      )}
 
       <style jsx>{`
         @media (min-width: 1200px) and (max-width: 1919px) {

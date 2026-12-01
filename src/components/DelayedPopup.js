@@ -331,7 +331,7 @@ const DelayedPopup = () => {
                                 marginLeft: "2.1rem "
                             }}
                         >
-                            <img src="/assets/arrowright.webp" alt="ibdp tutor in dubai" width={16} height={16} />
+                            <img src="/assets/arrowright.webp" alt="Submit arrow icon" width={16} height={16} />
                         </div>
                     </button>
 

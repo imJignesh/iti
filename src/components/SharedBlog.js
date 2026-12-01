@@ -6,6 +6,10 @@ import fallbackPosts from "../data/blog/top-posts.json";
  * SHARED BLOG COMPONENT
  * Self-contained: styles live inside <style jsx> — no external CSS file needed.
  */
+// WordPress sends titles with HTML codes (&#038;, &#8217;); show the real characters.
+const decodeCodes = (text = "") =>
+    text.replace(/&#(\d+);/g,(_, code) => String.fromCharCode(code)).replace(/&amp;/g, "&");
+
 const SharedBlog = ({
     title,
     subtitle = "Dive Into Our Signature Blogs",
@@ -127,8 +131,8 @@ const SharedBlog = ({
                                             />
                                         </a>
                                         <div className="blogCardContent">
-                                            <div className="blogCardTitle">{blog.title}</div>
-                                            <div className="blogCardDesc">{blog.desc}</div>
+                                            <div className="blogCardTitle">{decodeCodes(blog.title)}</div>
+                                            <div className="blogCardDesc">{decodeCodes(blog.desc)}</div>
                                             <span className="blogCardLine"></span>
                                             <a href={`/blog/${blog.link}`} className="nodecoration">
                                                 <button className="blogReadMoreBtn buttonSkyBlue">

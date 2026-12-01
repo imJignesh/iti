@@ -16,7 +16,6 @@ export default function SubjectCard({ config = {} }) {
     bubblePadding = "10px 55px",
     bubblePadding1199 = "10px 30px",
     bubblePaddingMobile = "0.5rem 1rem",
-    altText = "bg-shape",
     subjectLinks,
     background = "linear-gradient(90deg, #00A491 0%, #003E37 127.82%)",
     innerPadding = "85px 30px",
@@ -154,14 +153,14 @@ export default function SubjectCard({ config = {} }) {
             data-scroll-repeat="true"
             data-scroll-offset="-10%"
             src="/images/rectangle-bg4.webp"
-            alt={altText}
+            alt="Decorative background shape"
             className="subjects-card1-bg-rect"
             width="585"
             height="120"
           />
           <img
             src="/assets/lb.webp"
-            alt={altText}
+            alt="Decorative background shape"
             className="subjects-card1-bg-rect"
             width="383"
             height="108"
@@ -172,7 +171,7 @@ export default function SubjectCard({ config = {} }) {
               data-scroll-class="is-clipped"
               data-scroll-offset="-10%"
               src={isMobile ? "/assets/lb.webp" : "/assets/rm.webp"}
-              alt={altText}
+              alt="Decorative background shape"
               className="subjects-card1-bg-rect"
               width={isMobile ? 383 : 444}
               height="108"

@@ -42,7 +42,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "a level tutors in dubai"
   },
 
@@ -85,7 +85,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "a level tutors copy"
   },
 
@@ -95,7 +95,7 @@ export const cardGridConfigs = {
     description: "Every result here comes from the hard work of our IBDP students. Here’s a look at what we’ve achieved together over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -119,7 +119,7 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
+        number: "2600+",
         title: "Student Success Stories",
         description: "Trusted outcomes through personalised IBDP student journeys",
         bgImage: "/assets/linear4.webp",
@@ -128,7 +128,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "ibdp tutors in dubai"
   },
 
@@ -171,7 +171,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "ibdp tutors copy"
   },
 
@@ -214,7 +214,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "igcse tutors in dubai"
   },
 
@@ -257,7 +257,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "igcse tutors copy"
   },
 
@@ -300,7 +300,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "myp tutors in dubai"
   },
 
@@ -343,7 +343,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "myp tutors copy"
   },
 
@@ -386,7 +386,7 @@ export const cardGridConfigs = {
       }
     ],
     buttonText: "GET A FREE DEMO",
-    buttonLink: "/join-free-demo/",
+    buttonLink: "/join-free-demo-class",
     altText: "homeschooling tutors"
   },
 };

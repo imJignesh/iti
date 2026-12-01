@@ -199,7 +199,7 @@ function OurPromise({ config = {}, titleContent }) {
                   marginLeft: "2.1rem",
                 }}
               >
-                <img src="/assets/arrowright.webp" alt="ignite" width={16} height={14} />
+                <img src="/assets/arrowright.webp" alt="Arrow icon on the free demo button" width={16} height={14} />
               </div>
             </button>
           </a>

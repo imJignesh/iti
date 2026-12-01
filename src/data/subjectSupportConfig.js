@@ -43,7 +43,7 @@ export const subjectSupportConfig = {
           "Early help with your IA and EE",
           "End-of-summer test to show where you stand"
         ],
-        description: "A 6-week head start in July and August, with 24 hours of teaching in each subject. It’s ideal if you’re starting the IB Diploma Programme, especially if you’re coming from IGCSE or another curriculum. You’ll learn how IB questions work and feel ready before school begins. Students moving from the Middle Years Programme can also explore our IB MYP tutors in Dubai to prepare for the transition to the Diploma Programme."
+        description: <>A 6-week head start in July and August, with 24 hours of teaching in each subject. It’s ideal if you’re starting the IB Diploma Programme, especially if you’re coming from IGCSE or another curriculum. You’ll learn how IB questions work and feel ready before school begins. Students moving from the Middle Years Programme can also explore our <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB MYP tutors in Dubai</a> to prepare for the transition to the Diploma Programme.</>
       },
       {
         title: "IBDP Spring Revision Course",
