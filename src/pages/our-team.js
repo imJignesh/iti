@@ -347,7 +347,7 @@ const OurTeam = ({ headerHeight }) => {
                                     <h2>Meet The Dedicated Educators {!isMobileDevice && <br />} Driving Student Success</h2>
                                     <p>Get to know the passionate experts whose knowledge, guidance, & commitment inspire students to achieve their full potential.</p>
                                     <div className={styles['cta-buttons']}>
-                                        <a href="/our-team">
+                                        <a href="/career">
                                             <button className={styles['cta-button']}>
                                                 <span>Join Our Team</span>
                                                 <div className={styles.buttonIcon}><ArrowRight size={20} /></div>
