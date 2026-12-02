@@ -14,16 +14,16 @@ export default function TeamBanner() {
       }}
     >
       <Image
-        src="/images/ourteam-desktop.webp"
-        alt="Our Team Desktop"
+        src="/images/course-gallery/ignite-team-group.webp"
+        alt="The Ignite Training Institute team at the Dubai centre"
         fill
         priority
         className="desktop-banner-img"
         style={{ objectFit: 'cover' }}
       />
       <Image
-        src="/images/ourteam-mobile.webp"
-        alt="Our Team Mobile"
+        src="/images/course-gallery/ignite-team-group.webp"
+        alt="The Ignite Training Institute team at the Dubai centre"
         fill
         priority
         className="mobile-banner-img"
