@@ -44,7 +44,9 @@ export default function TeamBanner() {
         >
           OUR TEAM
         </h1>
-        <p className="subHeading">HOME // OUR TEAM</p>
+        <p className="subHeading">
+          <a href="/" style={{ color: "inherit", textDecoration: "none" }}>HOME</a> // OUR TEAM
+        </p>
       </div>
     </section>
   );
