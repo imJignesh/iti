@@ -7,7 +7,7 @@ const locations = [
     name: "Ignite Training Institute",
     area: "Sheikh Zayed Road",
     pageUrl: "/tutors-in-sheikh-zayed-road-dubai",
-    mapEmbedUrl: "https://www.google.com/maps?cid=4950330766112063708&output=embed",
+    mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.6010810897133!2d55.2777655!3d25.2166721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43b8f8e29eb3%3A0x44b31b9a92cc00dc!2sIgnite%20Training%20Institute!5e0!3m2!1sen!2sin!4v1774356673335!5m2!1sen!2sin",
     address: "1503, Al Moosa Tower 1, Sheikh Zayed Road, Near Emirates Towers Metro (Sea Side), Dubai",
     directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=Ignite+Training+Institute%2C+Al+Moosa+Tower+1%2C+Sheikh+Zayed+Road%2C+Dubai&destination_place_id=ChIJs57i-LhDXz4R3ADMkpobs0Q",
     reviewsUrl: "https://www.google.com/maps/place/?q=place_id%3AChIJs57i-LhDXz4R3ADMkpobs0Q",
