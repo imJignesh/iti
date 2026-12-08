@@ -473,7 +473,7 @@ const HomeSchooling = ({ headerHeight, faqConfig }) => {
       />
 
       {/* 3. APPLY the style for paddingTop to the scroll container */}
-      <div className='overflow-hidden innerpage page-content-padding'>
+      <div className='overflow-hidden innerpage page-content-padding courseEyebrows courseCopy'>
         <section className="hero-section">
           <div className="hero-container">
             {/* LCP Image moved here for immediate painting (SSR) */}

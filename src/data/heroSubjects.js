@@ -259,6 +259,7 @@ export const subjectPages = {
 
   "homeschooling": {
     title: "Homeschooling in UAE: Expert Tutors for<br /> IGCSE & A-Level Private Candidates",
+    eyebrowAboveTitle: true,
     subtitle: "IGCSE, A-Levels, & AP Supported",
     description: "Your child's education doesn't have to follow the traditional school path. Our expert homeschool tutors in Dubai work with you one step at a time - across IGCSE, A-Levels, and AP - to build confidence, close gaps, and keep university pathways open.",
     infoRow: [
