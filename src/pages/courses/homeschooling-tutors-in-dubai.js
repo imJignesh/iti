@@ -1,4 +1,5 @@
 import LazySection from "@/components/LazySection";
+import RevealOnView from "@/components/shared/RevealOnView";
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
 import dynamic from 'next/dynamic';
@@ -474,6 +475,7 @@ const HomeSchooling = ({ headerHeight, faqConfig }) => {
 
       {/* 3. APPLY the style for paddingTop to the scroll container */}
       <div className='overflow-hidden innerpage page-content-padding courseEyebrows courseCopy'>
+        <RevealOnView scope=".courseCopy" />
         <section className="hero-section">
           <div className="hero-container">
             {/* LCP Image moved here for immediate painting (SSR) */}

@@ -583,3 +583,10 @@ option {
 .courseCopy .col-md-6 > p.desc {
   color: var(--blue-color) !important;
 }
+
+/* Course pages: shown once the element has entered the screen (see RevealOnView) */
+.courseCopy .fade-in-section[data-seen] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
