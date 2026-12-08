@@ -546,7 +546,8 @@ export const faqSections = {
     "faqData": [
       {
         "question": "Can I homeschool my kids in Dubai?",
-        "answer": "For most expat families, yes, in practice. There’s no single “homeschooling licence” you apply for, and many parents run homeschooling in UAE through an accredited online school or a structured self-study plan. The catch is that the rules aren’t spelled out clearly in one place, and what you read online often contradicts itself. Before you pull a child out of school, ask KHDA or the Ministry of Education what applies to your situation, and ask the British Council about exam access."
+        "answer": "For most expat families, yes, in practice. There’s no single “homeschooling licence” you apply for, and many parents run homeschooling in UAE through an accredited online school or a structured self-study plan. The catch is that the rules aren’t spelled out clearly in one place, and what you read online often contradicts itself. Before you pull a child out of school, ask KHDA or the Ministry of Education what applies to your situation, and ask the British Council about exam access.",
+        "links": {"homeschooling in UAE":"/blog/homeschooling-in-uae"}
       },
       {
         "question": "How much does homeschooling in Dubai cost?",
@@ -562,11 +563,13 @@ export const faqSections = {
       },
       {
         "question": "Online school or a tutor?",
-        "answer": "Often it’s both. An accredited online school gives you the full curriculum and a routine. A tutor deals with the subjects where your child is stuck, such as maths or chemistry, without replacing the school. Our IGCSE tutors in Dubai work this way alongside online providers, and older students can move on to A Level tutors in Dubai or IBDP tutors in Dubai later."
+        "answer": "Often it’s both. An accredited online school gives you the full curriculum and a routine. A tutor deals with the subjects where your child is stuck, such as maths or chemistry, without replacing the school. Our IGCSE tutors in Dubai work this way alongside online providers, and older students can move on to A Level tutors in Dubai or IBDP tutors in Dubai later.",
+        "links": {"IGCSE tutors in Dubai":"/courses/igcse-tutors-in-dubai","A Level tutors in Dubai":"/courses/a-level-tutors-in-dubai","IBDP tutors in Dubai":"/courses/ibdp-tutors-in-dubai"}
       },
       {
         "question": "How do I register as a private candidate for IGCSE in Dubai?",
-        "answer": "A private candidate IGCSE student normally sits the exams at a British Council exam centre. Registration deadlines are fixed and close months before each exam series, and late entries are often refused. If your child is still enrolled in a school, you may need a No Objection Certificate (NOC) from them first. Our advice is to start the paperwork well ahead of time."
+        "answer": "A private candidate IGCSE student normally sits the exams at a British Council exam centre. Registration deadlines are fixed and close months before each exam series, and late entries are often refused. If your child is still enrolled in a school, you may need a No Objection Certificate (NOC) from them first. Our advice is to start the paperwork well ahead of time.",
+        "links": {"private candidate IGCSE":"/courses/igcse-tutors-in-dubai"}
       },
       {
         "question": "Which curriculum should we pick for IGCSE homeschooling?",
