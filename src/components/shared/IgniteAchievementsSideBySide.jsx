@@ -44,9 +44,9 @@ export default function IgniteAchievementsSideBySide({ config }) {
           data-scroll-class="is-inview"
           data-scroll-repeat
           style={{ "--reveal-delay": "0.2s" }}>
-          <h2 className="SubHeading testSubheading">OUR ACHIEVEMENTS</h2>
+          <div className="SubHeading testSubheading eyebrowTag">OUR ACHIEVEMENTS</div>
 
-          <h3
+          <h2
             data-scroll
             data-scroll-class="is-inview"
             data-scroll-repeat="true"
@@ -63,7 +63,7 @@ export default function IgniteAchievementsSideBySide({ config }) {
                 </span>
               );
             })}
-          </h3>
+          </h2>
 
           <p className="mx-auto fade-in-section"
             data-scroll
@@ -93,10 +93,10 @@ export default function IgniteAchievementsSideBySide({ config }) {
             <div className="left-content">
               <div className="mb-4">
                 <div className="mb-3">
-                  <h2 className="SubHeading testSubheading">OUR ACHIEVEMENTS</h2>
+                  <div className="SubHeading testSubheading eyebrowTag">OUR ACHIEVEMENTS</div>
                 </div>
 
-                <h3
+                <h2
                   data-scroll
                   data-scroll-class="is-inview"
                   data-scroll-repeat="true"
@@ -113,7 +113,7 @@ export default function IgniteAchievementsSideBySide({ config }) {
                       </span>
                     );
                   })}
-                </h3>
+                </h2>
 
                 <p className="lh-sm mb-4 fade-in-section w-80"
                   data-scroll

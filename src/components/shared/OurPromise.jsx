@@ -138,9 +138,9 @@ function OurPromise({ config = {}, titleContent }) {
               className="fade-in-section"
               style={{ "--reveal-delay": "0.1s" }}
             >
-              <h2 className="SubHeading testSubheading">OUR PROMISE</h2>
+              <div className="SubHeading testSubheading eyebrowTag">OUR PROMISE</div>
             </div>
-            <h3
+            <h2
               data-scroll
               data-scroll-class="is-inview"
               data-scroll-repeat="true"

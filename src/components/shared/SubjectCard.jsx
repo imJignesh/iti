@@ -59,12 +59,12 @@ export default function SubjectCard({ config = {} }) {
             className="fade-in-section"
             style={{ "--reveal-delay": "0.1s" }}
           >
-            <h2 className="SubHeading testSubheading">{subHeading}
-            </h2>
+            <div className="SubHeading testSubheading eyebrowTag">{subHeading}
+            </div>
           </div>
           {titleTag === "h3" ? (
             titleVariant === "freedemo" ? (
-              <h3
+              <h2
                 data-scroll
                 data-scroll-class="is-inview"
                 data-scroll-repeat="true"
@@ -74,9 +74,9 @@ export default function SubjectCard({ config = {} }) {
                 In-Depth Tutoring That Makes Every
                 {isMobile ? " " : <br />}
                 <span className="highlight"> Subject</span> Clear
-              </h3>
+              </h2>
             ) : titleMobileBreak && titleBefore ? (
-              <h3
+              <h2
                 data-scroll
                 data-scroll-class="is-inview"
                 data-scroll-repeat="true"
@@ -87,9 +87,9 @@ export default function SubjectCard({ config = {} }) {
                 {isMobile ? " " : <br />}
                 <span className="highlight">{highlightWord}</span>
                 {titleAfter}
-              </h3>
+              </h2>
             ) : (
-              <h3
+              <h2
                 data-scroll
                 data-scroll-class="is-inview"
                 data-scroll-repeat="true"

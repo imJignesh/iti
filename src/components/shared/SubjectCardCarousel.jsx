@@ -139,11 +139,11 @@ export default function SubjectCardCarousel({ config = {} }) {
 
         <div className="subjectLeft">
           <span className="subjectHeader">
-            <h2 className="SubHeading">SUBJECTS WE SUPPORT</h2>
+            <div className="SubHeading eyebrowTag">SUBJECTS WE SUPPORT</div>
           </span>
-          <h3 className="subjectTitle">
+          <h2 className="subjectTitle">
             {title}
-          </h3>
+          </h2>
         </div>
 
         <div className="subjectRight" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>

@@ -58,9 +58,9 @@ export default function SubjectSupport({ config = {} }) {
                 data-scroll-repeat="true"
                 className="fade-in-section"
               >
-                <h2 className="SubHeading testSubheading">{subHeading}</h2>
+                <div className="SubHeading testSubheading eyebrowTag">{subHeading}</div>
               </div>
-              <h3
+              <h2
                 data-scroll
                 data-scroll-class="is-inview"
                 data-scroll-repeat="true"
@@ -68,7 +68,7 @@ export default function SubjectSupport({ config = {} }) {
                 style={{ fontSize: "2rem" }}
               >
                 {heading || <>Learning Starts Here With <br /><span className="highlight"> {courseTitle} </span> Courses</>}
-              </h3>
+              </h2>
             </div>
           </div>
 

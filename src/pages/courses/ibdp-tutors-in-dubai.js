@@ -20,6 +20,7 @@ const ReviewsSection = dynamic(() => import('@/components/ibdp/ReviewsSection'))
 const SubjectsCard = dynamic(() => import('@/components/ibdp/SubjectCard'));
 const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
 const StartSteps = dynamic(() => import('@/components/shared/StartSteps'));
+import { IbdpSubjectGuide, IbdpCoreAndTimeline } from "@/components/ibdp/IbdpGuide";
 const CourseGallery = dynamic(() => import('@/components/shared/CourseGallery'));
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
@@ -146,7 +147,7 @@ const IBDP = ({ headerHeight }) => {
       </Head>
       <div
         // Removed: ref={scrollRef}
-        className='overflow-hidden innerpage page-content-padding'
+        className='overflow-hidden innerpage page-content-padding courseEyebrows'
       // Removed: data-scroll-container
       >
         <section className="hero-section">
@@ -201,6 +202,9 @@ const IBDP = ({ headerHeight }) => {
             <SubjectsCard />
           </section>
         </LazySection>
+
+        <IbdpSubjectGuide />
+        <IbdpCoreAndTimeline />
 
         <LazySection>
           <section data-scroll-section>

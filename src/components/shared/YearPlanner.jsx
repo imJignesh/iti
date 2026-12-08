@@ -5,9 +5,9 @@ export default function YearPlanner({ config }) {
     <div className="yearPlanner">
       <div className="container yearPlannerInner">
         <div className="yearPlannerHeader">
-          <h2 className="SubHeading testSubheading">{subHeading}</h2>
+          <div className="SubHeading testSubheading eyebrowTag">{subHeading}</div>
 
-          <h3 className="plannerTitle">{title}</h3>
+          <h2 className="plannerTitle">{title}</h2>
           <p className="intro">{description}</p>
         </div>
 

@@ -31,6 +31,7 @@ import {
   getStartStepsData,
   getYearPlannerData,
 } from "@/data/coursePageSectionsConfig";
+const BoardsAndStructure = dynamic(() => import('@/components/a-level/BoardsAndStructure'));
 const UniImagesCard = dynamic(() => import('@/components/a-level/universityCrad'));
 
 // Page schema: WebPage + BreadcrumbList + Course + FAQPage.
@@ -149,7 +150,7 @@ const ALEVEL = ({ headerHeight }) => {
 
       {/* 3. APPLY the style for paddingTop */}
       <div
-        className='overflow-hidden innerpage page-content-padding'
+        className='overflow-hidden innerpage page-content-padding courseEyebrows'
       >
         <section className="hero-section">
           <div className="hero-container">
@@ -205,6 +206,12 @@ const ALEVEL = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <SubjectsCard />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <BoardsAndStructure />
           </section>
         </LazySection>
 

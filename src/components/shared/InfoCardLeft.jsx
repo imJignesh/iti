@@ -1,6 +1,6 @@
 "use client";
 
-export default function InfoCardLeft({ title = "", subtitle = "Expert Help At Every IB Milestone", description = "", infoRow = [], buttons = [], altText = "IB Curriculum" }) {
+export default function InfoCardLeft({ title = "", subtitle = "Expert Help At Every IB Milestone", description = "", infoRow = [], buttons = [], altText = "IB Curriculum", eyebrowAboveTitle = false }) {
     const handleAction = (action) => (e) => {
         if (action === "scroll") {
             e.preventDefault();
@@ -19,6 +19,7 @@ export default function InfoCardLeft({ title = "", subtitle = "Expert Help At Ev
     };
     return (
         <div className="col-lg-8 d-flex flex-column justify-content-center pe-lg-4 p-4 left-content v100">
+            {eyebrowAboveTitle && <div className="hero-eyebrow">{subtitle}</div>}
             <h1 className="fw-bold text-white text-uppercase mb-3  hero-h1">
                 {title && title.split(/\s*<br\s*\/?\s*>\s*/i).map((part, i, arr) => (
                     <span key={`title-part-${i}`}>
@@ -29,9 +30,11 @@ export default function InfoCardLeft({ title = "", subtitle = "Expert Help At Ev
             </h1>
             <div className="divider"></div>
 
+            {eyebrowAboveTitle ? <div style={{ height: "26px" }} /> : (
             <h2 className="text-white  fs-8 fs-md-10 hero-h2">
                 {subtitle}
             </h2>
+            )}
 
             <div
                 className="d-flex flex-wrap justify-content-evenly p-4 mb-4 fw-semibold  info-row"
@@ -168,6 +171,22 @@ export default function InfoCardLeft({ title = "", subtitle = "Expert Help At Ev
             opacity: 1;
             transform: translateY(0);
           }
+        }
+
+        .hero-eyebrow {
+            margin: 0 0 14px;
+            color: #9fe3d3;
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            line-height: 1.4;
+            text-transform: uppercase;
+        }
+        @media (max-width: 991px) {
+            .hero-eyebrow { text-align: center; }
+        }
+        @media (max-width: 575px) {
+            .hero-eyebrow { font-size: 0.8rem; letter-spacing: 0.14em; }
         }
 
         .hero-h1 {

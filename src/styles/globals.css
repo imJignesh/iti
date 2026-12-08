@@ -486,3 +486,37 @@ option {
   margin-bottom: 0.5rem;
   line-height: 1.2;
 }
+
+/* IBDP and A Level pages: section eyebrows in the same style as the homepage eyebrow */
+.courseEyebrows .SubHeading {
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  line-height: 1.4 !important;
+  text-transform: uppercase;
+  padding: 0 !important;
+  margin-bottom: 14px;
+  background: none !important;
+  color: #078f7c !important;
+  -webkit-text-fill-color: #078f7c !important;
+}
+
+.courseEyebrows .SubHeading::before,
+.courseEyebrows .SubHeading::after {
+  display: none !important;
+}
+
+/* eyebrows that sit on the dark blue sections */
+.courseEyebrows [class*="subjectLeft"] .SubHeading,
+.courseEyebrows .usp-left .SubHeading {
+  color: #9fe3d3 !important;
+  -webkit-text-fill-color: #9fe3d3 !important;
+}
+
+@media (max-width: 575px) {
+  .courseEyebrows .SubHeading {
+    font-size: 0.8rem !important;
+    letter-spacing: 0.14em !important;
+    white-space: normal;
+  }
+}

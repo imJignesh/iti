@@ -1,6 +1,6 @@
 export const whatWeOfferData = {
   "a-level": {
-    heading: "Comprehensive Guidance For Every IGCSE",
+    heading: "Comprehensive Guidance For Every A-Level",
     steps: [
       {
         number: "01",
@@ -20,7 +20,7 @@ export const whatWeOfferData = {
       {
         number: "04",
         title: "UNIVERSITY PATHWAYS",
-        description: "MPlan a step-by-step route toward top global universities."
+        description: "Plan a step-by-step route toward top global universities."
       }
     ]
   },

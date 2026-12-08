@@ -33,9 +33,9 @@ export default function OurApproach({ config = {} }) {
         style={{ maxWidth: "1140px", "--reveal-delay": "0.15s" }}
       >
         <div className="curriculumSubSection">
-          <h2 className="SubHeading testSubheading">OUR APPROACH</h2>
+          <div className="SubHeading testSubheading eyebrowTag">OUR APPROACH</div>
           <div className="testHeadings">
-            <h3
+            <h2
               data-scroll
               data-scroll-class="is-inview"
               data-scroll-repeat="true"
@@ -44,7 +44,7 @@ export default function OurApproach({ config = {} }) {
             >
               {title}
               <span className="highlight"> {highlightText} </span>
-            </h3>
+            </h2>
             {description && <p className="approachIntro">{description}</p>}
           </div>
         </div>

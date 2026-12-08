@@ -76,6 +76,7 @@ export const subjectPages = {
   },
 
   "ibdp": {
+    eyebrowAboveTitle: true,
     title: "Top-Rated IBDP Tutors in Dubai:<br /> Trusted by 2600+ Students",
     subtitle: "Max Out To 45 Scores In IBDP",
     description: "Want to score higher in your IB Diploma? Our expert IBDP tutors in Dubai are here to help. We cover all subjects with easy lessons, detailed study notes, and regular tests, so you stay confident and see real progress.",
@@ -166,6 +167,7 @@ export const subjectPages = {
   },
 
   "aLevel": {
+    eyebrowAboveTitle: true,
     title: "AS & A Level Tutors In Dubai<br /> For Exam Success",
     subtitle: "Pathway To Your Dream College",
     description: "Unlock your full potential with expert-led A-Level tutoring tailored for all major exam boards. With focused exam prep, we help students achieve top results & pursue admissions at top universities globally.",
@@ -183,7 +185,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai <br /> (Sheikh Zayed Road, JLT)"
       }
     ],
     buttons: [

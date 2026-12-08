@@ -6,8 +6,8 @@ export default function StartSteps({ config }) {
       <div className="container">
         <div className="startStepsHeader text-center mb-md-5 mb-4">
           <div className="testHeadings">
-            <h2 className="SubHeading testSubheading">{subHeading}</h2>
-            <h3 className="testTitle">{title}</h3>
+            <div className="SubHeading testSubheading eyebrowTag">{subHeading}</div>
+            <h2 className="testTitle">{title}</h2>
           </div>
         </div>
 

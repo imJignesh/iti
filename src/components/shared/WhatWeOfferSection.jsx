@@ -20,9 +20,9 @@ const WhatWeOfferSection = ({ config }) => {
                 className="fade-in-section"
                 style={{ "--reveal-delay": "0.1s" }}
               >
-                <h2 className="SubHeading testSubheading">{config.subHeading || "WHAT MORE DO WE OFFER?"}</h2>
+                <div className="SubHeading testSubheading eyebrowTag">{config.subHeading || "WHAT MORE DO WE OFFER?"}</div>
               </div>
-              <h3
+              <h2
                 data-scroll
                 data-scroll-class="is-inview"
                 data-scroll-repeat="true"
@@ -30,7 +30,7 @@ const WhatWeOfferSection = ({ config }) => {
                 style={{ "--reveal-delay": "0.2s", fontSize: "2rem" }}
               >
                 {config.heading} {!config.fullHeading && <span className="highlight">Milestone</span>}
-              </h3>
+              </h2>
             </div>
           </div>
         </div>

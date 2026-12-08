@@ -50,9 +50,9 @@ export default function IgniteAchievementsCardGrid({ config }) {
               className="fade-in-section"
               style={{ "--reveal-delay": "0.1s" }}
             >
-              <h2 className="SubHeading testSubheading">OUR ACHIEVEMENTS</h2>
+              <div className="SubHeading testSubheading eyebrowTag">OUR ACHIEVEMENTS</div>
             </div>
-            <h3
+            <h2
               data-scroll
               data-scroll-class="is-inview"
               data-scroll-repeat="true"
@@ -69,7 +69,7 @@ export default function IgniteAchievementsCardGrid({ config }) {
                   </span>
                 );
               })}
-            </h3>
+            </h2>
           </div>
           {/* Subtitle */}
           <p className="mx-auto fade-in-section subtitle-text"

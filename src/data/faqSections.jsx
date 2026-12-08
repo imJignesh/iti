@@ -253,6 +253,14 @@ export const faqSections = {
         "answer": "Sessions work through past papers across Edexcel, CAIE, and Oxford AQA, with each question mapped to the mark scheme and command terms decoded. Students sit timed mock papers under exam conditions, receive detailed paper review feedback, and work through unit-wise worksheets calibrated to their specific board's specification."
       },
       {
+        "question": "How Much Does A-Level Tutoring Cost In Dubai?",
+        "answer": "Fees depend on the subject, how many sessions a week the student needs, and whether they choose one-on-one or small group tutoring. Book a free demo class and we will give you a clear quote for your child after meeting the tutor."
+      },
+      {
+        "question": "Can Private Candidates Prepare For A-Level Exams With Ignite?",
+        "answer": "Yes. Students who study A-Levels outside a school can prepare with Ignite tutors and get guidance on exam registration through our homeschooling and private candidate support. The tutor is matched to the exam board the student will sit."
+      },
+      {
         "question": "Can Students Try A Free Demo Class Before Enrolling?",
         "answer": "Yes. Every new student is offered a free demo class with the matched A-Level tutor before any enrolment commitment. The demo lets the student assess teaching style, ask exam-board-specific questions, and see how a real session runs. Parents typically use it to confirm fit before discussing a regular schedule."
       },
