@@ -199,7 +199,7 @@ export const subjectPages = {
 
   "igcse": {
     title: "IGCSE Tutors in Dubai for<br /> Grades 9 to 11",
-    subtitle: "IGCSE TUTORS IN DUBAI",
+    subtitle: "IGCSE TUITION IN DUBAI FOR GRADES 9 TO 11",
     description: "IGCSE is where school work starts to count. The topics get harder, the exam papers get longer, and one missed concept can quietly pull a grade down for months. Our IGCSE tutors in Dubai work with your child on the syllabus they are actually sitting, whether that's Cambridge, Pearson Edexcel or OxfordAQA, so they know what to revise and how to write it up for marks.",
     infoRow: [
       {
@@ -215,7 +215,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed <br /> Road & JLT"
       }
     ],
     buttons: [
