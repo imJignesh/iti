@@ -255,6 +255,44 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    spanish: {
+      subHeading: "Our approach",
+      title: "Lessons Built Around How You Actually",
+      highlightText: "Learn",
+      items: [
+        {
+          heading: "Teaching",
+          text: "One tutor works with you, at your pace, on the parts of Spanish you find hard.",
+        },
+        {
+          heading: "Study material",
+          text: "Study resources and past papers that match your own exam board.",
+        },
+        {
+          heading: "Practice tests",
+          text: "Full mock orals and past paper audio, so the real day feels familiar.",
+        },
+      ],
+    },
+    physics: {
+      subHeading: "Our Approach",
+      title: "A Smarter Way to Learn Physics in",
+      highlightText: "Dubai",
+      items: [
+        {
+          heading: "Step 1: Assess Your Level",
+          text: "Our private physics tutor checks your strengths, gaps, and exam goals first.",
+        },
+        {
+          heading: "Step 2: Build a Personalized Plan",
+          text: "We create a custom roadmap, whether you need an A-level physics tutor or an IB physics online tutor.",
+        },
+        {
+          heading: "Step 3: Teach, Practice, and Track",
+          text: "Your physics tutor in Dubai explains clearly, practices past papers, and shares regular progress updates.",
+        },
+      ],
+    },
   };
 
   return config[key];

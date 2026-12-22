@@ -314,6 +314,60 @@ export const whatWeOfferData = {
         description: "Plan a clear route to top universities worldwide. Enrolled students also receive UCAS personal statement guidance, and Ignite students have gone on to UCL, Edinburgh and Warwick."
       }
     ]
+  },
+  "spanish": {
+    subHeading: "More than lessons",
+    heading: "Extra Help for the Moments That Feel Difficult",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Course guidance",
+        description: "Not sure about Ab Initio or Language B? We check your level, and your school's IB coordinator confirms the choice."
+      },
+      {
+        number: "02",
+        title: "Mock orals",
+        description: "Practise the speaking test in its real timed format, then hear what to improve."
+      },
+      {
+        number: "03",
+        title: "Past paper practice",
+        description: "Get used to the accents, speed and question types before your exam."
+      },
+      {
+        number: "04",
+        title: "Other languages",
+        description: "We also have a French and English tutor in Dubai for students who need them."
+      }
+    ]
+  },
+  "physics": {
+    subHeading: "Our Physics Tutoring Services",
+    heading: "Learning Options That Fit Your Goals",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "One-to-One Home Tuition",
+        description: "Get a private physics tutor at your home anywhere in Dubai, with lessons shaped around your pace and syllabus."
+      },
+      {
+        number: "02",
+        title: "Online Physics Lessons",
+        description: "Learn from the best physics tutor through live online sessions, ideal for IB physics online tutor support from anywhere."
+      },
+      {
+        number: "03",
+        title: "Exam Preparation Support",
+        description: "Practice past papers, sharpen problem-solving, and build exam technique with an A level physics tutor who knows the mark scheme."
+      },
+      {
+        number: "04",
+        title: "Free Demo Class",
+        description: "Try a free demo class with a physics tutor in Dubai, meet your match, and start learning with confidence."
+      }
+    ]
   }
 };
 

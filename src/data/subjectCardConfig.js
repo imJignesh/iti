@@ -454,6 +454,54 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  spanish: {
+    subHeading: "What we cover",
+    title:
+      'Every Paper and Every Skill, <span class="highlight">Explained</span> in Simple Steps',
+    subjectRows: [
+      ["MYP Spanish", "IB Spanish Ab Initio SL", "IB Spanish B SL"],
+      ["IB Spanish B HL", "Cambridge IGCSE Spanish", "Edexcel International GCSE Spanish"],
+      ["GCSE Spanish", "Cambridge AS Spanish", "Cambridge A Level Spanish"],
+      ["AP Spanish Language and Culture"],
+    ],
+    footerText:
+      "Core skills covered: Speaking · Listening · Reading · Writing · Grammar · Vocabulary",
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "spanish classes in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
+  physics: {
+    subHeading: "Practice, perform, and progress.",
+    title:
+      'Skills We Build with Our <span class="highlight">Physics Tutors</span> in Dubai',
+    subjectRows: [
+      ["Concept Clarity", "Critical Thinking", "Data Analysis"],
+      ["Mathematical Fluency", "Diagram Skills", "Past Paper Mastery"],
+      ["Scientific Writing", "Unit and Formula Accuracy", "Memory and Revision Skills"],
+      ["Exam Confidence", "Independent Learning", "Real-Life Application"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "physics tutor in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

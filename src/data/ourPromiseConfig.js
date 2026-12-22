@@ -594,6 +594,114 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    spanish: {
+      title: "What Changes Once You Start <span class=\"highlight\">Learning</span> With Ignite",
+      mobileTitle: "What Changes Once You Start <span class=\"highlight\">Learning</span> With Ignite",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Clear language skills" width={205} height={134} />,
+          title: "Clear language skills",
+          desc: "Build fluency and accuracy, one topic at a time.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="A plan made for you" width={221} height={134} />,
+          title: "A plan made for you",
+          desc: "Lessons follow your pace, goals and current level.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Culture in context" width={221} height={134} />,
+          title: "Culture in context",
+          desc: "Learn how Spanish is used in real life, not only in textbooks.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Real conversation" width={226} height={134} />,
+          title: "Real conversation",
+          desc: "Spanish speaking classes with a tutor, where mistakes are a normal part of learning.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Flexible sessions" width={222} height={134} />,
+          title: "Flexible sessions",
+          desc: "Study at the centre or online, around your school week.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Syllabus match" width={229} height={134} />,
+          title: "Syllabus match",
+          desc: "Your tutor works to the demands of your own exam board.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Exam strategy" width={214} height={134} />,
+          title: "Exam strategy",
+          desc: "Know how to plan answers and manage your time.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress tracking" width={221} height={134} />,
+          title: "Progress tracking",
+          desc: "See what has improved and what still needs care.",
+        },
+      ],
+    },
+    physics: {
+      title: "What You Get with Our <span class=\"highlight\">Physics Tutor</span> in Dubai",
+      mobileTitle: "What You Get with Our <span class=\"highlight\">Physics Tutor</span> in Dubai",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Experienced Tutors" width={205} height={134} />,
+          title: "Experienced Tutors",
+          desc: "Curriculum-specific physics tutors delivering complete support for A Level, IB, IGCSE, and AP.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Individual Attention" width={221} height={134} />,
+          title: "Individual Attention",
+          desc: "Personalized lessons that focus on each student's strengths, gaps, and goals.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Grade Improvement" width={221} height={134} />,
+          title: "Grade Improvement",
+          desc: "Reach higher grades with regular testing and targeted review of weak topics.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Exam Preparation" width={226} height={134} />,
+          title: "Exam Preparation",
+          desc: "Thorough prep with past papers and mark-scheme practice across major curricula.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Strong Foundation" width={222} height={134} />,
+          title: "Strong Foundation",
+          desc: "Clear concept-first learning that builds a solid base in mechanics, waves, and electricity.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Stimulating Environment" width={229} height={134} />,
+          title: "Stimulating Environment",
+          desc: "Goal-driven lessons with an engaging, supportive atmosphere.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Structured Learning" width={214} height={134} />,
+          title: "Structured Learning",
+          desc: "Real-world, problem-based modules that make physics practical and easy to apply.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress Tracking" width={221} height={134} />,
+          title: "Progress Tracking",
+          desc: "Track growth through mock exams, practice tests, and regular feedback.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

@@ -559,9 +559,9 @@ export const subjectPages = {
   },
 
   "physics": {
-    title: "Physics Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
+    title: "Physics Tutors in Dubai – <br /> IB, IGCSE, A-Levels & AP",
     subtitle: "Learn Smarter, Score Higher",
-    description: "Achieve your academic goals with Dubai's top Physics tutors. Our experts provide personalized guidance and a clear understanding of complex concepts, empowering you to excel in your studies.",
+    description: "Preparing for IGCSE, IB, or A-Level physics? Get expert help from experienced physics tutors in Dubai who know exactly what examiners look for. Our one-to-one lessons cover theory, numericals, and past paper practice so you can walk into your exams fully prepared.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
@@ -581,9 +581,9 @@ export const subjectPages = {
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a free demo",
         href: "/join-free-demo-class",
-        ariaLabel: "Physics Tutors"
+        ariaLabel: "Get a free demo"
       }
     ]
   },
@@ -619,31 +619,31 @@ export const subjectPages = {
   },
 
   "spanish": {
-    title: "Spanish Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Learning That Fits You",
-    description: "Begin an enriching language journey with Dubai's finest Spanish tutors. Our expert mentors combine in-depth knowledge with personalized guidance to help you build fluency & confidence in Spanish.",
+    title: "Spanish Classes in Dubai That Get You Ready for Exam Day",
+    subtitle: "One-to-one Spanish tutoring for school students",
+    description: "A lot of students know their Spanish well on paper, then go quiet the moment an examiner asks them a question. In our one-to-one lessons, they get plenty of practice speaking, reading and writing, so that by exam day it all feels familiar and a lot less scary.",
     infoRow: [
       {
-        icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        icon: "/assets/medal.webp",
+        iconAlt: "Exam Boards",
+        text: "Exam Boards: IB, <br /> IGCSE, A Level and AP"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Classes: Online <br /> or In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Find Us: Sheikh Zayed <br /> Road and JLT"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Spanish Tutors"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },

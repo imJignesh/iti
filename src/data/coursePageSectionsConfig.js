@@ -414,6 +414,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  spanish: {
+    subHeading: "Spanish study planner",
+    title: "Plan Your Spanish Classes Before Exam Pressure Builds",
+    description:
+      "Languages grow slowly, so an early start gives you room to practise without rushing.",
+    items: [
+      {
+        period: "Before term gets busy",
+        title: "Take a first look",
+        description:
+          "Try a free demo class and talk through what you find hard in Spanish.",
+      },
+      {
+        period: "IB DP1",
+        title: "Start your oral work early",
+        description:
+          "IB students gain the most by starting in DP1, as the Individual Oral comes before the final year.",
+      },
+      {
+        period: "September to October",
+        title: "Find your starting point",
+        description:
+          "Share your level and goals, so your lessons can be shaped around you.",
+      },
+      {
+        period: "November to January",
+        title: "Get ready for mocks and exams",
+        description:
+          "A-Level students should join before mocks. IGCSE and GCSE students need three to six months, and AP students should start by early January.",
+      },
+      {
+        period: "March to April",
+        title: "Practise out loud",
+        description:
+          "Rehearse with mock orals timed to the real speaking test.",
+      },
+      {
+        period: "May to June",
+        title: "Sit your exams calmly",
+        description:
+          "Revise with past papers and listening audio from your exam board.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -645,6 +689,50 @@ export const startStepsConfig = {
       },
     ],
   },
+  spanish: {
+    subHeading: "How to start",
+    title: "Your First Lesson Is Only Three Small Steps Away",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Tell us your school year, exam board and what worries you most. Pick a time for your free demo class.",
+      },
+      {
+        number: "2",
+        title: "Check your level",
+        text: "A short diagnostic test helps your tutor see where to begin.",
+      },
+      {
+        number: "3",
+        title: "Follow your study plan",
+        text: "Attend your lessons, practise between them and watch your confidence build.",
+      },
+    ],
+  },
+  physicsBenefits: {
+    subHeading: "Why It Works",
+    title: "Benefits of Learning with Our Physics Tutors in Dubai",
+    steps: [
+      {
+        number: "1",
+        title: "Better Understanding",
+        text: "Difficult concepts become clear, simple, and easy to apply in exams.",
+      },
+      {
+        number: "2",
+        title: "Higher Grades",
+        text: "Targeted practice and feedback help you score higher with confidence.",
+      },
+      {
+        number: "3",
+        title: "Flexible Learning",
+        text: "Choose home or online lessons that fit your schedule and pace.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -746,6 +834,26 @@ export const courseGalleryConfig = {
     description:
       "Small groups, a tutor at the board, and students working through problems together. That is what an AP class looks like at our Ignite Training Institute, whether you join us at DIFC, in JLT or live online.",
     dialogLabel: "AP classes photo gallery",
+    images: courseGalleryImages,
+  },
+  spanish: {
+    id: "spanish-gallery",
+    subHeading: "Life at Ignite",
+    titlePrefix: "Step Inside the Space Where Your",
+    titleHighlight: "Spanish Grows",
+    description:
+      "Learning Spanish in Dubai feels easier in a friendly place. Take a look at our classrooms and the people you will see each week.",
+    dialogLabel: "Spanish classes photo gallery",
+    images: courseGalleryImages,
+  },
+  physics: {
+    id: "physics-gallery",
+    subHeading: "Life at Ignite",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Physics Classes",
+    description:
+      "See how focused lessons, guided practice, and collaborative learning help our physics students build confidence and improve their grades.",
+    dialogLabel: "Physics classes photo gallery",
     images: courseGalleryImages,
   },
 };

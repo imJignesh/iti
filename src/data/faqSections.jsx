@@ -1005,34 +1005,90 @@ export const faqSections = {
   },
 
   "physics": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Physics</highlight> Tutoring",
-    "description": "Find answers to the most common questions about our Physics tutoring programs, curriculums, and session formats.",
+    "subHeading": "Faqs",
+    "title": "Common Questions from <highlight>Students and Parents</highlight>",
+    "description": "Straightforward answers about our physics tutoring in Dubai, lesson formats, and exam preparation.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Physics Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's Physics tutors in Dubai cover Cambridge IGCSE Physics (0625, and the 9-1 graded 0972), GCSE Physics (AQA, OCR, Edexcel), Cambridge International AS and A-Level Physics (9702), UK A-Level Physics boards, IB Physics (SL and HL, plus MYP Sciences), and the AP Physics courses from the College Board. Tutoring is matched to the exact board and level your school follows, since paper structures differ across them."
+        "question": "How much does a physics tutor in Dubai cost?",
+        "answer": "Rates depend on the level (IGCSE, A Level, IB, or AP), the tutor's experience, and whether lessons are at home or online. Book a free demo class, and we will share a clear quote before you commit."
       },
       {
-        "question": "What Changed In The New IB Physics Syllabus (First Exams 2025)?",
-        "answer": "IB Physics was redesigned around five themes: Space, Time and Motion; The Particulate Nature of Matter; Wave Behaviour; Fields; and Nuclear and Quantum Physics. The optional topics were removed and astrophysics was dropped, so every SL and HL student now studies the same core. The standalone Paper 3 was removed and its experimental and data-analysis questions absorbed into Paper 1B. The Internal Assessment remains worth 20%."
+        "question": "How do I find the best physics tutor for my child?",
+        "answer": "Look for someone who knows your exact curriculum and exam board, not just general physics. We match you with a private physics tutor based on your syllabus, grade, and learning style."
       },
       {
-        "question": "How Do Ignite's Tutors Support The IB Physics Internal Assessment?",
-        "answer": "The IB Physics Internal Assessment is a scientific investigation worth 20% of the final grade, with a 3,000-word limit. Our tutors help students choose a focused research question, design a method that produces measurable data, handle uncertainties and error analysis correctly, and write the evaluation against the IB criteria. The most common mark loss is a vague research question or weak treatment of uncertainties, so we settle both early."
+        "question": "Can you help with the IB Physics IA?",
+        "answer": (
+          <>
+            Yes. Our tutors guide you through choosing a topic, planning the experiment, handling data analysis, and writing up the report. Explore our{" "}
+            <a href="/courses/ibdp-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              IB Physics tutors
+            </a>{" "}
+            for HL and SL support.
+          </>
+        ),
+        "schemaAnswer": "Yes. Our tutors guide you through choosing a topic, planning the experiment, handling data analysis, and writing up the report. Explore our IB Physics tutors for HL and SL support."
       },
       {
-        "question": "Can A Tutor Help With Both Physics And Maths Together?",
-        "answer": "Yes, and it is one of the most common requests we get. Physics marks are often lost on the maths, not the physics, so rearranging equations, handling units, and working with vectors and graphs hold students back even when they understand the concept. Many students book a physics and maths tutor in Dubai to fix both at once, since the algebra and trigonometry behind A-Level and IB Physics overlap directly with their maths course."
+        "question": "Do you offer an IB physics online tutor?",
+        "answer": "Yes. Online lessons use a shared whiteboard, so your tutor can draw diagrams and work through problems live, just like in person."
       },
       {
-        "question": "Are Private Physics Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through problems, diagrams, and past paper questions. Most students searching for a physics tutor near me use both formats across the year."
+        "question": "My child understands the lesson in class but fails the test. Can tutoring help?",
+        "answer": "Yes. This usually means the gap is in applying concepts, not understanding them. We focus on problem-solving, past papers, and exam technique to close that gap."
       },
       {
-        "question": "How Soon Should A Student Start Physics Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and A-Level Physics, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment runs across the course. AP Physics students need at least four months before the May exams. Earlier starts let us spread problem-solving practice, practical work, and past papers across the full preparation arc."
+        "question": "Which topics are the hardest in A Level physics, and can you help?",
+        "answer": (
+          <>
+            Students often struggle with circular motion, electromagnetic induction, and thermal physics. Our{" "}
+            <a href="/courses/a-level-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              A-level physics tutors
+            </a>{" "}
+            break these down with worked examples and graph practice.
+          </>
+        ),
+        "schemaAnswer": "Students often struggle with circular motion, electromagnetic induction, and thermal physics. Our A-level physics tutors break these down with worked examples and graph practice."
+      },
+      {
+        "question": "Are there tutors for physics near me in Dubai?",
+        "answer": "Yes. We offer home lessons across Dubai, including Marina, JLT, Downtown, Jumeirah, and Business Bay, plus in-person classes at our centres. Online is available too."
+      },
+      {
+        "question": "How soon will I see better grades?",
+        "answer": "Most students feel more confident within a few weeks. Grade improvement depends on your starting point and the time left before exams, so we share regular progress updates."
+      },
+      {
+        "question": "Do you cover IGCSE and AP physics as well?",
+        "answer": (
+          <>
+            Yes. See our{" "}
+            <a href="/courses/igcse-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              IGCSE physics tutors
+            </a>{" "}
+            and{" "}
+            <a href="/advanced-placements-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              AP Physics tutoring
+            </a>{" "}
+            pages for details on each syllabus.
+          </>
+        ),
+        "schemaAnswer": "Yes. See our IGCSE physics tutors and AP Physics tutoring pages for details on each syllabus."
+      },
+      {
+        "question": "Can I try a lesson before committing?",
+        "answer": (
+          <>
+            Yes. Book a{" "}
+            <a href="/join-free-demo-class" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              free demo class
+            </a>{" "}
+            to meet your tutor, check the teaching style, and discuss your goals. There is no obligation to continue.
+          </>
+        ),
+        "schemaAnswer": "Yes. Book a free demo class to meet your tutor, check the teaching style, and discuss your goals. There is no obligation to continue."
       }
     ]
   },
@@ -1067,34 +1123,50 @@ export const faqSections = {
   },
 
   "spanish": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "Questions Parents and Students Ask <highlight>Before They Join</highlight>",
+    "description": "Still unsure about something? Call or message us, and we will talk it through.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Spanish Courses Do Ignite's Spanish Tutors In Dubai Cover?",
-        "answer": "Ignite's Spanish tutors in Dubai cover Cambridge IGCSE Spanish (0530), Pearson Edexcel International GCSE Spanish (4SP1), Cambridge International AS and A-Level Spanish, IB Spanish (Ab Initio, Language B HL and SL, plus MYP), and AP Spanish Language and Culture from the College Board. Most students join us between Year 7 and Year 13, or Grades 11 to 12."
+        "question": "Where can I learn Spanish in Dubai?",
+        "answer": "You can study with Ignite on Sheikh Zayed Road, in JLT or online. All lessons are one-to-one. If you are comparing the best Spanish classes in Dubai, take a demo first and see how the tutor explains things."
       },
       {
-        "question": "What's The Difference Between IB Spanish Ab Initio, Language B, And Literature?",
-        "answer": "IB Spanish Ab Initio (SL only) is for beginners with little or no prior Spanish. IB Spanish B (HL or SL) is for students with 3+ years of Spanish study, focused on intermediate texts and conversations. IB Spanish A: Literature is for fluent students studying Spanish as a literary subject, usually mother-tongue speakers. Most UAE international school students sit Ab Initio or Language B. The IB coordinator at your school verifies placement following a diagnostic assessment."
+        "question": "How much money does it cost to learn Spanish?",
+        "answer": "The cost depends on your course, level and how many lessons you need. For the current price of our Spanish classes in Dubai, please contact our team. The demo class is free."
       },
       {
-        "question": "Are Ignite's Spanish Tutors Native Speakers?",
-        "answer": "We have both native Spanish speakers and highly proficient non-native tutors on the team. Native speakers typically excel in speaking assessments, oral presentations, and pronunciation exercises. Non-native instructors who have successfully completed IB, A-Level, or AP programs frequently provide a more systematic explanation of grammar and possess a deeper understanding of test-taking strategies. We match the tutor to the exam, the student's level, and parent preference."
+        "question": "Can I learn Spanish in 3 months?",
+        "answer": "In three months you can build useful basics and feel braver with simple talk, if you practise often. Full fluency usually takes much longer. The US Foreign Service Institute estimates about 24 weeks of intensive study for a strong English-speaking learner to reach professional working level."
       },
       {
-        "question": "Are Private Spanish Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "We conduct in-centre sessions at DIFC and JLT for in-person instruction, in addition to offering one-on-one online sessions for students throughout the broader UAE or those with busy schedules. Online sessions use the same tutors and lesson structure as in-centre ones. Most students searching for a private Spanish tutor in Dubai or a Spanish tutor near me use both formats across the year, switching to online during heavy exam weeks."
+        "question": "What is the 80/20 rule for learning Spanish?",
+        "answer": "It is a study tip, not an official rule. The idea is to spend most of your early effort on the words and grammar you will use most. For exams, you still need to cover the full syllabus."
       },
       {
-        "question": "How Are Speaking And Listening Skills Prepared For Spanish Exams?",
-        "answer": "Speaking and listening are the highest-anxiety components for most UAE students. Speaking sessions include structured conversation practice on the exam topic list, full mock orals timed to the real format (IB Individual Oral, IGCSE speaking test, A-Level oral, AP speaking tasks), and pronunciation work. Listening uses past paper audio from each exam board so students get used to the accent, speed, and question types they'll face."
+        "question": "Do you offer Spanish classes for beginners?",
+        "answer": "Yes, for school students. IB Spanish Ab Initio is made for those with little or no earlier study, and your tutor starts from the basics."
       },
       {
-        "question": "How Soon Should A Student Start Spanish Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and GCSE Spanish, start three to six months before the May/June exam series. IB Diploma students benefit most from beginning in DP1, since the Individual Oral is assessed before the final exam year. A-Level students are encouraged to enroll prior to the AS examinations in May or before the mock assessments in November or January. AP Spanish students need at least four months before the May AP exam window."
+        "question": "Are these Spanish classes for kids too?",
+        "answer": "We teach school-age learners. Most of our Spanish students are between Year 7 and Year 13. For younger children, please ask us before booking."
+      },
+      {
+        "question": "Which Spanish exams do you prepare students for?",
+        "answer": "Lessons are matched to your exam. We cover MYP, IB Ab Initio and Language B, Cambridge IGCSE, Edexcel International GCSE, GCSE, AS and A Level, and AP Spanish Language and Culture."
+      },
+      {
+        "question": "I searched for a Spanish tutor near me. Can I study online?",
+        "answer": "Yes. Online lessons use the same tutors and lesson style as our centres. This also helps families in Abu Dhabi and other parts of the UAE, so travel is not a problem."
+      },
+      {
+        "question": "Are your Spanish tutors native speakers?",
+        "answer": "Some are, and others are highly skilled non-native speakers. Native tutors often help a lot with speaking and accent, while others may explain grammar and exam skills very clearly."
+      },
+      {
+        "question": "When should my child start before the board exam?",
+        "answer": "For IGCSE and GCSE, start three to six months before the exam. IB students do best from DP1. A Level students should join before their AS exams or mocks, and AP students at least four months before May."
       }
     ]
   },

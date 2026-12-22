@@ -364,6 +364,78 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "ap tutors in dubai"
   },
+
+  spanish: {
+    title: "Years of Teaching That Families <highlight>Can Count On</highlight>",
+    subtitle: "These numbers cover Ignite as a whole, across all the subjects we teach.",
+    description: "These numbers cover Ignite as a whole, across all the subjects we teach.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years of experience",
+        description: "A long record of guiding school students.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam prep resources",
+        description: "Guides and practice material for many subjects.",
+        color: "blue-text"
+      },
+      {
+        number: "7/7",
+        title: "Scores across subjects",
+        description: "Focused teaching for students who aim for top marks.",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student success stories",
+        description: "Learners who moved forward with steady support.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Get My Free Demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "spanish classes in dubai"
+  },
+
+  physics: {
+    title: "Milestones That Showcase Our <highlight>Legacy</highlight> Of Learning",
+    subtitle: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
+    description: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years Of Experience",
+        description: "Proven expertise in guiding students toward excellence",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Prep Resources",
+        description: "Extensive guides to master every subject",
+        color: "blue-text"
+      },
+      {
+        number: "7/7",
+        title: "Scores Across Subjects",
+        description: "Strategic tutoring that helps you aim for perfection",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student Success Stories",
+        description: "Proven results through focused student journeys",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "GET FREE DEMO",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "physics tutor in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

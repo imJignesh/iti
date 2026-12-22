@@ -502,6 +502,65 @@ export const subjectSupportConfig = {
         description: <>Our <a href="/act-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>ACT tutors in Dubai</a> cover English, Mathematics, Reading, Science and the optional Writing section. Our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutors in Dubai</a> teach Grade 11 and 12 students across subjects such as Calculus, Biology, Chemistry, Physics, Economics and Psychology. Our UCAT tutors in Dubai support medical school applicants.</>
       }
     ]
+  },
+  spanish: {
+    subHeading: "Courses",
+    heading: "Find the Spanish Language Course That Matches Your School Paper",
+    accordionItems: [
+      {
+        title: "One-to-one Spanish lessons",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A tutor who focuses only on you",
+          "Starts with a diagnostic check of your level",
+          "Taken at our centres, or as online Spanish classes with the same lesson structure"
+        ]
+      },
+      {
+        title: "IB Spanish: MYP, Ab Initio and Language B",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Ab Initio (SL) for students who are new to the language",
+          "Language B (SL and HL) for those who have studied it for some years",
+          "Regular practice for the individual oral, alongside our wider support from IBDP tutors in Dubai"
+        ],
+        description: <>Prepare for MYP, Ab Initio, and Language B with specialist <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a>.</>
+      },
+      {
+        title: "IGCSE and GCSE Spanish",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge IGCSE (0530) and Pearson Edexcel International GCSE (4SP1)",
+          "Work on listening, reading, speaking and writing",
+          "Students taking more subjects can also meet our IGCSE tutors in Dubai"
+        ],
+        description: <>Students taking more subjects can also meet our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>.</>
+      },
+      {
+        title: "AS and A Level Spanish",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge International AS and A Level",
+          "Structured conversation and mock practice for the A Level oral",
+          "Sits well with help from our A Level tutors in Dubai"
+        ],
+        description: <>Sits well with help from our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "AP Spanish Language and Culture",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Follows the College Board course",
+          "Mock practice for the AP speaking tasks",
+          "Best started at least four months before the May exam"
+        ]
+      }
+    ]
   }
 };
 

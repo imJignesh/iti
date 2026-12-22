@@ -7,22 +7,42 @@ import SEO from "@/components/SEO";
 // Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import SpanishTutorsChooseApp from '@/components/spanish-tutoring/choose-app';
-import SpanishTutorsSubjectSyllabus from '@/components/spanish-tutoring/SubjectSyllabus';
-import SpanishTutorsUsps from "@/components/spanish-tutoring/Usps";
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+import YearPlanner from '@/components/shared/YearPlanner';
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const SpeakingAndListening = dynamic(() => import('@/components/spanish-tutoring/SpeakingAndListening'));
 const Trainers = dynamic(() => import("@/components/spanish-tutoring/Trainers"));
-import SpanishTutorsIgniteAchievements from '@/components/spanish-tutoring/IgniteAchievements';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import Blog from '@/components/tutors/Blog';
 import SpanishTutorsFAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
+
+const spanishReviews = getReviewsData("englishTutoring");
 //comment
 // Renamed main component: SubjectTutoring -> SpanishTutorsInDubai
 const SpanishTutorsInDubai = ({ headerHeight }) => {
@@ -250,56 +270,14 @@ const SpanishTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Spanish Courses Do Ignite's Spanish Tutors In Dubai Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's Spanish tutors in Dubai cover Cambridge IGCSE Spanish (0530), Pearson Edexcel International GCSE Spanish (4SP1), Cambridge International AS and A-Level Spanish, IB Spanish (Ab Initio, Language B HL and SL, plus MYP), and AP Spanish Language and Culture from the College Board. Most students join us between Year 7 and Year 13, or Grades 11 to 12."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What's The Difference Between IB Spanish Ab Initio, Language B, And Literature?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "IB Spanish Ab Initio (SL only) is for beginners with little or no prior Spanish. IB Spanish B (HL or SL) is for students with 3+ years of Spanish study, focused on intermediate texts and conversations. IB Spanish A: Literature is for fluent students studying Spanish as a literary subject, usually mother-tongue speakers. Most UAE international school students sit Ab Initio or Language B. The IB coordinator at your school verifies placement following a diagnostic assessment."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Ignite's Spanish Tutors Native Speakers?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "We have both native Spanish speakers and highly proficient non-native tutors on the team. Native speakers typically excel in speaking assessments, oral presentations, and pronunciation exercises. Non-native instructors who have successfully completed IB, A-Level, or AP programs frequently provide a more systematic explanation of grammar and possess a deeper understanding of test-taking strategies. We match the tutor to the exam, the student's level, and parent preference."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Private Spanish Tutoring Sessions In Dubai Available Online Or In Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "We conduct in-centre sessions at DIFC and JLT for in-person instruction, in addition to offering one-on-one online sessions for students throughout the broader UAE or those with busy schedules. Online sessions use the same tutors and lesson structure as in-centre ones. Most students searching for a private Spanish tutor in Dubai or a Spanish tutor near me use both formats across the year, switching to online during heavy exam weeks."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Are Speaking And Listening Skills Prepared For Spanish Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Speaking and listening are the highest-anxiety components for most UAE students. Speaking sessions include structured conversation practice on the exam topic list, full mock orals timed to the real format (IB Individual Oral, IGCSE speaking test, A-Level oral, AP speaking tasks), and pronunciation work. Listening uses past paper audio from each exam board so students get used to the accent, speed, and question types they'll face."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Should A Student Start Spanish Tutoring Before Their Board Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and GCSE Spanish, start three to six months before the May/June exam series. IB Diploma students benefit most from beginning in DP1, since the Individual Oral is assessed before the final exam year. A-Level students are encouraged to enroll prior to the AS examinations in May or before the mock assessments in November or January. AP Spanish students need at least four months before the May AP exam window."
-                    }
+            "mainEntity": faqSections.spanish.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": typeof answer === "string" ? answer : ""
                 }
-            ]
+            }))
         },
         {
             "@context": "https://schema.org",
@@ -424,19 +402,40 @@ const SpanishTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <SpanishTutorsChooseApp />
+                        <OurApproach config={getOurApproachData('spanish')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <SpanishTutorsSubjectSyllabus />
+                        <YearPlanner config={getYearPlannerData('spanish')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <SubjectSupport config={getSubjectSupportData('spanish')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('spanish')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SpeakingAndListening />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <ReviewsSection
+                            testimonials={spanishReviews}
+                            title="Hear It From Students and Parents Who Studied With Us"
+                        />
                     </section>
                 </LazySection>
 
@@ -448,19 +447,50 @@ const SpanishTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <SpanishTutorsIgniteAchievements />
+                        <CourseGallery config={getCourseGalleryData('spanish')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('spanish')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('spanish')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <SpanishTutorsUsps />
+                        <OurPromise config={getOurPromiseData('spanish')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <StartSteps config={getStartStepsData('spanish')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <CourseCentres
+                            title="Learn Spanish Close to Home or School"
+                            intro="Searching for Spanish classes near me? Visit either centre."
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
                         <SpanishTutorsFAQSection {...faqSections.spanish} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <Blog />
                     </section>
                 </LazySection>
 
