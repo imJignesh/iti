@@ -231,6 +231,33 @@ export const whatWeOfferData = {
         description: "Map a clear, strategic path to top international universities."
       }
     ]
+  },
+  "maths": {
+    subHeading: "BEYOND THE LESSON",
+    heading: "Maths Tutor Guidance for Course and University Choices",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Exam board and level",
+        description: "Lessons are matched to your IGCSE, A Level, IB or AP course."
+      },
+      {
+        number: "02",
+        title: "IB Maths AA or AI",
+        description: "Not sure which to pick? Our IB maths tutors help you compare the two."
+      },
+      {
+        number: "03",
+        title: "Exam planning",
+        description: "Work out when to start, so there's time for topics and past papers."
+      },
+      {
+        number: "04",
+        title: "University pathways",
+        description: "AA suits degrees like engineering, physics and mathematics, while AI suits fields like business, design and social sciences."
+      }
+    ]
   }
 };
 

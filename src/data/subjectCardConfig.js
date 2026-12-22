@@ -354,6 +354,48 @@ export const subjectCardConfig = {
       Psychology: "/psychology-tutor-in-dubai",
     },
   },
+  maths: {
+    subHeading: "MATHS COURSES WE SUPPORT",
+    title:
+      'Maths Tutoring for Your <span class="highlight">Exam Board</span> and Level',
+    description:
+      "Board and level matter when choosing a math tutor in Dubai. Our IGCSE, A Level and IB maths tutors match lessons to the exact course your school follows.",
+    footerText:
+      "Get help with algebra, geometry, trigonometry, calculus, probability, statistics and problem solving, along with past paper practice, one-to-one online or in person at DIFC and JLT.",
+    subjectRows: [
+      ["Cambridge IGCSE Maths (0580)", "Edexcel International GCSE Maths (4MA1)"],
+      ["Core and Extended", "Additional Maths (0606)", "Cambridge AS and A Level Maths (9709)"],
+      ["Edexcel IAL Maths", "AQA and OCR A Level Maths", "IB MYP Maths"],
+      ["IB Maths AA SL/HL", "IB Maths AI SL/HL", "AP Maths"],
+      ["ACT Maths", "UCAT Maths"],
+    ],
+    subjectLinks: {
+      "Cambridge IGCSE Maths (0580)": "/courses/igcse-tutors-in-dubai",
+      "Edexcel International GCSE Maths (4MA1)": "/courses/igcse-tutors-in-dubai",
+      "Core and Extended": "/courses/igcse-tutors-in-dubai",
+      "Additional Maths (0606)": "/courses/igcse-tutors-in-dubai",
+      "Cambridge AS and A Level Maths (9709)": "/courses/a-level-tutors-in-dubai",
+      "Edexcel IAL Maths": "/courses/a-level-tutors-in-dubai",
+      "AQA and OCR A Level Maths": "/courses/a-level-tutors-in-dubai",
+      "IB MYP Maths": "/courses/myp-tutors-in-dubai",
+      "IB Maths AA SL/HL": "/courses/ibdp-tutors-in-dubai",
+      "IB Maths AI SL/HL": "/courses/ibdp-tutors-in-dubai",
+      "AP Maths": "/advanced-placements-tutors-in-dubai",
+      "ACT Maths": "/act-tutors-in-dubai",
+    },
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "math tutor dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

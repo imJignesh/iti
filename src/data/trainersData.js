@@ -197,11 +197,13 @@ export const trainersData = {
     { name: "DEEPAK", img: "/images/team/deepak.webp", subtitle: "Physics & Maths", experience: "13+ YEARS", color: "green" },
   ],
   "maths-tutoring": [
-    { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "green" },
     { name: "ABDUL", img: "/images/team/abdul-placeholder.png", subtitle: "Maths", experience: "13+ YEARS", color: "green" },
-    { name: "NAMRATA", img: "/images/team/namrata.webp", subtitle: "Maths & Physics", experience: "10+ YEARS", color: "green" },
-    { name: "KRITIKA", img: "/images/team/kritika-tutor.webp", subtitle: "Maths", experience: "3+ YEARS", color: "blue" },
-    { name: "DEEPAK", img: "/images/team/deepak.webp", subtitle: "Physics & Maths", experience: "13+ YEARS", color: "green" },
+    { name: "DEEPAK", img: "/images/team/deepak.webp", subtitle: "Physics and Maths", experience: "13+ YEARS", color: "blue" },
+    { name: "NAMRATA", img: "/images/team/namrata.webp", subtitle: "Maths and Physics", experience: "10+ YEARS", color: "green" },
+    { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths and Accounting", experience: "10+ YEARS", color: "blue" },
+    { name: "SARANYA", img: "/images/team/saranya.webp", subtitle: "Physics and Maths", experience: "8+ YEARS", color: "green" },
+    { name: "ASHWANI", img: "/images/team/ashwani.webp", subtitle: "Maths", experience: "7+ YEARS", color: "blue" },
+    { name: "KRITIKA", img: "/images/team/kritika-tutor.webp", subtitle: "Maths", experience: "3+ YEARS", color: "green" },
   ],
   myp: [
     { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Maths & Accounting", experience: "10+ YEARS", color: "blue" },

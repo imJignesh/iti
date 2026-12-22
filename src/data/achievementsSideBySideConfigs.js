@@ -292,6 +292,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "test series dubai"
   },
+
+  "maths-tutoring": {
+    title: "Why Students Choose Our <highlight>Maths Tutors</highlight>",
+    subtitle: "Real experience should sit behind the lessons when you pick a math tutor. Here's what Ignite has built over the years.",
+    description: "Real experience should sit behind the lessons when you pick a math tutor. Here's what Ignite has built over the years.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years of Experience",
+        description: "Over ten years of guiding students with their studies.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Prep Resources",
+        description: "Study guides across subjects, to support your exam preparation.",
+        color: "blue-text"
+      },
+      {
+        number: "7/7",
+        title: "Scores Across Subjects",
+        description: "Focused tutoring that helps you aim for full marks.",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student Success Stories",
+        description: "Results built through each student's own learning journey.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "GET FREE DEMO",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "math tutor dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

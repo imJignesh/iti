@@ -528,31 +528,31 @@ export const subjectPages = {
   },
 
   "maths": {
-    title: "Maths Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Expert Tutors, Outstanding Results",
-    description: "Achieve academic success with Dubai's top Maths tutors. Our expert mentors provide tailored guidance and a clear understanding of mathematical concepts, helping you excel in your exams.",
+    title: "Math Tutor in Dubai for <br /> IGCSE, A Level, IB and AP",
+    subtitle: "Maths Help You Can Actually Follow",
+    description: "Looking for a math tutor in Dubai often starts with a gap between how class feels and how tests go. We find where you're losing marks, explain that part in plain words, and practise it with you until it sticks.",
     infoRow: [
       {
-        icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        icon: "/assets/medal.webp",
+        iconAlt: "IB, IGCSE, A Level and AP Support",
+        text: "IB, IGCSE, A Level <br /> and AP Support"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online and <br /> In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "DIFC and JLT <br /> Centres"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Maths Tutors"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },

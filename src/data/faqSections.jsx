@@ -951,34 +951,55 @@ export const faqSections = {
   },
 
   "maths": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Maths</highlight> Tutoring",
-    "description": "Find answers to the most common questions about our Maths tutoring programs, curriculums, and session formats.",
+    "subHeading": "FAQs",
+    "title": "FAQs About Finding a <highlight>Math Tutor</highlight> in Dubai",
+    "description": "Here are simple answers about our maths tuition, so you know what to expect.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Maths Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's maths tutors in Dubai cover Cambridge IGCSE Maths (0580) and Edexcel International (4MA1) at Core and Extended, plus Additional Maths (0606), Cambridge International AS and A-Level Maths (9709), Edexcel IAL, AQA and OCR A-Level, IB Maths (both Analysis and Approaches and Applications and Interpretation, at SL and HL), and the AP maths courses. Tutoring is matched to the exact board and level your school follows."
+        "question": "Where can I find a math tutor in Dubai?",
+        "answer": "Ignite teaches at its DIFC and JLT centres and online. Before you choose, check that the tutor covers your exact board and level, and use a free demo class to see whether the explanations make sense to you."
       },
       {
-        "question": "What Is The Difference Between IB Maths AA And AI, And Which Should I Choose?",
-        "answer": "IB Maths splits into two routes. Analysis and Approaches (AA) is the traditional, pure-maths-heavy course built around algebra, calculus, and proof, and it suits engineering, physics, and mathematics degrees. Applications and Interpretation (AI) is the applied, statistics-and-modelling course for fields like business, design, and social sciences. Both run at SL and HL. The right choice depends on the degree a student is aiming for, which is exactly what we help families work out."
+        "question": "How much does a math tutor charge per hour in Dubai?",
+        "answer": "Charges differ from one tutor to another, and they can depend on the course, level and lesson format. For Ignite's current maths tuition fee, please contact our team."
       },
       {
-        "question": "Do You Offer Online Maths Tutoring As Well As In-Person In Dubai?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online maths tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with a shared whiteboard for working through problems, graphs, and past paper questions step by step. Most students searching for a maths tutor near me end up using both formats across the year."
+        "question": "Which maths courses and boards do Ignite's tutors cover?",
+        "answer": "Our tutors cover Cambridge IGCSE Maths (0580) and Edexcel International (4MA1) at Core and Extended, Additional Maths (0606), Cambridge AS and A Level Maths (9709), Edexcel IAL, AQA and OCR A Level, IB Maths AA and AI at SL and HL, and AP maths courses. Tutoring is matched to the exact board and level your school follows."
       },
       {
-        "question": "Can One Tutor Cover Both Maths And Physics?",
-        "answer": "Yes, and many families ask for exactly this. The algebra, trigonometry, and calculus behind A-Level and IB Physics are the same skills students build in their maths course, so a tutor who teaches both can fix the root cause when physics marks are actually being lost on the maths. Several of our tutors specialise in Maths and Physics together, which suits students on STEM university pathways."
+        "question": "How do I choose the best math tutor in Dubai for my child?",
+        "answer": "The best math tutor for one child may not suit another. Check that the tutor knows your exam board, explains patiently, uses past papers and gives you an honest picture of how your child is doing."
       },
       {
-        "question": "How Are Private Maths Tutoring Sessions Structured?",
-        "answer": "Every new student starts with a diagnostic where the tutor works through recent class material and past paper attempts to find exactly where marks are being lost. Sessions are usually 60 minutes weekly during term, extending to 90-minute blocks during exam preparation. Each session combines targeted teaching, worked practice on the relevant topics, and past paper questions marked against the actual board mark scheme."
+        "question": "Do you have an IB math tutor in Dubai for AA and AI?",
+        "answer": "Yes, for both courses at SL and HL. Analysis and Approaches (AA) is the pure-maths-heavy route built around algebra, calculus and proof, and it suits engineering, physics and mathematics degrees. Applications and Interpretation (AI) leans towards statistics and modelling, for fields like business, design and social sciences. The right choice depends on the degree you want to study."
       },
       {
-        "question": "How Soon Before Exams Should A Student Start Maths Tutoring?",
-        "answer": "For IGCSE and A-Level Maths, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit from starting early in DP1, since the Internal Assessment runs across the course. AP students need at least four months before the May exams. Earlier starts let us spread topic coverage, problem-solving practice, and past papers across the full preparation arc rather than cramming."
+        "question": "Can I find a math tutor near me, or learn online?",
+        "answer": "Both are possible. We teach in person at DIFC and JLT, and we also run one-to-one online lessons across the UAE. Online lessons use the same tutors and structure, with a shared whiteboard for working through problems, graphs and past paper questions step by step."
+      },
+      {
+        "question": "Can one maths and science tutor help with Physics too?",
+        "answer": (
+          <>
+            Yes, some of our tutors teach both Maths and Physics. That helps when Physics marks are slipping because of weak algebra, trigonometry or calculus. Browse our{" "}
+            <a href="/physics-tutor-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              physics tutors in Dubai
+            </a>{" "}
+            for more.
+          </>
+        ),
+        "schemaAnswer": "Yes, some of our tutors teach both Maths and Physics. That helps when Physics marks are slipping because of weak algebra, trigonometry or calculus. Browse our physics tutors in Dubai for more."
+      },
+      {
+        "question": "How does a private math tutor in Dubai plan lessons at Ignite?",
+        "answer": "Every new student starts with a diagnostic that finds where marks are being lost. Lessons are usually 60 minutes a week during term, rising to 90 minutes during exam preparation. Each session mixes teaching, worked practice and past paper questions marked against the board mark scheme."
+      },
+      {
+        "question": "When should my child start maths tuition before exams?",
+        "answer": "For IGCSE and A Level, three to six months before the May/June exams is a sensible window. AP students need at least four months before the May exams. IB students should start early in DP1, because the Internal Assessment runs during the course."
       }
     ]
   },

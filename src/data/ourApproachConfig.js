@@ -199,6 +199,24 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    maths: {
+      title: "How Our Maths Tuition",
+      highlightText: "Works",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "Your maths tutor explains each topic in simple words first, and then you solve questions together.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "Tailored study resources and past papers for your own exam board show you exactly what to revise.",
+        },
+        {
+          heading: "TESTING",
+          text: "Past paper questions are marked against the official mark scheme, and then your tutor goes through every mistake with you.",
+        },
+      ],
+    },
   };
 
   return config[key];

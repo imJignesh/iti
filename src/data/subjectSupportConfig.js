@@ -347,6 +347,72 @@ export const subjectSupportConfig = {
         description: "A structured programme with the accountability of a classroom, without enrolling in a traditional school. Small groups of 3 to 6 students."
       }
     ]
+  },
+  maths: {
+    subHeading: "COURSES",
+    heading: "Choose Your Maths Tuition Course in Dubai",
+    accordionItems: [
+      {
+        title: "Private Math Tutor in Dubai for One-to-One Lessons",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A diagnostic before lessons begin",
+          "Tailored study resources for your board",
+          "Flexible timings, online or in person",
+          "Progress tracking and regular tutor feedback"
+        ],
+        description: "Lessons run at your pace. We check what you already know with a diagnostic, then plan around your school topics and exam dates."
+      },
+      {
+        title: "IGCSE and GCSE Maths Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Core and Extended content covered",
+          "Exam-style questions and past papers",
+          "Answers marked against the board mark scheme",
+          "Online or at our DIFC and JLT centres"
+        ],
+        description: <>Year 10 and Year 11 students prepare for Cambridge IGCSE (0580), Edexcel International (4MA1) or Additional Maths (0606). See our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE maths tutors</a>.</>
+      },
+      {
+        title: "A Level Maths Tutors for AS and A2",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "AS and A2 topics taught step by step",
+          "Board-specific past paper practice",
+          "Mark scheme guidance on how marks are won",
+          "Feedback on every mistake"
+        ],
+        description: <>Year 12 and Year 13 students work with tutors who know Cambridge (9709), Edexcel IAL, AQA and OCR. Meet our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level maths tutors</a>.</>
+      },
+      {
+        title: "IB Maths Tutors for AA and AI",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "AA and AI guidance matched to your degree plans",
+          "SL and HL support",
+          "An early start in DP1 to spread the workload",
+          "Past paper practice as exams near"
+        ],
+        description: <>Tutoring covers Analysis and Approaches or Applications and Interpretation, at SL and HL, as well as <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>MYP maths</a>. Not sure which route fits? Our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB maths tutors</a> can help you choose.</>
+      },
+      {
+        title: "AP Maths Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "At least four months of preparation before May",
+          "Topic practice followed by exam-style questions",
+          "Clear step-by-step explanations",
+          "Online or in-person lessons"
+        ],
+        description: <>AP students work through calculus, statistics and problem solving with tutors who plan around the May exams. Explore <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP Calculus and Statistics tutors</a>.</>
+      }
+    ]
   }
 };
 

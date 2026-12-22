@@ -540,6 +540,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    maths: {
+      title: "Why Choose Ignite's <span class=\"highlight\">Maths Tutors</span> in Dubai?",
+      mobileTitle: "Why Choose Ignite's <span class=\"highlight\">Maths Tutors</span> in Dubai?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Experienced Maths Tutors" width={205} height={134} />,
+          title: "Experienced Maths Tutors",
+          desc: "Learn from a mathematics tutor who knows the subject in depth.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Practical Approach" width={221} height={134} />,
+          title: "Practical Approach",
+          desc: "Understand each idea through real-life examples and logical steps.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Proven Results" width={221} height={134} />,
+          title: "Proven Results",
+          desc: "Our students have done well in international maths exams.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Interactive Lessons" width={226} height={134} />,
+          title: "Interactive Lessons",
+          desc: "Solving problems and thinking aloud keeps every session active.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Flexible Schedule" width={222} height={134} />,
+          title: "Flexible Schedule",
+          desc: "Choose maths tuition timings that suit your routine and pace.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Curriculum-Based Learning" width={229} height={134} />,
+          title: "Curriculum-Based Learning",
+          desc: "Your study plan follows your IGCSE, A Level, IB or AP course and your goals.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Confidence in Maths" width={214} height={134} />,
+          title: "Confidence in Maths",
+          desc: "Guided practice builds clarity, and clarity builds confidence.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Exam Preparation" width={221} height={134} />,
+          title: "Exam Preparation",
+          desc: "Learn how to handle difficult questions carefully and accurately.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

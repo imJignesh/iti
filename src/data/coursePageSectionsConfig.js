@@ -238,6 +238,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  maths: {
+    subHeading: "Maths Year Planner",
+    title: "When Should You Start Maths Tuition?",
+    description:
+      "For IGCSE or A Level maths, aim to start three to six months before your exams. That leaves time to revisit weak topics and work through past papers without rushing. IB Diploma students do best starting early in DP1, since the Internal Assessment runs across the course, and AP students need at least four months before the May exams.",
+    items: [
+      {
+        period: "July to August",
+        title: "Summer Head Start",
+        description:
+          "Moving into AS Level? The summer is a good window to learn first-term maths topics before school starts.",
+      },
+      {
+        period: "September",
+        title: "New School Year",
+        description:
+          "Year 10, Year 12 and IB DP1 students do best by starting now, before small doubts pile up.",
+      },
+      {
+        period: "After autumn mocks",
+        title: "Work on Weak Topics",
+        description:
+          "A mock paper shows exactly where marks went. Year 11 and Year 13 students can begin with those topics.",
+      },
+      {
+        period: "13 January 2027",
+        title: "UCAS Deadline",
+        description:
+          "Applying to UK universities? Send your application by this date for equal consideration on most courses.",
+      },
+      {
+        period: "May to June",
+        title: "Main Exams",
+        description:
+          "Revision, past papers and timed practice take over, so finishing on time becomes the goal.",
+      },
+      {
+        period: "October to November",
+        title: "Resit Series",
+        description:
+          "A better IGCSE or A Level maths grade starts with the topics that cost you marks, so that's where we begin.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -356,6 +400,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  maths: {
+    subHeading: "How to Start",
+    title: "Start Maths Tuition in Three Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Choose your course, such as IB, IGCSE/GCSE, A Level or AP, and send us your details. Free study resources come with it.",
+      },
+      {
+        number: "2",
+        title: "Take a maths diagnostic",
+        text: "Your tutor goes through recent classwork and past paper attempts to find where marks are slipping.",
+      },
+      {
+        number: "3",
+        title: "Begin your lessons",
+        text: "Learn with a maths tutor at our DIFC or JLT centre, or take one-to-one classes online. Sessions usually run 60 minutes a week in term time, and 90 minutes during exam preparation.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -417,6 +484,16 @@ export const courseGalleryConfig = {
     description:
       "Get a closer look at our homeschooling programmes. See how our homeschool tutors in Dubai keep lessons clear, guide practice, and build student confidence across IGCSE, A-Levels, and AP.",
     dialogLabel: "Homeschooling photo gallery",
+    images: courseGalleryImages,
+  },
+  maths: {
+    id: "maths-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "Inside Our",
+    titleHighlight: "Maths Classes",
+    description:
+      "Here's a look at maths tuition at Ignite. Lessons are hands-on: you work through problems with your tutor and practise past paper questions, so you're doing far more than listening. Join us at DIFC or JLT, or learn online.",
+    dialogLabel: "Maths classes photo gallery",
     images: courseGalleryImages,
   },
 };

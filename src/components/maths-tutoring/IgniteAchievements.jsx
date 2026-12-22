@@ -2,5 +2,5 @@ import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievements
 import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
 
 export default function IgniteAchievements() {
-  return <IgniteAchievementsSideBySide config={getSideBySideConfig('subject-tutoring')} />;
+  return <IgniteAchievementsSideBySide config={getSideBySideConfig('maths-tutoring')} />;
 }

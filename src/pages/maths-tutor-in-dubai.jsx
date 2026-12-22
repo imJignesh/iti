@@ -4,26 +4,44 @@ import Head from "next/head";
 // 1. Import the reusable schema component
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import MathsTutorsChooseApp from '@/components/maths-tutoring/choose-app';
-import MathsTutorsSubjectSyllabus from '@/components/maths-tutoring/SubjectSyllabus';
-import MathsTutorsUsps from "@/components/maths-tutoring/Usps";
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+import UniversityCrad from '@/components/shared/UniversityCrad';
+import { getUniversityCradData } from '@/data/universityCradConfig';
+import YearPlanner from '@/components/shared/YearPlanner';
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
 const Trainers = dynamic(() => import("@/components/maths-tutoring/Trainers"));
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
 import MathsTutorsIgniteAchievements from '@/components/maths-tutoring/IgniteAchievements';
-import MathsTutorsFAQSection from '@/components/shared/FaqSection';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import FaqSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
-//comment
+
+const mathsReviews = getReviewsData("homeCopy");
+
 // Renamed main component: SubjectTutoring -> MathsTutorsInDubai
 const MathsTutorsInDubai = ({ headerHeight }) => {
 
@@ -73,64 +91,19 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Maths Courses And Boards Do Ignite's Tutors Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's maths tutors in Dubai cover Cambridge IGCSE Maths (0580) and Edexcel International (4MA1) at Core and Extended, plus Additional Maths (0606), Cambridge International AS and A-Level Maths (9709), Edexcel IAL, AQA and OCR A-Level, IB Maths (both Analysis and Approaches and Applications and Interpretation, at SL and HL), and the AP maths courses. Tutoring is matched to the exact board and level your school follows."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Is The Difference Between IB Maths AA And AI, And Which Should I Choose?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "IB Maths splits into two routes. Analysis and Approaches (AA) is the traditional, pure-maths-heavy course built around algebra, calculus, and proof, and it suits engineering, physics, and mathematics degrees. Applications and Interpretation (AI) is the applied, statistics-and-modelling course for fields like business, design, and social sciences. Both run at SL and HL. The right choice depends on the degree a student is aiming for, which is exactly what we help families work out."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do You Offer Online Maths Tutoring As Well As In-Person In Dubai?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online maths tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with a shared whiteboard for working through problems, graphs, and past paper questions step by step. Most students searching for a maths tutor near me end up using both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can One Tutor Cover Both Maths And Physics?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes, and many families ask for exactly this. The algebra, trigonometry, and calculus behind A-Level and IB Physics are the same skills students build in their maths course, so a tutor who teaches both can fix the root cause when physics marks are actually being lost on the maths. Several of our tutors specialise in Maths and Physics together, which suits students on STEM university pathways."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Are Private Maths Tutoring Sessions Structured?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Every new student starts with a diagnostic where the tutor works through recent class material and past paper attempts to find exactly where marks are being lost. Sessions are usually 60 minutes weekly during term, extending to 90-minute blocks during exam preparation. Each session combines targeted teaching, worked practice on the relevant topics, and past paper questions marked against the actual board mark scheme."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Before Exams Should A Student Start Maths Tutoring?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Maths, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit from starting early in DP1, since the Internal Assessment runs across the course. AP students need at least four months before the May exams. Earlier starts let us spread topic coverage, problem-solving practice, and past papers across the full preparation arc rather than cramming."
-                    }
+            "mainEntity": faqSections.maths.faqData.map(({ question, answer, schemaAnswer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": schemaAnswer || (typeof answer === "string" ? answer : "")
                 }
-            ]
+            }))
         }
     ];
     // ----------------------------------------------------
     // 👆 END OF SCHEMA DEFINITION
     // ----------------------------------------------------
-
-
-    // Relying on global LocomotiveScrollProvider from _app.js
 
     return (
         <>
@@ -140,7 +113,7 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
                 description="Excel in Mathematics with expert Maths tutors in Dubai, specializing in IB, IGCSE, A-Levels & AP. Build strong concepts & achieve top exam results"
                 url="https://ignitetraininginstitute.com/maths-tutor-in-dubai" />
             <Head>
-<link
+                <link
                     rel="preload"
                     href="/assets/subject-tutoring-m.webp"
                     as="image"
@@ -184,7 +157,7 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
                         {/* Interactive Content */}
                         <div className="row g-0 h-100">
                             <InfoCardLeft {...subjectPages.maths} />
-                        <InfoCardForm formConfig={subjectFormConfigs.maths} />
+                            <InfoCardForm formConfig={subjectFormConfigs.maths} />
                         </div>
                     </div>
 
@@ -229,19 +202,35 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <MathsTutorsChooseApp />
+                        <OurApproach config={getOurApproachData('maths')} />
+                        <UniversityCrad logos={getUniversityCradData().logos} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <MathsTutorsSubjectSyllabus />
+                        <YearPlanner config={getYearPlannerData('maths')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <SubjectSupport config={getSubjectSupportData('maths')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('maths')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <ReviewsSection
+                            testimonials={mathsReviews}
+                            title="What Families Say About Ignite"
+                        />
                     </section>
                 </LazySection>
 
@@ -253,19 +242,44 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <CourseGallery config={getCourseGalleryData('maths')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('maths')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MathsTutorsIgniteAchievements />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <MathsTutorsUsps />
+                        <OurPromise config={getOurPromiseData('maths')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <MathsTutorsFAQSection {...faqSections.maths} />
+                        <StartSteps config={getStartStepsData('maths')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <CourseCentres
+                            title="Visit Our Maths Tuition Centres"
+                            intro="Whether you search for a math tutor near me or maths tuition near me, we have two centres in Dubai, in DIFC and JLT. Learn in person at either one, or take one-to-one lessons online from anywhere in the UAE."
+                        />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <FaqSection {...faqSections.maths} />
                     </section>
                 </LazySection>
 
