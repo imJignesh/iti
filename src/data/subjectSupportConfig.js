@@ -186,35 +186,67 @@ export const subjectSupportConfig = {
     ]
   },
   ap: {
+    subHeading: "COURSES",
     courseTitle: "Tailored AP",
+    heading: "AP Courses Built Around Your School Year",
     accordionItems: [
       {
-        title: "AP Full Syllabus Preparation In Groups",
+        title: "AP Full Syllabus Group Classes",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Full AP syllabus coverage under the expert's guidance",
-          "Weekly structured classes aligned with the academic calendar",
-          "Extensive use of in-house customized resources",
-          "Strategic preparation through regular mock exam series",
-          "Performance tracking with personalized reviews and feedback",
-          "Ideal for students pursuing AP courses in school"
+          "Full AP syllabus covered, unit by unit",
+          "Weekly classes that follow the school calendar",
+          "Ignite Training Institute's own notes and worksheets",
+          "Mock exam series and regular feedback",
+          "A good fit for students taking AP courses at school"
         ],
-        description: "A 9-month program running from August to May, offering consistent support alongside the schooling year. With 70+ hours of in-depth training in the chosen subjects, we offer group / one-on-one learning opportunities in weekly sessions conducted both in-person and online."
+        description: "A nine-month programme that runs from August to May next to your school timetable. You get 70+ hours of teaching in your chosen subject, with weekly sessions in small groups, online or in person."
       },
       {
-        title: "One-On-One Tutoring For Advanced Placements",
+        title: "One-on-One AP Tutoring",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Ongoing academic support throughout the AP calendar",
-          "Personalized subject lessons and flexible scheduling",
-          "One-on-one attention to match individual learning styles",
-          "Progress tracking through regular review and feedback",
-          "Extensive use of in-house customized resources",
-          "Consistent evaluation with unit-wise tests and mock exams"
+          "Lessons planned around your subject and your target score",
+          "Flexible timings",
+          "Unit tests and mock exams throughout the year",
+          "Regular reviews so you can see your progress"
         ],
-        description: "Our year-round AP-focused course is thoughtfully designed around each student's unique academic goals. It begins with a diagnostic test to assess current strengths and areas of improvement, ensuring a fully customized learning plan that moves at the student's pace."
+        description: "A year-round course built around your goals. It starts with a diagnostic test, so we know your strong areas and weak ones before the first lesson. After that, the plan moves at your pace."
+      },
+      {
+        title: "AP Intensive Revision (January to April)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A good fit if your school has already covered most of the syllabus",
+          "Finishes before the AP exam window in May",
+          "Can be started after a free demo class"
+        ],
+        description: "For students who start later in the year. Over three to four months, we focus on the topics that carry the most marks, plus timed practice and mock exams."
+      },
+      {
+        title: "Pre-AP Foundation Sessions",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Part of our AP support for Grade 11 to 12 students",
+          "Sits alongside the full syllabus and one-on-one AP courses",
+          "Can be started after a free demo class"
+        ],
+        description: "For students who want a firmer base before an AP course begins. We work on the core skills the course will lean on, so the first weeks feel less steep."
+      },
+      {
+        title: "Online AP Classes",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Available as an alternative to in-person classes at the DIFC and JLT centres",
+          "Taught through our institute’s AP programme, so you can choose the format that suits you",
+          "Can be started after a free demo class"
+        ],
+        description: "Live online classes for students anywhere in the UAE. You get shared digital whiteboards and the same diagnostic and mock exam process as our centre classes."
       }
     ]
   },

@@ -50,27 +50,29 @@ export const whatWeOfferData = {
     ]
   },
   "ap": {
-    heading: "Comprehensive Guidance For Every Academic",
+    subHeading: "WHAT SETS US APART",
+    heading: "Support at Every Step of Your AP Pathway",
+    fullHeading: true,
     steps: [
       {
         number: "01",
-        title: "SCHOOL OPTIONS",
-        description: "Discover schools that align with your core strengths & goals."
+        title: "AP SUBJECT CHOICES",
+        description: "Not sure which APs to take? We look at your intended degree and your school workload before suggesting subjects and how many to take."
       },
       {
         number: "02",
-        title: "IDEAL CURRICULUM",
-        description: "Choose the right-fit curriculum for lasting academic success."
+        title: "SCHOOL LOAD",
+        description: "AP exams fall in May, close to other high school exam periods. We help you balance AP revision with the rest of your timetable."
       },
       {
         number: "03",
-        title: "SUBJECT CHOICES",
-        description: "Choose subjects that match your career & higher education goals."
+        title: "CREDIT AND PLACEMENT",
+        description: "Every university sets its own AP policy. We show you how to check the score each one asks for, so you can set a realistic target."
       },
       {
         number: "04",
         title: "UNIVERSITY PATHWAYS",
-        description: "Map a clear, strategic path to top international universities."
+        description: "We connect your subjects and score goals to the universities on your list, in the US and elsewhere."
       }
     ]
   },

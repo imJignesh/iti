@@ -107,31 +107,32 @@ export const subjectPages = {
   },
 
   "ap": {
-    title: "AP Tutors In Dubai, UAE<br /> For Confident Exam Prep",
-    subtitle: "NEW AP BATCHES STARTS FROM 22ND AUGUST, 2025",
-    description: "Experience result-driven AP tutoring with programs tailored to each student's needs. Our AP courses build subject mastery & academic excellence in an interactive environment that prepares students for college.",
+    eyebrowAboveTitle: true,
+    title: "AP Tutors in Dubai Who Get You Ready for the May Exams",
+    subtitle: "ADVANCED PLACEMENT (AP) TUTORING IN DUBAI",
+    description: "Our AP tutoring in Dubai covers the full College Board syllabus. You get weekly classes, regular mock exams and steady free-response practice, either in a small group or one-on-one, online or at our DIFC and JLT centres.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
         iconAlt: "Grade Support",
-        text: "Grade 11 to 12<br /> Support"
+        text: "Grade support:<br /> Grades 11 to 12"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Learning mode:<br /> Online & in-person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Location:<br /> Dubai (DIFC, JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "AP Demo Class"
+        ariaLabel: "Get a Free Demo"
       }
     ]
   },

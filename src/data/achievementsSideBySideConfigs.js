@@ -328,6 +328,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "math tutor dubai"
   },
+
+  ap: {
+    title: "Numbers We Can <highlight>Stand Behind</highlight>",
+    subtitle: "We do not promise specific scores, because results depend on effort and consistency. What we can show is the experience behind every class.",
+    description: "We do not promise specific scores, because results depend on effort and consistency. What we can show is the experience behind every class.",
+    stats: [
+      {
+        number: "4.9",
+        title: "Google rating",
+        description: "From students and parents who have worked with our tutors.",
+        color: "teal-text"
+      },
+      {
+        number: "13+",
+        title: "Years of classroom",
+        description: "Experience among our most experienced tutors.",
+        color: "blue-text"
+      },
+      {
+        number: "15+",
+        title: "AP subjects",
+        description: "Taught across maths, science, economics, psychology and languages.",
+        color: "blue-text"
+      },
+      {
+        number: "2",
+        title: "Dubai centres",
+        description: "(DIFC and JLT), plus live online classes.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Get A Free Demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "ap tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

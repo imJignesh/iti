@@ -125,58 +125,46 @@ export const faqSections = {
   },
 
   "ap": {
-    "subHeading": "FAQS",
-    "title": "Answers To Your Questions <br />About<highlight> AP</highlight> Tutoring Programs",
+    "subHeading": "HELPFUL ANSWERS",
+    "title": "<highlight>AP Tutoring</highlight> in Dubai – Clearing Up Your Doubts",
     "description": "Find out how Ignite prepares you for AP success through targeted, effective instruction.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What Are The Major Changes In The 2026 AP Exams For Students In Dubai?",
-        "answer": "Most 2026 AP exams are now delivered through the Bluebook testing app, with 16 subjects fully digital and 12 in hybrid format (digital multiple-choice, paper free-response). Calculator-permitted exams use a built-in Desmos calculator inside Bluebook. AP English Language and Literature multiple-choice questions have moved from 5 answer choices to 4, matching other AP subjects. AP Biology and AP Computer Science A have updated frameworks for 2025-26. Exam content and the 1 to 5 scoring scale remain unchanged."
+        "question": "What is the difference between AP and regular high school classes?",
+        "answer": "AP courses are college-level courses taught within high school. Your school grade comes from coursework across the year, such as tests, homework and projects. Your AP score comes from a College Board exam in May, and a few subjects also add portfolio or performance tasks. Both count, but only the AP score can earn you college credit."
       },
       {
-        "question": "How Many AP Subjects Should A Student Take In Dubai?",
-        "answer": "Most US universities expect 4 to 8 AP exams over a high school career, with highly selective universities looking for 8 plus across diverse subject areas. For Dubai students, the practical sweet spot is 3 to 5 APs concentrated in subjects aligned with the intended university major, taken alongside IB or A-Level coursework. Quality matters more than quantity: scoring 4 or 5 in 4 well-chosen APs is more useful than scattered 3s across 8\\. Our [how many AP classes to take guide](https://ignitetraininginstitute.com/blog/how-many-ap-classes-to-take) walks through the decision."
+        "question": "How are AP exams scored, and what is a good score?",
+        "answer": "AP exams are scored from 1 to 5. Your multiple-choice and free-response results are combined and converted to that scale. A 5 means extremely well qualified, a 4 well qualified and a 3 qualified. Many US colleges give credit or placement for a 3 or above, while selective ones often ask for a 4 or 5. Scores are released in July."
       },
       {
-        "question": "What Is A Realistic AP Score Improvement With Tutoring?",
-        "answer": "A realistic range with structured AP tutoring is 1 to 2 score points on the 1 to 5 scale, depending on starting point and subject. Students starting at a 2 or 3 typically see the largest gains because foundational gaps close quickly. Students starting at 4 and aiming for 5 see slower gains because each mark requires near-perfect FRQ technique. Ignite does not guarantee specific scores since outcomes depend on student effort and consistency, but every student gets a structured plan designed for their personal target."
+        "question": "Can AP scores earn university credit?",
+        "answer": "It depends on the university, because each one sets its own policy, and the policy can change by subject. You can check US colleges on the College Board's AP Credit Policy Search. Some universities outside the US, including in the UK, also look at AP results as part of an application. Check the requirements for each course you are aiming for."
       },
       {
-        "question": "When Do AP Exams Take Place And When Should AP Prep Start In Dubai?",
-        "answer": "AP exams run over two weeks in May each year. The 2026 window is May 4 to May 15, with a late-testing period of May 18 to May 22 for approved scheduling conflicts. AP preparation is most effective when it begins in August or September of the same academic year, giving 8 to 9 months of structured coaching. Students who join later can still benefit from an intensive 3 to 4 month programme between January and April, particularly if their school has already covered most of the syllabus."
+        "question": "When are the 2027 AP exams, and when should I start preparing?",
+        "answer": "The 2027 exams run from May 3 to 7 and May 10 to 14, with late testing from May 17 to 21. Start times have changed in some locations this year, so ask your school's AP coordinator for yours. The best time to start tutoring is August or September. If you are joining later, our intensive programme runs from January to April."
       },
       {
-        "question": "What’s The Difference Between Fully Digital And Hybrid AP Exams?",
-        "answer": "Fully digital AP exams complete both multiple-choice and free-response sections inside the Bluebook app on a school-managed device, with responses submitted automatically. Hybrid digital exams use Bluebook for multiple-choice but require handwritten free-response answers in a paper booklet collected at the end. Hybrid is used for subjects needing equations, graphs, or chemical structures, including AP Calculus AB and BC, AP Chemistry, AP Physics 1, 2, and C, AP Biology, and AP Statistics. Fully digital covers AP English Language and Literature, AP Psychology, AP Macroeconomics and Microeconomics, and AP Computer Science Principles."
+        "question": "Are AP exams digital?",
+        "answer": "Most are, and they run through the Bluebook app. In fully digital exams, you answer everything in Bluebook. In hybrid exams, you answer multiple-choice questions in Bluebook and handwrite free-response answers in a paper booklet. Biology, Calculus AB and BC, Chemistry, the Physics courses, Precalculus and the two economics exams are hybrid. English Language, Psychology, Environmental Science and Computer Science are fully digital. In 2027 AP Statistics also becomes fully digital, as do the world language exams."
       },
       {
-        "question": "Can AP Tutoring Run Alongside IB Or A-Level Coursework In Dubai?",
-        "answer": "Yes, and a significant share of Ignite’s AP students are doing exactly that. AP exam dates in early May overlap with both [IBDP exams](https://ignitetraininginstitute.com/courses/ibdp-tutors-in-dubai) and A-Level papers, so prep load needs careful sequencing. Students typically commit 2 to 3 hours per week to AP coaching during the main year, rising in the final 6 to 8 weeks. Skill overlap helps: A-Level Maths supports AP Calculus, IB HL Sciences map onto AP Physics, Chemistry, and Biology, and IB English needs minimal extra prep for AP English. Our [IB vs AP comparison](https://ignitetraininginstitute.com/blog/ib-vs-ap-comparison) covers how the pathways interact."
+        "question": "How do you practise free-response questions?",
+        "answer": "We set timed questions from past papers released by the College Board, then mark them against the published scoring guidelines. That shows you where marks are earned, such as showing your working in calculus or building an argument in English Language. For hybrid subjects you practise handwriting your answers, and for fully digital ones you practise typing them."
       },
       {
-        "question": "How Much Does AP Tutoring Cost In Dubai?",
-        "answer": "AP tutoring costs in Dubai vary based on session format, hours per week, and number of subjects. Group AP programmes spread tutor cost across a small cohort and tend to be more affordable per hour. One-on-one tutoring is priced higher because the tutor is dedicated to a single student. Most reputable AP institutes work on package pricing aligned with the August to May academic year rather than open-ended hourly billing, which makes the total cost easier to plan for. Specific pricing is shared during the free demo call."
+        "question": "How many AP subjects should I take?",
+        "answer": "There is no single right number. It depends on your intended degree, your school's workload and the subjects your school offers. A few subjects done well usually look better than many done thinly. Ask your school counsellor too, and we will go through it with you at the demo."
       },
       {
-        "question": "Are AP Scores Useful For UK And UAE Universities Or Only US Colleges?",
-        "answer": "AP scores are useful well beyond US universities. Cambridge and Oxford both accept APs from international applicants, typically requesting 5 plus scores at 5 alongside other qualifications, [per Cambridge’s international entry requirements](https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements). Many Russell Group universities accept APs as a primary qualification for non-A-Level applicants. In the UAE, the standard pathway remains high school grades plus IELTS or TOEFL, with APs supporting select branch campuses. APs strengthen US applications most directly and can earn college credit, [as our credit guide explains](https://ignitetraininginstitute.com/blog/do-ap-classes-count-as-college-credit)."
+        "question": "Can I do AP tutoring alongside IB or A Levels?",
+        "answer": "Yes. AP exams are in May, which overlaps with exam season for IB and A Level students in many schools. We plan your AP sessions around your timetable so the workload stays manageable."
       },
       {
-        "question": "Where In Dubai Does Ignite Run AP Classes, DIFC, JLT, Or Online?",
-        "answer": "Ignite Training Institute runs AP classes at two centres in Dubai. The DIFC location at Al Moosa Tower 1 on Sheikh Zayed Road is convenient for students near Emirates Towers Metro and Downtown. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutor team. Live online AP classes are also available for students across the UAE, using shared digital whiteboards and the same diagnostic and mock exam workflow as in-person sessions."
-      },
-      {
-        "question": "Are AP Exams Accepted In The UAE And By Top Dubai Schools?",
-        "answer": "AP exams are administered at several authorised schools across Dubai. American-curriculum institutions including Dubai American Academy, GEMS Wellington Academy, American School of Dubai, Universal American School, and Dubai International Academy offer AP courses and exam administration. Some IB and British-curriculum schools also support students taking APs independently. Students at schools that do not offer APs can register as external candidates through participating schools. The UAE Ministry of Education does not require APs for local university entry, but they strengthen applications to US and selective UK universities, including Cambridge and Oxford."
-      },
-      {
-        "question": "Which AP Subjects Are The Most Popular Among Dubai Students?",
-        "answer": "The most commonly taken AP subjects among Dubai students are AP Calculus AB and BC, AP Chemistry, AP Physics 1 and 2, AP Biology, AP Statistics, AP Computer Science A and Principles, AP Macroeconomics and Microeconomics, AP Psychology, and AP English Language and Literature. STEM-heavy combinations dominate because most Dubai AP students target US universities for engineering, computer science, business, or pre-med. Language APs (French, Spanish) are popular among heritage speakers. Our guides on the [easiest AP exams](https://ignitetraininginstitute.com/blog/easiest-ap-exams) and [whether AP exams are hard](https://ignitetraininginstitute.com/blog/are-ap-exams-hard) help with subject choice."
-      },
-      {
-        "question": "How Do I Start AP Tutoring At Ignite Training Institute?",
-        "answer": "The starting point is a [free AP demo class](https://ignitetraininginstitute.com/join-free-demo-class). The demo runs through a short diagnostic, a conversation about target AP subjects and score goals, and a walkthrough of how a personalised plan would look across the August to May programme. Parents are welcome to join, and there is no obligation afterwards. To book, request a demo through the website or [speak to an academic advisor](https://ignitetraininginstitute.com/contact-us) directly."
+        "question": "How does the free demo class work, and what does AP tutoring cost?",
+        "answer": "The demo includes a short diagnostic test, a chat about your subjects and score goals and a look at the study plan we would build. Cost depends on the format, the hours per week and the number of subjects. Group classes work out cheaper per hour than one-on-one. We share exact fees on the demo call."
       }
     ]
   },

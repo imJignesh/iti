@@ -370,6 +370,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  ap: {
+    subHeading: "AP YEAR PLANNING",
+    title: "When to Start AP Tutoring in Dubai",
+    description:
+      "AP exams happen in May, so the months leading up to them are what really count toward your score. The 2027 exams run from May 3 to 7 and May 10 to 14, with late testing from May 17 to 21. Here's what a typical AP year looks like, and where tutoring fits in.",
+    items: [
+      {
+        period: "August to September",
+        title: "Start with the term",
+        description:
+          "Classes begin as the new school year does. You learn each unit alongside school and build a weekly routine early. Our full-year group programme starts here.",
+      },
+      {
+        period: "October to November",
+        title: "Build the base",
+        description:
+          "First unit tests come in. Any gaps from earlier years show up now, and they are much easier to fix in October than in March.",
+      },
+      {
+        period: "December to January",
+        title: "Mid-year check",
+        description:
+          "The winter break is a good time for a first full practice paper. Students who join late can start our intensive programme in January.",
+      },
+      {
+        period: "February to March",
+        title: "Exam-style practice",
+        description:
+          "We move from learning content to answering it. Timed free-response questions become a regular part of every week.",
+      },
+      {
+        period: "April",
+        title: "Final revision",
+        description:
+          "Full mock exams and targeted fixes. You practise in the format your exam will use: typed answers for fully digital subjects, handwritten free-response answers for hybrid ones.",
+      },
+      {
+        period: "May",
+        title: "Exam weeks",
+        description:
+          "Exams run May 3 to 7 and May 10 to 14, 2027. Start times have changed in some locations for 2027, so confirm yours with your school's AP coordinator.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -578,6 +622,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  ap: {
+    subHeading: "HOW TO START",
+    title: "Getting Started With AP Tuition Is Simple",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Just fill in the form, or drop us a message on WhatsApp at +971 58 858 9958. Choose a day and time that works for you. Parents can sit in too, if they like. And once the demo is over, you're under no pressure to sign up.",
+      },
+      {
+        number: "2",
+        title: "Take a quick diagnostic test",
+        text: "In that first session, you'll do a short test so we can see where you are right now. After that, we sit down and chat about the AP subjects you're taking, the scores you're hoping for and the topics that feel tricky.",
+      },
+      {
+        number: "3",
+        title: "Walk away with your study plan",
+        text: "By the end, you'll have a clear plan for the whole year. It covers whether weekly group classes or one-on-one sessions suit you better, when your mock exams will happen and how we'll build up your free-response practice bit by bit. We'll also go over the fees with you during the demo call, so there are no surprises later.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -669,6 +736,16 @@ export const courseGalleryConfig = {
     description:
       "Small groups of three to six, one-to-one lessons when a subject needs extra care, and live online sessions with interactive whiteboards and recordings to revise from. Whether your child studies in person or through online tutoring in the UAE, the focus stays on understanding and steady progress.",
     dialogLabel: "Ignite Training Institute classrooms photo gallery",
+    images: courseGalleryImages,
+  },
+  ap: {
+    id: "ap-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "AP Classes",
+    description:
+      "Small groups, a tutor at the board, and students working through problems together. That is what an AP class looks like at our Ignite Training Institute, whether you join us at DIFC, in JLT or live online.",
+    dialogLabel: "AP classes photo gallery",
     images: courseGalleryImages,
   },
 };

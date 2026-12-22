@@ -7,7 +7,6 @@ import SEO from "@/components/SEO";
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import Blog from "@/components/ap/Blog";
-import APBenefits from '@/components/ap/chooseApp';
 import SubjectSupport from '@/components/ap/SubjectSupport';
 import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
@@ -15,14 +14,30 @@ import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
 import OurApproach from "@/components/ap/OurApproach";
+import YearPlanner from '@/components/shared/YearPlanner';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/ap/BoardsAndStructure'));
 const Trainers = dynamic(() => import("@/components/ap/Trainers"));
+import CourseGallery from '@/components/shared/CourseGallery';
 import WhatWeOfferSection from '@/components/ap/WhatWeOfferSection';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/ap/ReviewsSection';
-import SubjectsCard1 from '@/components/ap/SubjectCard1';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+
+const apReviews = getReviewsData("ap");
 
 // 1. ACCEPT the headerHeight prop
 const ap = ({ headerHeight }) => {
@@ -34,104 +49,14 @@ const ap = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What Are The Major Changes In The 2026 AP Exams For Students In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most 2026 AP exams are now delivered through the Bluebook testing app, with 16 subjects fully digital and 12 in hybrid format (digital multiple-choice, paper free-response). Calculator-permitted exams use a built-in Desmos calculator inside Bluebook. AP English Language and Literature multiple-choice questions have moved from 5 answer choices to 4, matching other AP subjects. AP Biology and AP Computer Science A have updated frameworks for 2025-26. Exam content and the 1 to 5 scoring scale remain unchanged."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Many AP Subjects Should A Student Take In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most US universities expect 4 to 8 AP exams over a high school career, with highly selective universities looking for 8 plus across diverse subject areas. For Dubai students, the practical sweet spot is 3 to 5 APs concentrated in subjects aligned with the intended university major, taken alongside IB or A-Level coursework. Quality matters more than quantity: scoring 4 or 5 in 4 well-chosen APs is more useful than scattered 3s across 8. Our how many AP classes to take guide walks through the decision."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Is A Realistic AP Score Improvement With Tutoring?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A realistic range with structured AP tutoring is 1 to 2 score points on the 1 to 5 scale, depending on starting point and subject. Students starting at a 2 or 3 typically see the largest gains because foundational gaps close quickly. Students starting at 4 and aiming for 5 see slower gains because each mark requires near-perfect FRQ technique. Ignite does not guarantee specific scores since outcomes depend on student effort and consistency, but every student gets a structured plan designed for their personal target."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When Do AP Exams Take Place And When Should AP Prep Start In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AP exams run over two weeks in May each year. The 2026 window is May 4 to May 15, with a late-testing period of May 18 to May 22 for approved scheduling conflicts. AP preparation is most effective when it begins in August or September of the same academic year, giving 8 to 9 months of structured coaching. Students who join later can still benefit from an intensive 3 to 4 month programme between January and April, particularly if their school has already covered most of the syllabus."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What’s The Difference Between Fully Digital And Hybrid AP Exams?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fully digital AP exams complete both multiple-choice and free-response sections inside the Bluebook app on a school-managed device, with responses submitted automatically. Hybrid digital exams use Bluebook for multiple-choice but require handwritten free-response answers in a paper booklet collected at the end. Hybrid is used for subjects needing equations, graphs, or chemical structures, including AP Calculus AB and BC, AP Chemistry, AP Physics 1, 2, and C, AP Biology, and AP Statistics. Fully digital covers AP English Language and Literature, AP Psychology, AP Macroeconomics and Microeconomics, and AP Computer Science Principles."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can AP Tutoring Run Alongside IB Or A-Level Coursework In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, and a significant share of Ignite’s AP students are doing exactly that. AP exam dates in early May overlap with both IBDP exams and A-Level papers, so prep load needs careful sequencing. Students typically commit 2 to 3 hours per week to AP coaching during the main year, rising in the final 6 to 8 weeks. Skill overlap helps: A-Level Maths supports AP Calculus, IB HL Sciences map onto AP Physics, Chemistry, and Biology, and IB English needs minimal extra prep for AP English. Our IB vs AP comparison covers how the pathways interact."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Much Does AP Tutoring Cost In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AP tutoring costs in Dubai vary based on session format, hours per week, and number of subjects. Group AP programmes spread tutor cost across a small cohort and tend to be more affordable per hour. One-on-one tutoring is priced higher because the tutor is dedicated to a single student. Most reputable AP institutes work on package pricing aligned with the August to May academic year rather than open-ended hourly billing, which makes the total cost easier to plan for. Specific pricing is shared during the free demo call."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are AP Scores Useful For UK And UAE Universities Or Only US Colleges?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AP scores are useful well beyond US universities. Cambridge and Oxford both accept APs from international applicants, typically requesting 5 plus scores at 5 alongside other qualifications, per Cambridge’s international entry requirements. Many Russell Group universities accept APs as a primary qualification for non-A-Level applicants. In the UAE, the standard pathway remains high school grades plus IELTS or TOEFL, with APs supporting select branch campuses. APs strengthen US applications most directly and can earn college credit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where In Dubai Does Ignite Run AP Classes, DIFC, JLT, Or Online?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ignite Training Institute runs AP classes at two centres in Dubai. The DIFC location at Al Moosa Tower 1 on Sheikh Zayed Road is convenient for students near Emirates Towers Metro and Downtown. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutor team. Live online AP classes are also available for students across the UAE, using shared digital whiteboards and the same diagnostic and mock exam workflow as in-person sessions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are AP Exams Accepted In The UAE And By Top Dubai Schools?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AP exams are administered at several authorised schools across Dubai. American-curriculum institutions including Dubai American Academy, GEMS Wellington Academy, American School of Dubai, Universal American School, and Dubai International Academy offer AP courses and exam administration. Some IB and British-curriculum schools also support students taking APs independently. Students at schools that do not offer APs can register as external candidates through participating schools. The UAE Ministry of Education does not require APs for local university entry, but they strengthen applications to US and selective UK universities, including Cambridge and Oxford."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Which AP Subjects Are The Most Popular Among Dubai Students?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The most commonly taken AP subjects among Dubai students are AP Calculus AB and BC, AP Chemistry, AP Physics 1 and 2, AP Biology, AP Statistics, AP Computer Science A and Principles, AP Macroeconomics and Microeconomics, AP Psychology, and AP English Language and Literature. STEM-heavy combinations dominate because most Dubai AP students target US universities for engineering, computer science, business, or pre-med. Language APs (French, Spanish) are popular among heritage speakers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Do I Start AP Tutoring At Ignite Training Institute?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The starting point is a free AP demo class. The demo runs through a short diagnostic, a conversation about target AP subjects and score goals, and a walkthrough of how a personalised plan would look across the August to May programme. Parents are welcome to join, and there is no obligation afterwards. To book, request a demo through the website or speak to an academic advisor directly."
-          }
+      "mainEntity": faqSections.ap.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     },
     {
       "@context": "https://schema.org",
@@ -541,27 +466,34 @@ const ap = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
+            <YearPlanner config={getYearPlannerData('ap')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
             <SubjectSupport />
           </section>
         </LazySection>
 
-        {/* <section data-scroll-section>
-            <SubjectsCard />
-          </section> */}
         <LazySection>
           <section data-scroll-section>
-            <SubjectsCard1 />
-          </section>
-        </LazySection>
-        <LazySection>
-          <section data-scroll-section>
-            <APBenefits />
+            <SubjectCard config={getSubjectCardData('ap')} />
           </section>
         </LazySection>
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
+            <BoardsAndStructure />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <ReviewsSection
+              testimonials={apReviews}
+              title="AP Tutoring in Dubai That Students Actually Recommend"
+            />
           </section>
         </LazySection>
 
@@ -571,12 +503,23 @@ const ap = ({ headerHeight }) => {
           </section>
         </LazySection>
 
+        <LazySection>
+          <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('ap')} />
+          </section>
+        </LazySection>
+
         {/* what we offer Start */}
         <LazySection>
           <WhatWeOfferSection />
         </LazySection>
-
         {/* What We Offer End */}
+
+        <LazySection>
+          <section data-scroll-section>
+            <IgniteAchievementsSideBySide config={getSideBySideConfig('ap')} />
+          </section>
+        </LazySection>
 
         <LazySection>
           <section data-scroll-section>
@@ -587,6 +530,21 @@ const ap = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <OurPromise config={getOurPromiseData('ap')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <StartSteps config={getStartStepsData('ap')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Our AP Centres in Dubai"
+              intro="Visit our DIFC or JLT centre in Dubai, or join live online AP classes from anywhere in the UAE."
+            />
           </section>
         </LazySection>
 

@@ -110,20 +110,20 @@ export const getOurApproachData = (key) => {
       ],
     },
     ap: {
-      title: "How We Make AP Learning Truly",
-      highlightText: "Tailored Effective",
+      title: "How We Make AP Learning Work",
+      highlightText: "for You",
       items: [
         {
           heading: "TRAINING",
-          text: "Expert-led classes to clarify concepts & strengthen foundations.",
+          text: "Your tutor teaches each unit from the College Board course framework, so the concepts make sense before the practice questions start.",
         },
         {
-          heading: "RESOURCES",
-          text: "Comprehensive guides that aid effective self-study & revision.",
+          heading: "FREQUENCY",
+          text: "Weekly classes through the school year keep revision steady. It is far easier than trying to cover a whole course in April.",
         },
         {
           heading: "TESTING",
-          text: "Regular mock exams to monitor progress & refine exam skills.",
+          text: "Unit tests and full mock exams show exactly where marks are going missing. Your tutor then changes the plan around those gaps.",
         },
       ],
     },
