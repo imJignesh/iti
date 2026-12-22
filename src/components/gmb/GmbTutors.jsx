@@ -29,7 +29,7 @@ export default function GmbTutors() {
     <Trainers
       trainers={trainersData}
       subHeading="OUR TUTORS"
-      title={<>Experienced <span className="trainersHighlight">Tutors</span> for Your Success Journey</>}
+      title={<>Meet the Private Tutors in <span className="trainersHighlight">JLT Dubai</span> Behind Our Lessons</>}
     />
   );
 }
