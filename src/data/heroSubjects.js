@@ -708,31 +708,31 @@ export const subjectPages = {
   },
 
   "tutorsDubai": {
-    title: "Ignite's Tutors In Dubai <br /> For Academic Excellence",
-    subtitle: "Achieve Better Grades With Ease",
-    description: "Take charge of your learning with Ignite's most trusted tutors in Dubai. Get personalized support from expert mentors across IB, IGCSE, A-Levels, & AP, carefully tailored to help you reach your full potential.",
+    title: "Expert Tutors in Dubai for Grades That Reflect Your Child's Potential",
+    subtitle: "Steady progress, one topic at a time",
+    description: "Some subjects simply don't click, and that is nothing to worry about. Our expert mentors work with IB, IGCSE, A-Level and AP students, find the exact gap and close it with clear explanations and plenty of practice. Every student is matched to the right exam board and year group.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Curricula Support",
+        text: "IB, IGCSE, A-Level, <br /> AP and ACT"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online and <br /> in-person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai (Sheikh Zayed <br /> Road, JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Tutors in Dubai"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },

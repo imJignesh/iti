@@ -326,6 +326,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  tutorsDubai: {
+    subHeading: "Timing Guide",
+    title: "Not Sure If It's Too Early or Too Late? Start Here",
+    description:
+      "Tuition in Dubai works best when it begins before the pressure does. Here is a simple guide by year group.",
+    items: [
+      {
+        period: "Year 10 to 11",
+        title: "IGCSE",
+        description:
+          "Begin at the start of the exam year and build steadily, rather than rushing at the end. Starting in Year 10 gives even more room.",
+      },
+      {
+        period: "July and August",
+        title: "Summer before Year 12",
+        description:
+          "A six-week course in July and August gives students 24+ hours of head start, so the jump to AS Level feels smaller.",
+      },
+      {
+        period: "September or October",
+        title: "Year 12",
+        description:
+          "Joining at the start of AS gives time to settle in. Most students who join in October stay through Year 13.",
+      },
+      {
+        period: "After autumn mocks",
+        title: "Year 13",
+        description:
+          "Predicted grades arrive, and targets become clear. UCAS deadlines fall on 14 January, or 15 October for Oxbridge and medicine.",
+      },
+      {
+        period: "Final year",
+        title: "Grade 12 (IB Diploma)",
+        description:
+          "Start at the beginning of the final year with IBDP tutors in Dubai to leave room for internal assessments, the Extended Essay and exam technique.",
+      },
+      {
+        period: "2–3 months before",
+        title: "Late Exam Prep",
+        description:
+          "It is not too late. The focus moves to exam technique and the topics that carry the most marks.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -511,6 +555,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  tutorsDubai: {
+    subHeading: "Getting Started",
+    title: "From First Call to First Lesson in Three Steps",
+    ctaText: "Book a Free Demo Class",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Tell us about your child",
+        text: "Share the curriculum, year group and subjects on our enquiry form.",
+      },
+      {
+        number: "2",
+        title: "Try a free demo class",
+        text: "Our team calls within one working day, recommends a tutor and books your demo, online or at one of our centres.",
+      },
+      {
+        number: "3",
+        title: "Start your study plan",
+        text: "If the demo works, we set up a study plan and schedule. There is no pressure to commit on the call.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -592,6 +659,16 @@ export const courseGalleryConfig = {
     description:
       "Step into our classrooms and see how homeschooling tutors in Dubai turn difficult topics into clear, confident learning. Real lessons, real students and real progress, every single session.",
     dialogLabel: "Private tutoring sessions photo gallery",
+    images: courseGalleryImages,
+  },
+  tutorsDubai: {
+    id: "tutors-dubai-gallery",
+    subHeading: "Life at Ignite Training Institute",
+    titlePrefix: "Step Inside Our",
+    titleHighlight: "Classrooms",
+    description:
+      "Small groups of three to six, one-to-one lessons when a subject needs extra care, and live online sessions with interactive whiteboards and recordings to revise from. Whether your child studies in person or through online tutoring in the UAE, the focus stays on understanding and steady progress.",
+    dialogLabel: "Ignite Training Institute classrooms photo gallery",
     images: courseGalleryImages,
   },
 };

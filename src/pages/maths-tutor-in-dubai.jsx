@@ -203,6 +203,11 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
                 <LazySection>
                     <section data-scroll-section>
                         <OurApproach config={getOurApproachData('maths')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <UniversityCrad logos={getUniversityCradData().logos} />
                     </section>
                 </LazySection>

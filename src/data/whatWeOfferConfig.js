@@ -285,6 +285,33 @@ export const whatWeOfferData = {
         description: "After IGCSEs, students can move on to A-level tutors in Dubai or IBDP tutors in Dubai."
       }
     ]
+  },
+  "tutorsDubai": {
+    subHeading: "Beyond Tuition",
+    heading: "Help With the Big Decisions, Not Just the Homework",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "School options",
+        description: "Find schools that suit your child's strengths and goals."
+      },
+      {
+        number: "02",
+        title: "Ideal curriculum",
+        description: "Choose the curriculum that fits where your child wants to go next."
+      },
+      {
+        number: "03",
+        title: "Subject choices",
+        description: "Pick subjects that match future career and university plans."
+      },
+      {
+        number: "04",
+        title: "University pathways",
+        description: "Plan a clear route to top universities worldwide. Enrolled students also receive UCAS personal statement guidance, and Ignite students have gone on to UCL, Edinburgh and Warwick."
+      }
+    ]
   }
 };
 

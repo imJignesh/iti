@@ -236,6 +236,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    tutorsDubai: {
+      subHeading: "Our Approach",
+      title: "Three Habits Behind Every Grade We",
+      highlightText: "Help Lift",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "Expert-led sessions focus on understanding each concept, not memorising it.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "Study material matched to the curriculum gives your child something solid to revise from.",
+        },
+        {
+          heading: "TESTING",
+          text: "Frequent assessments show what is improving and what needs more work.",
+        },
+      ],
+    },
   };
 
   return config[key];

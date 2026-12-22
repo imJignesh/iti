@@ -186,36 +186,36 @@ export const sideBySideConfigs = {
   },
 
   tutors: {
-    title: "Success Defined By Consistent <highlight>Academic</highlight> Progress",
-    subtitle: "Every achievement at Ignite represents the progress & academic growth our students have achieved over the years.",
-    description: "Every achievement at Ignite represents the progress & academic growth our students have achieved over the years.",
+    title: "Progress You Can Count, <highlight>Student by Student</highlight>",
+    subtitle: "Every number below comes from students we have taught in Dubai, one lesson and one exam at a time.",
+    description: "Every number below comes from students we have taught in Dubai, one lesson and one exam at a time.",
     stats: [
       {
         number: "10+",
-        title: "Years Of Experience",
-        description: "Proven expertise in guiding students toward success",
+        title: "Years in Dubai's Classrooms",
+        description: "Over ten years of teaching students for IB, IGCSE, A-Level and AP.",
         color: "teal-text"
       },
       {
         number: "1K+",
-        title: "Exam Prep Resources",
-        description: "Extensive learning guides to enhance exam readiness",
+        title: "Revision Guides Ready to Use",
+        description: "Study material that helps students prepare between lessons, across all our courses.",
         color: "blue-text"
       },
       {
-        number: "100%",
-        title: "Better Grades Achieved",
-        description: "Strategic tutoring that helps you aim for excellence",
+        number: "A*",
+        title: "Top Grades Within Reach",
+        description: "Focused tutoring and regular practice help students aim for the highest grade in their subjects.",
         color: "blue-text"
       },
       {
         number: "2K+",
         title: "Student Success Stories",
-        description: "Real results through personalised student journeys",
+        description: "Real students, each with a personal plan and steady progress.",
         color: "teal-text"
       }
     ],
-    buttonText: "GET FREE DEMO",
+    buttonText: "Get a Free Demo",
     buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "tutors in dubai"

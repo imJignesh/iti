@@ -588,42 +588,34 @@ export const faqSections = {
   },
 
   "tutorsDubai": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "Questions Parents Ask Before <highlight>Booking a Tutor</highlight>",
+    "description": "Straight answers on cost, timing and how our lessons work, so you can decide with confidence.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Is The Best Tutoring Centre In Dubai For IB, IGCSE, And A-Levels?",
-        "answer": "The best tutoring centre is the one whose tutors specialise in your child’s exact exam board, track progress regularly, and use past papers with mark scheme analysis as the core of their teaching. In Dubai, Ignite Training Institute is recognised for board-specific tuition across IB (MYP and IBDP), Cambridge and Edexcel IGCSE, all major A-Level boards, and AP. Before enrolling anywhere, book a demo class, ask about tutor qualifications, and confirm they teach the specific syllabus your child sits, not a generic version of the subject."
+        "question": "How much do private tutors charge in Dubai?",
+        "answer": "Most private tutors in Dubai charge roughly AED 100 to AED 500 per hour. The rate depends on the level, subject and tutor experience. Group classes usually cost less per student than one-to-one lessons. Also ask what is included, such as mock papers and progress feedback. At Ignite Training Institute, the demo class is free, so you can see how a tutor explains before you decide."
       },
       {
-        "question": "What Is The Difference Between A Tuition Centre And A Private Home Tutor In Dubai?",
-        "answer": "A tuition centre in Dubai operates from a fixed location with a team of subject specialists, structured progress tracking, and admin support. A private home tutor visits the student’s house and usually works alone. Centres are stronger when you want subject variety, structured progress reports, and centre-led mock exams. Home tutors are convenient when only one subject is needed, and parents are happy to coordinate everything themselves. Many families at Ignite use both: a centre-led plan with the option of online sessions when travel or school commitments make in-person classes difficult."
+        "question": "Is tutoring legal in Dubai?",
+        "answer": "Yes, but it is regulated. Individual tutors need a Private Teacher Work Permit, and teachers cannot tutor students from their own school. Before you enrol, ask any provider for their licence or permit details."
       },
       {
-        "question": "How Much Does Private Tutoring Cost In Dubai?",
-        "answer": "Private tutoring in Dubai typically ranges from AED 150 to AED 500 per hour, depending on the level, subject, and tutor experience. IB Diploma and A-Level specialists, especially for Maths, Sciences, and Economics, sit at the higher end. IGCSE and MYP rates are usually lower. Group classes work out cheaper per student. Beyond the hourly rate, ask what is included: do session notes, mock papers, and parent progress updates come at no extra cost? These extras often matter more than a small difference in the headline price."
+        "question": "Are online tutors as effective as in-person tutors?",
+        "answer": "For most secondary students, yes, especially one-to-one lessons in Maths and Sciences, where a shared digital whiteboard works well. In-person lessons can suit younger students who need closer supervision. At Ignite Training Institute, you can choose online or in-person."
       },
       {
-        "question": "When Should Students Start Tutoring In Dubai Before Their Exams?",
-        "answer": "For final board exams, six to twelve months is the realistic window. This gives time to complete the syllabus, identify weak areas, and work through full sets of past papers under timed conditions. Students starting just two or three months before exams can still see useful gains, but the focus shifts almost entirely to exam technique and high-yield topics. The best approach is to start tutoring at the beginning of the exam year (Year 11 for IGCSE, Year 13 for A-Levels, Grade 12 for IBDP) and build steadily rather than rush at the end."
+        "question": "What is the difference between a tuition centre and a private home tutor?",
+        "answer": "A centre has a fixed location, a team of subject specialists and progress tracking. A home tutor visits your house and usually works alone. Centres suit families who want several subjects and regular mock exams."
       },
       {
-        "question": "Are Online Tutors In Dubai As Effective As In-Person Tutoring?",
-        "answer": "For most secondary students, online tutoring is just as effective as in-person, particularly for one-to-one sessions in Maths, Sciences, and Economics, where a shared digital whiteboard can be more productive than a paper one. In-person tutoring still has an edge for younger students who need more direct supervision and for practical-heavy subjects. At Ignite, around half of our students study online, including many based outside Dubai. The format matters less than the quality of the tutor and the structure of the sessions."
+        "question": "When should my child start tutoring before exams?",
+        "answer": "Three to six months before the May/June exams is a good window for IGCSE and A Level. It gives time to cover weak topics and practise past papers. If you start later, the focus moves to exam technique."
       },
       {
-        "question": "Do Tutors In Dubai Support University Admissions And UCAS Preparation?",
-        "answer": "Yes. Strong tutoring centres in Dubai support university admissions alongside academic tuition. This includes UCAS personal statement guidance, predicted grade strategies for UK universities, SAT and ACT preparation for US applications, AP exam preparation for early college credit, and entrance tests such as UCAT for medical school applicants. At Ignite, university admissions support is offered to students already enrolled for tuition, and we have placed students into UCL, Edinburgh, Warwick, and other leading universities over the past several years. Families newer to the process often find our guide on [how to apply for university in the USA, UK, and UAE](https://ignitetraininginstitute.com/blog/how-do-you-apply-for-university) a useful starting point."
-      },
-      {
-        "question": "What Qualifications Should I Look For In A Tutor In Dubai?",
-        "answer": "Look for three things: a strong academic background in the subject they teach (a relevant degree, not just general teaching credentials), direct experience with the specific exam board your child sits, and a track record of student results you can verify through reviews or references. Years of experience matter less than recent and current exposure to the syllabus, since exam boards update specifications regularly. A tutor who taught CAIE Maths a decade ago but has not kept up with current question styles is not as useful as one teaching the current syllabus today."
-      },
-      {
-        "question": "How Do I Book A Tutor At Ignite Training Institute?",
-        "answer": "Booking is straightforward. Fill out the enquiry form on our [contact page](https://ignitetraininginstitute.com/contact-us) with your child’s curriculum, year group, and subjects needed. Our team will call within one working day to understand your goals, recommend a tutor, and schedule a [free demo class](https://ignitetraininginstitute.com/join-free-demo-class) either online or at our DIFC or JLT centre. If the demo session works for your child, we will move forward with a study plan and session schedule. There is no pressure to commit on the call, and the demo itself is genuinely free."
+        "question": "How do I book a tutor at Ignite?",
+        "answer": "Fill in the demo form with your child's curriculum, year group and subjects. Our team will contact you and arrange a free demo class, online or at one of our centres. If it suits your child, we plan the lessons from there."
       }
     ]
   },

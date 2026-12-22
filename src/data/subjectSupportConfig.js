@@ -413,6 +413,63 @@ export const subjectSupportConfig = {
         description: <>AP students work through calculus, statistics and problem solving with tutors who plan around the May exams. Explore <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP Calculus and Statistics tutors</a>.</>
       }
     ]
+  },
+  tutorsDubai: {
+    subHeading: "Courses",
+    heading: "Pick the Programme That Fits Your Child's Curriculum",
+    accordionItems: [
+      {
+        title: "01. IB (MYP and IBDP)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Support for Internal Assessments, the Extended Essay and Theory of Knowledge (TOK)",
+          "Tutors who follow the current IB syllabus and assessment criteria",
+          "One-to-one lessons, or small groups of 2 to 4 students at a similar level",
+          "A diagnostic in the first session for students switching curricula or joining mid-year",
+          "Live online sessions with interactive whiteboards and recordings"
+        ],
+        description: <>Our tutors for IB support students at both stages. <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB MYP tutors in Dubai</a> help students build a strong foundation and apply concepts to real-world contexts. For the Diploma, tutors guide students through all six subject groups at Standard and Higher Level, including Maths AA and AI, the sciences, Economics, Business Management, languages and Psychology.</>
+      },
+      {
+        title: "02. British Curriculum (IGCSE and A-Levels)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Tutors matched to your child's exact exam board",
+          "A diagnostic test first for one-to-one lessons, so teaching starts at the right point",
+          "Unit-wise worksheets, regular unit tests and full mock exams under real test conditions",
+          "Paper review sessions that show where marks were lost",
+          "Extra options: a six-week AS summer head start and an October/November resit programme"
+        ],
+        description: <>We support Cambridge and Edexcel IGCSE with specialist <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>. For AS and A2, <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a> cover CAIE, Pearson Edexcel and Oxford AQA. Students can choose one-to-one lessons all year, or a small group of 3 to 6 in a 10-month programme with over 70 hours of teaching.</>
+      },
+      {
+        title: "03. Homeschooling (Private Candidates)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Subject specialists for the exact syllabus and exam technique each paper needs",
+          "Help with subject selection and study planning",
+          "Guidance on exam registration",
+          "Online and in-person tutoring"
+        ],
+        description: <>Studying outside school means sitting the same externally assessed exams as school students, as a private candidate. Our <a href="/courses/homeschooling-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>homeschooling tutors in Dubai</a> support private candidates across IGCSE and A-Levels, on both Cambridge and Edexcel boards.</>
+      },
+      {
+        title: "04. Standardised Tests (ACT, AP and UCAT)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "ACT: content review, strategies and exam-specific practice across every section",
+          "AP: a 9-month group programme (August to May) with 70+ hours of teaching, or year-round one-to-one lessons that begin with a diagnostic test",
+          "AP: weekly classes that follow the school calendar, in-house resources and regular mock exam series",
+          "AP: performance tracking with personal feedback",
+          "Online or in-person formats"
+        ],
+        description: <>Our <a href="/act-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>ACT tutors in Dubai</a> cover English, Mathematics, Reading, Science and the optional Writing section. Our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutors in Dubai</a> teach Grade 11 and 12 students across subjects such as Calculus, Biology, Chemistry, Physics, Economics and Psychology. Our UCAT tutors in Dubai support medical school applicants.</>
+      }
+    ]
   }
 };
 

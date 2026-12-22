@@ -7,21 +7,40 @@ import JsonLd from "@/components/JsonLd";
 // Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/tutors/ReviewsSection';
-import CurriculumTestsComponent from '@/components/tutors/curriculum';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+import UniversityCrad from '@/components/shared/UniversityCrad';
+import { getUniversityCradData } from '@/data/universityCradConfig';
+import YearPlanner from '@/components/shared/YearPlanner';
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
 const OurTrainers = dynamic(() => import('@/components/tutors/ourTrainers'));
 import SubjectsCard1 from '@/components/tutors/SubjectCard1';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
 import IgniteAchievements from '@/components/tutors/igniteAchivement';
 import Blog from "@/components/tutors/Blog";
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
+
+const tutorsReviews = getReviewsData("tutors");
 
 // 1. ACCEPT the headerHeight prop
 const Tutors = ({ headerHeight }) => {
@@ -33,72 +52,14 @@ const Tutors = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which Is The Best Tutoring Centre In Dubai For IB, IGCSE, And A-Levels?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The best tutoring centre is the one whose tutors specialise in your child’s exact exam board, track progress regularly, and use past papers with mark scheme analysis as the core of their teaching. In Dubai, Ignite Training Institute is recognised for board-specific tuition across IB (MYP and IBDP), Cambridge and Edexcel IGCSE, all major A-Level boards, and AP. Before enrolling anywhere, book a demo class, ask about tutor qualifications, and confirm they teach the specific syllabus your child sits, not a generic version of the subject."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Is The Difference Between A Tuition Centre And A Private Home Tutor In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A tuition centre in Dubai operates from a fixed location with a team of subject specialists, structured progress tracking, and admin support. A private home tutor visits the student’s house and usually works alone. Centres are stronger when you want subject variety, structured progress reports, and centre-led mock exams. Home tutors are convenient when only one subject is needed, and parents are happy to coordinate everything themselves. Many families at Ignite use both: a centre-led plan with the option of online sessions when travel or school commitments make in-person classes difficult."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Much Does Private Tutoring Cost In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Private tutoring in Dubai typically ranges from AED 150 to AED 500 per hour, depending on the level, subject, and tutor experience. IB Diploma and A-Level specialists, especially for Maths, Sciences, and Economics, sit at the higher end. IGCSE and MYP rates are usually lower. Group classes work out cheaper per student. Beyond the hourly rate, ask what is included: do session notes, mock papers, and parent progress updates come at no extra cost? These extras often matter more than a small difference in the headline price."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When Should Students Start Tutoring In Dubai Before Their Exams?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For final board exams, six to twelve months is the realistic window. This gives time to complete the syllabus, identify weak areas, and work through full sets of past papers under timed conditions. Students starting just two or three months before exams can still see useful gains, but the focus shifts almost entirely to exam technique and high-yield topics. The best approach is to start tutoring at the beginning of the exam year (Year 11 for IGCSE, Year 13 for A-Levels, Grade 12 for IBDP) and build steadily rather than rush at the end."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are Online Tutors In Dubai As Effective As In-Person Tutoring?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For most secondary students, online tutoring is just as effective as in-person, particularly for one-to-one sessions in Maths, Sciences, and Economics, where a shared digital whiteboard can be more productive than a paper one. In-person tutoring still has an edge for younger students who need more direct supervision and for practical-heavy subjects. At Ignite, around half of our students study online, including many based outside Dubai. The format matters less than the quality of the tutor and the structure of the sessions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do Tutors In Dubai Support University Admissions And UCAS Preparation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Strong tutoring centres in Dubai support university admissions alongside academic tuition. This includes UCAS personal statement guidance, predicted grade strategies for UK universities, SAT and ACT preparation for US applications, AP exam preparation for early college credit, and entrance tests such as UCAT for medical school applicants. At Ignite, university admissions support is offered to students already enrolled for tuition, and we have placed students into UCL, Edinburgh, Warwick, and other leading universities over the past several years. Families newer to the process often find our guide on how to apply for university in the USA, UK, and UAE a useful starting point."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Qualifications Should I Look For In A Tutor In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Look for three things: a strong academic background in the subject they teach (a relevant degree, not just general teaching credentials), direct experience with the specific exam board your child sits, and a track record of student results you can verify through reviews or references. Years of experience matter less than recent and current exposure to the syllabus, since exam boards update specifications regularly. A tutor who taught CAIE Maths a decade ago but has not kept up with current question styles is not as useful as one teaching the current syllabus today."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Do I Book A Tutor At Ignite Training Institute?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Booking is straightforward. Fill out the enquiry form on our contact page with your child’s curriculum, year group, and subjects needed. Our team will call within one working day to understand your goals, recommend a tutor, and schedule a free demo class either online or at our DIFC or JLT centre. If the demo session works for your child, we will move forward with a study plan and session schedule. There is no pressure to commit on the call, and the demo itself is genuinely free."
-          }
+      "mainEntity": faqSections.tutorsDubai.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     },
     {
       "@context": "https://schema.org",
@@ -562,7 +523,31 @@ const Tutors = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <CurriculumTestsComponent />
+            <MarqueeBanner config={getMarqueeData('standard')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <OurApproach config={getOurApproachData('tutorsDubai')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <UniversityCrad logos={getUniversityCradData().logos} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <YearPlanner config={getYearPlannerData('tutorsDubai')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <SubjectSupport config={getSubjectSupportData('tutorsDubai')} />
           </section>
         </LazySection>
 
@@ -574,13 +559,10 @@ const Tutors = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
-          </section>
-        </LazySection>
-
-        <LazySection>
-          <section data-scroll-section>
-            <MarqueeBanner config={getMarqueeData('standard')} />
+            <ReviewsSection
+              testimonials={tutorsReviews}
+              title="What Families Say After a Few Months With Ignite Training Institute"
+            />
           </section>
         </LazySection>
 
@@ -592,6 +574,16 @@ const Tutors = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('tutorsDubai')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <WhatWeOfferSection config={getWhatWeOfferData('tutorsDubai')} />
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
             <IgniteAchievements />
           </section>
         </LazySection>
@@ -599,6 +591,21 @@ const Tutors = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <OurPromise config={getOurPromiseData('tutors')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <StartSteps config={getStartStepsData('tutorsDubai')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Two Easy Places to Learn, Or Join From Home"
+              intro="Many families compare coaching institutes in Dubai before choosing, and we always suggest visiting first. Suppose you are looking for a tuition centre near you; both of our centres are easy to reach, one on Sheikh Zayed Road and one in JLT. We also teach online, so you can find a tutor in the UAE even if you live outside Dubai."
+            />
           </section>
         </LazySection>
 
