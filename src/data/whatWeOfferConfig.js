@@ -258,6 +258,33 @@ export const whatWeOfferData = {
         description: "AA suits degrees like engineering, physics and mathematics, while AI suits fields like business, design and social sciences."
       }
     ]
+  },
+  "privateTutors": {
+    subHeading: "What More Do We Offer?",
+    heading: "Support That Goes Beyond the Lesson",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Choosing the right curriculum",
+        description: "Unsure whether IGCSE, A Level, IB or AP suits your child? We'll help you decide before you pick a private tutor in Dubai."
+      },
+      {
+        number: "02",
+        title: "Picking subjects",
+        description: "We help students choose subjects that fit their strengths and university plans."
+      },
+      {
+        number: "03",
+        title: "Exam registration guidance",
+        description: "We guide families through registration and deadlines, especially for homeschooling students and private candidates."
+      },
+      {
+        number: "04",
+        title: "What comes next",
+        description: "After IGCSEs, students can move on to A-level tutors in Dubai or IBDP tutors in Dubai."
+      }
+    ]
   }
 };
 

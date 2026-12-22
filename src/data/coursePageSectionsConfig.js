@@ -282,6 +282,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  privateTutors: {
+    subHeading: "Hassle-free Tutoring",
+    title: "What You Get with Our Private Tutors in Dubai",
+    description:
+      "Focused one-to-one tutoring built around how your child learns best, with flexible timings and full curriculum coverage.",
+    items: [
+      {
+        period: "01",
+        title: "Custom Study Plan",
+        description:
+          "Every plan starts with one-on-one tutoring built around how your child learns best. Your tutor works at their pace, clears up tricky topics and builds confidence lesson by lesson.",
+      },
+      {
+        period: "02",
+        title: "Grade Boost",
+        description:
+          "Stuck on one topic? Our tutors find the gaps and fix them with focused practice. Whether you need a maths tutor in Dubai or a physics tutor in Dubai, you'll see progress you can measure.",
+      },
+      {
+        period: "03",
+        title: "Exam Preparation",
+        description:
+          "Past papers, time management and focused revision, all in one place. We prepare students for IGCSE, A Level and IBDP exams, so they walk in calm and ready.",
+      },
+      {
+        period: "04",
+        title: "Flexible Scheduling",
+        description:
+          "Pick session times that fit around school, activities and family life. Lessons run online or in person at our Sheikh Zayed Road and JLT centres, and timings can change when your week does.",
+      },
+      {
+        period: "05",
+        title: "Goodies for Achievers",
+        description:
+          "Hard work deserves a pat on the back. We celebrate effort and progress with small rewards and surprises, which keeps younger students motivated and looking forward to their next lesson.",
+      },
+      {
+        period: "06",
+        title: "Covering Curricula",
+        description:
+          "From foundation to advanced level, our tutors cover IB, IGCSE, British, and homeschooling support. Not sure we teach yours? Book a free demo class and ask us.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -423,6 +467,50 @@ export const startStepsConfig = {
       },
     ],
   },
+  privateTutors: {
+    subHeading: "How It Works",
+    title: "Start Learning with the Right Tutor in 3 Easy Steps",
+    ctaText: "Book a Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Choose your subject",
+        text: "Pick from Maths, Physics, Chemistry, Biology, Economics, English and more. Need a maths tutor in Dubai or a physics tutor in Dubai? Our qualified tutors know your curriculum, whether it's IGCSE, A Level or IBDP.",
+      },
+      {
+        number: "2",
+        title: "Fill in a short form",
+        text: "No long sign-up. Share your child's subject, year, curriculum and preferred timings in under five minutes. Ask us about flexible scheduling and cost per hour at the same time.",
+      },
+      {
+        number: "3",
+        title: "Start with a free demo",
+        text: "We match your child with the right private tutor in Dubai. Try a free demo class first, then follow a tailored learning plan with one-to-one tutoring, online or at our Sheikh Zayed Road and JLT centres.",
+      },
+    ],
+  },
+  privateTutorsBenefits: {
+    subHeading: "Focused help. Faster progress.",
+    title: "Benefits of Choosing a Private Tutor in Dubai",
+    steps: [
+      {
+        number: "1",
+        title: "Attention that's all your child's",
+        text: "Your child can ask anything and learn at their own pace.",
+      },
+      {
+        number: "2",
+        title: "Lessons built around their needs",
+        text: "Your tutor focuses on exactly where your child is stuck.",
+      },
+      {
+        number: "3",
+        title: "Confidence that carries into exams",
+        text: "Regular practice and honest feedback help students feel prepared.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -494,6 +582,16 @@ export const courseGalleryConfig = {
     description:
       "Here's a look at maths tuition at Ignite. Lessons are hands-on: you work through problems with your tutor and practise past paper questions, so you're doing far more than listening. Join us at DIFC or JLT, or learn online.",
     dialogLabel: "Maths classes photo gallery",
+    images: courseGalleryImages,
+  },
+  privateTutors: {
+    id: "private-tutors-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Private Tutoring Sessions",
+    description:
+      "Step into our classrooms and see how homeschooling tutors in Dubai turn difficult topics into clear, confident learning. Real lessons, real students and real progress, every single session.",
+    dialogLabel: "Private tutoring sessions photo gallery",
     images: courseGalleryImages,
   },
 };

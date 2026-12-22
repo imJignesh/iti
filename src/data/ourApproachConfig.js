@@ -217,6 +217,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    privateTutors: {
+      subHeading: "Focused help. Faster progress.",
+      title: "Benefits of Choosing a Private Tutor in",
+      highlightText: "Dubai",
+      items: [
+        {
+          heading: "Attention that's all your child's",
+          text: "Your child can ask anything and learn at their own pace.",
+        },
+        {
+          heading: "Lessons built around their needs",
+          text: "Your tutor focuses on exactly where your child is stuck.",
+        },
+        {
+          heading: "Confidence that carries into exams",
+          text: "Regular practice and honest feedback help students feel prepared.",
+        },
+      ],
+    },
   };
 
   return config[key];

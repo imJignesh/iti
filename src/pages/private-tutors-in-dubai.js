@@ -7,22 +7,35 @@ import JsonLd from "@/components/JsonLd";
 // Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/private-tutors-dubai/ReviewsSection';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 import CurriculumTestsComponent from '@/components/private-tutors-dubai/curriculum';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
+import StartSteps from '@/components/shared/StartSteps';
+import YearPlanner from '@/components/shared/YearPlanner';
+import CourseGallery from '@/components/shared/CourseGallery';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
 const OurTrainers = dynamic(() => import('@/components/private-tutors-dubai/ourTrainers'));
 import SubjectsCard1 from '@/components/private-tutors-dubai/SubjectCard1';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
 import IgniteAchievements from '@/components/private-tutors-dubai/igniteAchivement';
 import Blog from "@/components/private-tutors-dubai/Blog";
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import CourseCentres from '@/components/shared/CourseCentres';
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 
+const privateTutorReviews = getReviewsData("privateTutors");
 
 // 1. ACCEPT the headerHeight prop
 const PrivateTutorsDubai = ({ headerHeight }) => {
@@ -68,48 +81,14 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What Qualifications Do Your Private Tutors Possess?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "At Ignite Training Institute, our private tutors are highly qualified professionals with advanced degrees and subject-matter expertise. They bring years of teaching experience and a strong track record of helping students."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Are The One-On-One Tutoring Sessions Conducted?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tutoring is available both in-person and online, allowing students to choose the mode that best suits their schedule and preferences."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I Customize My Tutoring Schedule Based on My Availability?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Ignite offers flexible scheduling options to accommodate each student’s routine. We work around your availability to ensure consistent and stress-free learning."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Is The Teaching Approach Of Ignite's Individual Tutoring Sessions?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We follow a personalized teaching approach tailored to each student’s learning style, with progress tracked through regular assessments and feedback."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Can I Enroll In Tutoring Sessions At Ignite?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Getting started is simple. Schedule your free demo class today, and our team will personally reach out to you within the next 24 hours to guide you through the next steps."
-          }
+      "mainEntity": faqSections.privateTutors.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     }
   ];
   // ----------------------------------------------------
@@ -120,13 +99,13 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
   return (
     <>
       <SEO
-                loadInnerStyles={true}
+        loadInnerStyles={true}
         title="Best Private Tutors In Dubai, UAE - IB, IGCSE, A-Levels, & AP"
         description="Achieve academic excellence with Ignite’s private tutors in Dubai, UAE, offering support for IB, IGCSE, A-Level, AP, & Homeschooling (private candidates)"
         url="https://ignitetraininginstitute.com/private-tutors-in-dubai"
       />
       <Head>
-<link
+        <link
           rel="preload"
           href="/assets/motutors.webp"
           as="image"
@@ -207,6 +186,18 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
+            <StartSteps config={getStartStepsData('privateTutors')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <YearPlanner config={getYearPlannerData('privateTutors')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
             <CurriculumTestsComponent />
           </section>
         </LazySection>
@@ -219,7 +210,10 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
+            <ReviewsSection
+              testimonials={privateTutorReviews}
+              title="IGNITE TRAINING INSTITUTE - PRIVATE TUTORS IN DUBAI"
+            />
           </section>
         </LazySection>
 
@@ -237,6 +231,16 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('privateTutors')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <WhatWeOfferSection config={getWhatWeOfferData('privateTutors')} />
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
             <IgniteAchievements />
           </section>
         </LazySection>
@@ -244,6 +248,21 @@ const PrivateTutorsDubai = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <OurPromise config={getOurPromiseData('privateTutors')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <StartSteps config={getStartStepsData('privateTutorsBenefits')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Our Centres for Private Tutoring in Dubai"
+              intro="Meet your tutor in person at our centre, or learn online from home."
+            />
           </section>
         </LazySection>
 

@@ -662,30 +662,50 @@ export const faqSections = {
   },
 
   "privateTutors": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "<highlight>Private Tutor</highlight> in Dubai: Your Questions Answered",
+    "description": "Choosing a tutor is a big decision. Here are honest answers to the questions parents and students ask us most before they get started.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What Qualifications Do Your Private Tutors Possess?",
-        "answer": "At Ignite Training Institute, our private tutors are highly qualified professionals with advanced degrees and subject-matter expertise. They bring years of teaching experience and a strong track record of helping students."
+        "question": "How much does a private tutor in Dubai cost per hour?",
+        "answer": "It depends on the subject, grade, curriculum and tutor experience. Exam-year subjects like IGCSE, A Level and IBDP usually cost more than lower grades. Call or WhatsApp us on +971 58 858 9958 and we'll share a clear quote."
       },
       {
-        "question": "How Are The One-On-One Tutoring Sessions Conducted?",
-        "answer": "Tutoring is available both in-person and online, allowing students to choose the mode that best suits their schedule and preferences."
+        "question": "What happens in the free demo class?",
+        "answer": "Your child meets a tutor and tries a short lesson, and you see how they teach. There's no pressure to join afterwards. Book a free demo class to try it."
       },
       {
-        "question": "Can I Customize My Tutoring Schedule Based on My Availability?",
-        "answer": "Yes, Ignite offers flexible scheduling options to accommodate each student’s routine. We work around your availability to ensure consistent and stress-free learning."
+        "question": "Can I find a private tutor near me?",
+        "answer": "Our centres are on Sheikh Zayed Road, near Emirates Towers Metro, and in JLT, Dubai. If you live elsewhere in Dubai, our online lessons work from home."
       },
       {
-        "question": "What Is The Teaching Approach Of Ignite's Individual Tutoring Sessions?",
-        "answer": "We follow a personalized teaching approach tailored to each student’s learning style, with progress tracked through regular assessments and feedback."
+        "question": "Is online tutoring as good as in-person lessons?",
+        "answer": "Both work well. It comes down to how your child focuses. Online saves travel time, while in-person suits students who prefer face to face. The plan and resources are the same, and you can switch later."
       },
       {
-        "question": "How Can I Enroll In Tutoring Sessions At Ignite?",
-        "answer": "Getting started is simple. Schedule your free demo class today, and our team will personally reach out to you within the next 24 hours to guide you through the next steps."
+        "question": "What if my child doesn't get along with the tutor?",
+        "answer": "Tell us and we'll find a better match. Working with a centre means you aren't stuck with one person, and changing tutors is easy."
+      },
+      {
+        "question": "How many lessons a week does my child need?",
+        "answer": "It depends on their goals, how much ground they need to cover and how close the exams are. After the demo, we suggest a plan that fits your child, and you can adjust it as things change."
+      },
+      {
+        "question": "Can I book a tutor for just one subject?",
+        "answer": "Yes. Many students come to us for a single subject, such as a maths tutor in Dubai or a physics tutor in Dubai. You can add more subjects whenever you need."
+      },
+      {
+        "question": "Do your tutors know my child's exam board?",
+        "answer": "Yes. Our tutors teach to Cambridge, Edexcel and AQA, and cover IGCSE, A Level and IBDP students from Grades 6 to 13."
+      },
+      {
+        "question": "Do you support homeschooled students and private candidates?",
+        "answer": "Yes. We offer structured one-on-one tutoring for homeschooling students, and we can guide families through exam registration and deadlines."
+      },
+      {
+        "question": "Can you guarantee my child's grades?",
+        "answer": "No tutor honestly can. What we offer is clear teaching, regular practice, and progress checks. Our students have told us their marks and confidence improved, and you can read their words in our Google reviews."
       }
     ]
   },

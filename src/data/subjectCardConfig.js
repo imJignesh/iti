@@ -321,9 +321,10 @@ export const subjectCardConfig = {
     },
   },
   "private-tutors-dubai": {
-    titleBefore: 'Tutoring In Dubai That Makes ',
+    subHeading: "Subjects We Support",
+    titleBefore: 'Tutoring in Dubai That Makes ',
     titleAfter: ' Clear',
-    highlightWord: 'Subject',
+    highlightWord: 'Subjects',
     titleMobileBreak: true,
     subjectRows: [
       ["Maths"],

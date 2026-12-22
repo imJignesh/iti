@@ -678,9 +678,9 @@ export const subjectPages = {
   },
 
   "privateTutors": {
-    title: "Expert Private Tutors In Dubai <br /> Driving Real Results",
-    subtitle: "Where Ambition Meets Guidance",
-    description: "Empower your learning journey with Dubai's most trusted private tutors. Experience personalized one-on-one support that drives exam success & long-term achievement for IB, IGCSE, A-Levels, AP, & private candidates.",
+    title: "Expert Private Tutor in Dubai <br /> Driving Real Results",
+    subtitle: "Tutoring that starts with your child, not the textbook.",
+    description: "Better grades start with better guidance. Work with our experienced private tutors in Dubai for focused one-on-one tutoring across IB, IGCSE, A-Level and AP. Learn online or at our centres.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
@@ -700,9 +700,9 @@ export const subjectPages = {
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "Private Tutors"
+        ariaLabel: "Book a Free Demo"
       }
     ]
   },

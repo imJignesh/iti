@@ -150,9 +150,9 @@ export const sideBySideConfigs = {
 
   // OTHER PAGES
   "private-tutors": {
-    title: "Progress Measured Through Steady <highlight>Academic</highlight> Growth",
-    subtitle: "Every achievement at Ignite represents the progress & academic growth our students have achieved over the years.",
-    description: "Every achievement at Ignite represents the progress & academic growth our students have achieved over the years.",
+    title: "Progress Measured Through Steady <highlight>Academic Growth</highlight>",
+    subtitle: "Behind every achievement at our institute is a student who grew in confidence and skill with one-on-one tutoring.",
+    description: "Behind every achievement at our institute is a student who grew in confidence and skill with one-on-one tutoring.",
     stats: [
       {
         number: "10+",

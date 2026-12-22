@@ -21,12 +21,14 @@ export default function StartSteps({ config }) {
           ))}
         </div>
 
-        <a className="stepsCta" href={ctaHref}>
-          <span>{ctaText}</span>
-          <span className="stepsCtaArrow" aria-hidden="true">
-            <img src="/assets/arrowright.webp" alt="" width="16" height="14" />
-          </span>
-        </a>
+        {ctaText && (
+          <a className="stepsCta" href={ctaHref}>
+            <span>{ctaText}</span>
+            <span className="stepsCtaArrow" aria-hidden="true">
+              <img src="/assets/arrowright.webp" alt="" width="16" height="14" />
+            </span>
+          </a>
+        )}
       </div>
 
       <style jsx>{`
