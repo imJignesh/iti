@@ -64,12 +64,12 @@ export const subjectPages = {
     buttons: [
       {
         text: "IGCSE TUTORS",
-        href: "/courses/igcse-tutors-in-dubai/",
+        href: "/courses/igcse-tutors-in-dubai",
         ariaLabel: "IGCSE Tutors"
       },
       {
         text: "A LEVEL TUTORS",
-        href: "/courses/a-level-tutors-in-dubai/",
+        href: "/courses/a-level-tutors-in-dubai",
         ariaLabel: "A Level Tutors"
       }
     ]

@@ -22,8 +22,8 @@ const subjects = [
 ];
 
 const tests = [
-    ["ACT", "AMERICAN COLLEGE TESTING", "/act-tutors-in-dubai/", "/images/test-section1.webp"],
-    ["AP", "ADVANCED PLACEMENTS", "/advanced-placements-tutors-in-dubai/", "/images/test-section2.webp"],
+    ["ACT", "AMERICAN COLLEGE TESTING", "/act-tutors-in-dubai", "/images/test-section1.webp"],
+    ["AP", "ADVANCED PLACEMENTS", "/advanced-placements-tutors-in-dubai", "/images/test-section2.webp"],
     ["UCAT", "UNIVERSITY CLINICAL APTITUDE TEST", "#", "/images/test-section3.webp"],
 ];
 

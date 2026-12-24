@@ -41,7 +41,7 @@ export default function Curriculum() {
             height={400}
           />
           <a
-            href="/courses/igcse-tutors-in-dubai/"
+            href="/courses/igcse-tutors-in-dubai"
             className="curriculum-label"
             style={{ textDecoration: "none" }}
           >
@@ -59,7 +59,7 @@ export default function Curriculum() {
             height={900}
           />
           <a
-            href="/courses/a-level-tutors-in-dubai/"
+            href="/courses/a-level-tutors-in-dubai"
             className="curriculum-label"
             style={{ textDecoration: "none" }}
           >
@@ -77,7 +77,7 @@ export default function Curriculum() {
             height={400}
           />
           <a
-            href="/advanced-placements-tutors-in-dubai/"
+            href="/advanced-placements-tutors-in-dubai"
             className="curriculum-label"
             style={{ textDecoration: "none" }}
           >
