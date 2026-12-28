@@ -153,35 +153,76 @@ export const subjectSupportConfig = {
     ]
   },
   act: {
+    subHeading: "COURSES",
     courseTitle: "Tailored ACT",
+    heading: "Find the Right ACT Preparation Programme for Your Goals",
     accordionItems: [
       {
-        title: "Bespoke One-On-One Tutoring For ACT",
+        title: "Personalised One-to-One ACT Tutoring",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "In-depth preparation for ACT Math, English, and Science sections",
-          "Customized lesson plans and flexible scheduling options",
-          "One-on-one attention and personalized learning pace",
-          "Ongoing progress tracking with expert feedback and reviews",
-          "Access to exclusive, in-house study materials and resources",
-          "Regular unit tests and mock exams for real-time performance review"
+          "Lessons planned around you",
+          "Timings that bend to your week",
+          "Your tutor, fully focused on you",
+          "Study materials we make ourselves",
+          "Regular tests and quick check-ins",
+          "Support for every ACT section"
         ],
-        description: "A focused 6-week program designed to strengthen core competencies in specific ACT subjects. This course begins with a personalized diagnostic test to evaluate each student's current skill set and learning needs, ensuring a tailored approach to mastering key concepts."
+        description: "Our six-week one-to-one programme starts with a diagnostic test, so we know where a student is strong and where they're stuck. Our ACT tutors in Dubai then shape every lesson around their pace, target score and trouble spots."
       },
       {
-        title: "ACT Group Learning Program",
+        title: "ACT Group Learning Programme",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Full ACT syllabus coverage led by expert tutors",
-          "Structured weekly sessions for learning and testing",
-          "Personalized attention within a small group dynamic",
-          "Access to in-house developed ACT study resources",
-          "Intensive mock test series for real-exam simulation",
-          "Progress tracking through regular review and feedback"
+          "Weekly sessions that follow a clear plan",
+          "Tutoring in small groups",
+          "Every ACT section covered",
+          "Practice questions like the real ACT",
+          "Mock exams, properly timed",
+          "Feedback on how you're doing, regularly"
         ],
-        description: "A results-driven 10-week program designed to provide complete support for ACT readiness in a collaborative group setting. The first 6 weeks focus on building a strong subject foundation, followed by 4 weeks of intensive practice with ACT-style questions, mock exams, essay writing, and live review sessions."
+        description: "Our group programme runs for 10 weeks, and it works in two parts. You spend the first six weeks learning concepts, then the last four on intensive exam practice. You learn alongside other students, but you still get personal guidance and regular feedback from experienced tutors."
+      },
+      {
+        title: "Diagnostic Assessment and Study Planning",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A diagnostic test set just for you",
+          "A clear picture of strengths and gaps",
+          "Study plans that fit you",
+          "Goals set for every student",
+          "Subject help where it matters most"
+        ],
+        description: "First, let's find out where you stand right now. Our tutors look at your results, spot the gaps, and then build a prep plan around your target score and what you actually need."
+      },
+      {
+        title: "ACT Practice Tests and Exam Techniques",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Questions in real ACT style",
+          "Timed mocks, held regularly",
+          "Tips to manage your time",
+          "Our own study resources",
+          "Detailed feedback after every test"
+        ],
+        description: "You'll work through exam-style questions and timed mock tests, so that you get more accurate, manage your time better and feel at home with the Enhanced ACT format."
+      },
+      {
+        title: "Progress Tracking and Performance Reviews",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Unit tests and mocks, regularly",
+          "One-to-one performance reviews",
+          "Catching mistakes that repeat",
+          "Feedback from your tutor, personally",
+          "Revision that moves with your progress"
+        ],
+        description: "You can see how your prep is going through regular assessments and your tutor's feedback. Spot the mistakes that keep coming back, and then shift your revision to focus on them."
       }
     ]
   },

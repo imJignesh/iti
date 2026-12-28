@@ -566,6 +566,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  act: {
+    subHeading: "PREPARATION TIMELINE",
+    title: "When to Start ACT Tutoring in Dubai",
+    description:
+      "So when should you actually begin? It really comes down to where you are right now, the score you're aiming for and how busy school keeps you. The earlier you start, the more room you have to work through the tricky topics and pick up good exam habits.",
+    items: [
+      {
+        period: "EARLY PREPARATION",
+        title: "If You're Taking the ACT for the First Time",
+        description:
+          "Get to know how the exam works and build up the basic skills first, before you jump into heavy practice.",
+      },
+      {
+        period: "PLANNED PREPARATION",
+        title: "8–16 Weeks Before the Exam",
+        description:
+          "That gives you enough time to revise concepts, sit practice tests and check how you're improving.",
+      },
+      {
+        period: "SUBJECT-SPECIFIC SUPPORT",
+        title: "If You Have Gaps to Fill",
+        description:
+          "Spend your time on the ACT sections where you need a bit more help and practice.",
+      },
+      {
+        period: "SCORE IMPROVEMENT",
+        title: "If You're Retaking the ACT",
+        description:
+          "Look back at your last results and work on the sections where you'd like to score higher.",
+      },
+      {
+        period: "BALANCING SCHOOLWORK",
+        title: "If You're Doing IB or A-Levels",
+        description:
+          "Fit your ACT study around your coursework, school tests and exam dates, so nothing gets squeezed.",
+      },
+      {
+        period: "FINAL REVISION",
+        title: "When Your Test Date Is Close",
+        description:
+          "Practise under timed conditions, fix the mistakes that keep coming back and sharpen your strategy.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -887,6 +931,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  act: {
+    subHeading: "GET STARTED",
+    title: "Start ACT Tutoring in Three Simple Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a Free Demo Class",
+        text: "Tell us where you are with your preparation, what your academic goals are and which ACT test date you're aiming for.",
+      },
+      {
+        number: "02",
+        title: "Understand Your Learning Needs",
+        text: "You'll take a short diagnostic assessment, and then we'll talk with you about your target score.",
+      },
+      {
+        number: "03",
+        title: "Begin Your ACT Preparation",
+        text: "Choose a suitable tutoring programme and start working through your personalised study plan.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1028,6 +1095,16 @@ export const courseGalleryConfig = {
     description:
       "Take a look our learning spaces, interactive sessions and study resources at Ignite's Dubai centres, where students get support one-on-one or in small groups.",
     dialogLabel: "IB tutoring classes photo gallery",
+    images: courseGalleryImages,
+  },
+  act: {
+    id: "act-gallery",
+    subHeading: "INSIDE OUR CLASSROOMS",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Dubai Classrooms",
+    description:
+      "Take a look around Ignite, where every student gets personal attention, tackles tough questions, and builds understanding through hands-on tutoring sessions.",
+    dialogLabel: "ACT classrooms photo gallery",
     images: courseGalleryImages,
   },
 };

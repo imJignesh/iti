@@ -372,6 +372,33 @@ export const whatWeOfferData = {
         description: "Try a free demo class with a physics tutor in Dubai, meet your match, and start learning with confidence."
       }
     ]
+  },
+  "act": {
+    subHeading: "SUPPORT BEYOND LESSONS",
+    heading: "Help at Every Stage of Your ACT Preparation",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Study Planning",
+        description: "We'll build a plan that works around your school schedule and your test dates."
+      },
+      {
+        number: "02",
+        title: "Target Score Guidance",
+        description: "Not sure what score to aim for? We'll look at your diagnostic results and your university plans, then set a target that's realistic for you."
+      },
+      {
+        number: "03",
+        title: "Test Section Guidance",
+        description: "Some ACT sections matter more than others, depending on what you want to study. We'll help you work out which core and optional ones count for you."
+      },
+      {
+        number: "04",
+        title: "Additional Exam Support",
+        description: "Preparing for Advanced Placement exams too? Take a look at our AP tutoring in Dubai."
+      }
+    ]
   }
 };
 

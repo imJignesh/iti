@@ -134,31 +134,32 @@ export const subjectPages = {
   },
 
   "act": {
-    title: "ACT Tutors In Dubai, UAE<br /> For Assured High Scores",
-    subtitle: "Your Path To Test Success",
-    description: "We offer personalized ACT tutoring tailored to each student's unique learning style. Our expert-led programs deliver targeted guidance & proven strategies to help students excel confidently in the ACT.",
+    eyebrowAboveTitle: true,
+    title: "ACT Tutors in Dubai for Confident Exam Preparation",
+    subtitle: "PERSONALISED PREPARATION FOR US COLLEGE ADMISSION",
+    description: "Prepare for the ACT with tutors who understand your learning needs and target score. At Ignite Training Institute, our personalised ACT tutoring helps students strengthen subject knowledge, manage exam timings and approach test day with greater confidence.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
-        iconAlt: "Grade Support",
-        text: "Focused<br /> ACT Prep"
+        iconAlt: "ACT Preparation",
+        text: "Focused ACT<br /> Preparation"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online &<br /> In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai<br /> (DIFC & JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "ACT Demo Class"
+        ariaLabel: "Get a Free Demo"
       }
     ]
   },

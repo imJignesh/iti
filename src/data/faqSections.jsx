@@ -161,49 +161,41 @@ export const faqSections = {
 
   "act": {
     "subHeading": "FAQS",
-    "title": "Everything About<highlight> ACT</highlight><br />Preparation With Ignite Tutors",
-    "description": "Discover how personalized ACT prep boosts your confidence & test-taking performance.",
+    "title": "Everything You Need to Know About <highlight>ACT Tutoring</highlight>",
+    "description": "Questions about ACT classes in Dubai, tutoring fees, preparation time or exam requirements? Find the answers here.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What Changed In The Enhanced ACT And How Does It Affect Students In Dubai?",
-        "answer": "The Enhanced ACT, which became the standard format on national Saturday testing from September 2025, made the test shorter and the Science section optional. The composite score is now an average of just English, Math, and Reading on the 1 to 36 scale. The full test is around 2 hours without Science, or about 2 hours 40 minutes with Science included, and Math questions now have four answer choices rather than five. International ACT testing in the UAE moved to the Enhanced format alongside the September 2025 rollout, so any Dubai student sitting the ACT in 2026 will take the new version regardless of paper or online format."
+        "question": "How much do ACT tutors charge per hour in Dubai?",
+        "answer": "The fee depends on things like how experienced the tutor is, how many sessions you need and whether you pick private or group lessons. Group programmes usually work out cheaper per hour. If you want a fee quote based on your preparation needs, contact Ignite Training Institute."
       },
       {
-        "question": "How Long Does It Take To Prepare For The ACT With A Tutor?",
-        "answer": "Most students need 8 to 16 weeks of structured ACT preparation to see meaningful score improvement. The exact timeline depends on three things: the gap between the student’s diagnostic score and target score, how much weekly time they can commit alongside school, and whether they are preparing for one test sitting or planning two attempts. Students with a 4 to 6 point gap typically need 10 to 12 weeks of consistent coaching with two sessions per week. Larger gaps or shorter weekly commitments push the timeline longer."
+        "question": "Do I need a tutor for the ACT?",
+        "answer": "Not every student does. But a tutor can really help if certain sections trip you up, if you run out of time during the exam, or if you need a clear study plan to reach your target score."
       },
       {
-        "question": "What Is A Realistic ACT Score Improvement With Structured Coaching?",
-        "answer": "A realistic improvement range with structured coaching is 3 to 6 points on the composite over 8 to 12 weeks, depending on starting score and effort. Students starting in the high 20s and aiming for 32 plus tend to see slower gains because each additional point requires fewer wrong answers. Students starting below 24 often see faster gains in the first 4 to 6 weeks as foundational gaps close. We do not promise a guaranteed score because the actual outcome depends on student effort, test-day performance, and consistency. What we do promise is a structured plan that gives every student the best chance of hitting their personal target."
+        "question": "How long does it take to prepare for the ACT?",
+        "answer": "Most students do well with eight to sixteen weeks of structured prep, depending on where they're starting, their target score and how busy school keeps them. Ignite runs a six-week individual tutoring programme and a ten-week group programme."
       },
       {
-        "question": "Should Dubai Students Take The Optional ACT Science Section?",
-        "answer": "It depends on which universities are on the shortlist. Some universities still require or strongly recommend the Science section, including Marquette University, while many others, including Stanford, the University of Pennsylvania, and Penn State, have confirmed they will not require it. About 90 percent of universities tracked by [Compass Prep’s policy table](https://www.compassprep.com/new-act-policies/) have moved Science to optional. Our practical guidance for Dubai students is straightforward: if the shortlist includes any STEM-focused programme or a university with a stated Science requirement, take it. If the shortlist is liberal arts or business-focused and the student finds Science fatiguing, skipping it shortens the test and often improves performance on the three sections that count toward the composite."
+        "question": "Is one-to-one or group ACT tutoring better?",
+        "answer": "If you need individual attention, or help with particular sections, one-to-one tutoring is the better fit. Group tutoring gives you a set weekly routine, the chance to learn alongside others and, usually, a lower price. So the right pick really depends on the student's learning needs, how much time they have and what score they're aiming for."
       },
       {
-        "question": "How Much Does ACT Tutoring In Dubai Typically Cost?",
-        "answer": "ACT tutoring fees in Dubai vary based on session format, hours per week, and tutor experience. One-on-one tutoring is generally priced at a higher hourly rate than small-group programmes because the tutor is dedicated to a single student. Group programmes spread the cost across a small cohort and tend to be more affordable per hour."
+        "question": "Is the Science section compulsory in the Enhanced ACT?",
+        "answer": "No, it's optional, and it won't count towards your ACT composite score. If you do take Science, you'll get a separate section score and a STEM score. Before you decide whether to include it, it's worth checking the admission requirements of the universities you've shortlisted."
       },
       {
-        "question": "Can ACT Prep Run Alongside IB Or A-Level Coursework?",
-        "answer": "Yes, and most of our ACT students at Ignite are doing exactly that. The key is sequencing. Heavier ACT hours work best during quieter terms when school assessments are not stacking up, and the load tapers in the weeks immediately before IB or A-Level mocks. Students typically commit 3 to 5 hours per week to ACT prep alongside school, with that figure rising slightly in the final 3 to 4 weeks before the test. The skills overlap also helps: A-Level English Literature students bring strong reading stamina, IB Math students bring quantitative fluency, and IBDP Science students often find the optional ACT Science section accessible without much extra prep."
+        "question": "ACT vs SAT: Which test should my child prepare for?",
+        "answer": "US colleges accept both tests. If you're searching for \"ACT and SAT tutoring near me\", start with your child's strengths, how they score in practice tests and what their universities require, before choosing. Our ACT vs SAT guide explains the differences between the two tests."
       },
       {
-        "question": "Is One-On-One Or Group ACT Coaching Better?",
-        "answer": "Neither is universally better. One-on-one coaching gives faster feedback and personalised pacing, which suits students with uneven section scores or tight timelines. Group coaching gives a structured weekly rhythm, peer comparison, and a more affordable per-hour cost, which suits students with more time and balanced section performance. A hybrid approach, where a student joins a group programme and adds private hours for their weakest section in the final 4 weeks, often produces the strongest results for the cost. The honest answer for any individual student comes from looking at their diagnostic results, their schedule, and their target score together."
+        "question": "What are the upcoming ACT dates and test centres in the UAE?",
+        "answer": "The remaining international ACT dates for the 2026–2027 testing year are 12–13 February 2027, 2–3 April 2027, 11–12 June 2027, and 9–10 July 2027. Students can check available test centres in the UAE and complete their examination registration through their MyACT account. Test centre availability varies by location and examination date."
       },
       {
-        "question": "Where In Dubai Can I Take ACT Classes, DIFC, JLT, Or Online?",
-        "answer": "Ignite Training Institute offers ACT classes at two centres in Dubai. The DIFC location at Al Moosa Tower 1 on Sheikh Zayed Road is convenient for students near Emirates Towers Metro and the wider Downtown area. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutors. We also offer fully online ACT classes for students based in Abu Dhabi, Sharjah, or other emirates. The online format uses live video sessions, shared digital whiteboards, and the same diagnostic and mock test workflow as in-person classes."
-      },
-      {
-        "question": "Is The ACT Accepted By UK And UAE Universities, Or Only US Colleges?",
-        "answer": "The ACT is primarily a US university entrance test, and almost every US university accepts it as an alternative to the SAT. It is also accepted by a growing number of UK universities, particularly for applicants who are not following an A-Level or IB pathway. Cambridge, Oxford, and several Russell Group universities accept ACT scores from international applicants, often with subject-specific tests required alongside. In the UAE, the American University of Sharjah and several international branch campuses accept ACT scores. Students applying primarily to UK universities through the UCAS system usually do not need the ACT if they have strong A-Level or IB Diploma predicted grades, but it can strengthen applications to highly selective US programmes alongside their UK options."
-      },
-      {
-        "question": "How Do I Start ACT Tutoring At Ignite Training Institute In Dubai?",
-        "answer": "The starting point is a [free ACT demo class](https://ignitetraininginstitute.com/join-free-demo-class) at Ignite Training Institute. The demo runs through a short diagnostic, a conversation about target score and timeline, and a walkthrough of how a personalised plan would look for the student. Parents are welcome to join. There is no obligation after the demo, and the conversation often makes it easier to decide whether ACT prep is the right priority right now or whether another path makes more sense for the student’s applications. To book, you can request a demo through the website or [speak to an academic advisor](https://ignitetraininginstitute.com/contact-us) directly."
+        "question": "Does Ignite offer online ACT tutoring?",
+        "answer": "Yes, we do. You can learn with our ACT tutors in Dubai either online or in person. Come to our DIFC or JLT centre, or join a live online session if that suits you better. Either way, you get structured lessons, practice tests and regular feedback along the way."
       }
     ]
   },

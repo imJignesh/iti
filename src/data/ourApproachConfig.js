@@ -93,20 +93,21 @@ export const getOurApproachData = (key) => {
       ],
     },
     act: {
-      title: "How We Make ACT Prep Truly",
+      subHeading: "OUR APPROACH",
+      title: "How Our ACT Tutors in Dubai Make Preparation More",
       highlightText: "Effective",
       items: [
         {
-          heading: "TRAINING",
-          text: "Expert-led ACT sessions designed to build clarity & confidence.",
+          heading: "Training",
+          text: "Develop subject knowledge and exam techniques through expert-led lessons.",
         },
         {
-          heading: "RESOURCES",
-          text: "Targeted ACT study guides & practice materials for self-prep.",
+          heading: "Resources",
+          text: "Strengthen independent learning with targeted study guides and practice questions.",
         },
         {
-          heading: "TESTING",
-          text: "Regular mock tests to measure progress & boost exam readiness.",
+          heading: "Testing",
+          text: "Identify learning gaps and track improvement through regular mock tests.",
         },
       ],
     },

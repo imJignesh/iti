@@ -13,14 +13,35 @@ import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
 import OurApproach from "@/components/act/OurApproach";
+const SectionBlocks = dynamic(() => import('@/components/act/SectionBlocks'));
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/act/BoardsAndStructure'));
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/act/ReviewsSection';
-import SubjectsCard from '@/components/act/SubjectCard';
-import SubjectsCard1 from '@/components/act/SubjectCard1';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
 import Head from 'next/head';
+
+const actReviews = getReviewsData("act");
+const actTrainers = getTrainersData("tutors");
 
 // 1. ACCEPT the headerHeight prop
 const act = ({ headerHeight }) => {
@@ -32,88 +53,14 @@ const act = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What Changed In The Enhanced ACT And How Does It Affect Students In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Enhanced ACT, which became the standard format on national Saturday testing from September 2025, made the test shorter and the Science section optional. The composite score is now an average of just English, Math, and Reading on the 1 to 36 scale. The full test is around 2 hours without Science, or about 2 hours 40 minutes with Science included, and Math questions now have four answer choices rather than five. International ACT testing in the UAE moved to the Enhanced format alongside the September 2025 rollout, so any Dubai student sitting the ACT in 2026 will take the new version regardless of paper or online format."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Long Does It Take To Prepare For The ACT With A Tutor?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most students need 8 to 16 weeks of structured ACT preparation to see meaningful score improvement. The exact timeline depends on three things: the gap between the student’s diagnostic score and target score, how much weekly time they can commit alongside school, and whether they are preparing for one test sitting or planning two attempts. Students with a 4 to 6 point gap typically need 10 to 12 weeks of consistent coaching with two sessions per week. Larger gaps or shorter weekly commitments push the timeline longer."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Is A Realistic ACT Score Improvement With Structured Coaching?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A realistic improvement range with structured coaching is 3 to 6 points on the composite over 8 to 12 weeks, depending on starting score and effort. Students starting in the high 20s and aiming for 32 plus tend to see slower gains because each additional point requires fewer wrong answers. Students starting below 24 often see faster gains in the first 4 to 6 weeks as foundational gaps close. We do not promise a guaranteed score because the actual outcome depends on student effort, test-day performance, and consistency. What we do promise is a structured plan that gives every student the best chance of hitting their personal target."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should Dubai Students Take The Optional ACT Science Section?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on which universities are on the shortlist. Some universities still require or strongly recommend the Science section, including Marquette University, while many others including Stanford, the University of Pennsylvania, and Penn State have confirmed they will not require it. About 90 percent of universities tracked by Compass Prep’s policy table have moved Science to optional. Our practical guidance for Dubai students is straightforward: if the shortlist includes any STEM-focused programme or a university with a stated Science requirement, take it. If the shortlist is liberal arts or business focused and the student finds Science fatiguing, skipping it shortens the test and often improves performance on the three sections that count toward the composite."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Much Does ACT Tutoring In Dubai Typically Cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ACT tutoring fees in Dubai vary based on session format, hours per week, and tutor experience. One-on-one tutoring is generally priced at a higher hourly rate than small-group programmes because the tutor is dedicated to a single student. Group programmes spread the cost across a small cohort and tend to be more affordable per hour. Most reputable centres in Dubai work on package pricing for 6 to 10 week programmes rather than open-ended hourly billing, which makes the total cost easier to plan for. We share specific pricing during the free demo call once we understand the student’s starting point and target."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can ACT Prep Run Alongside IB Or A-Level Coursework?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, and most of our ACT students at Ignite are doing exactly that. The key is sequencing. Heavier ACT hours work best during quieter terms when school assessments are not stacking up, and the load tapers in the weeks immediately before IB or A-Level mocks. Students typically commit 3 to 5 hours per week to ACT prep alongside school, with that figure rising slightly in the final 3 to 4 weeks before the test. The skills overlap also helps: A-Level English Literature students bring strong reading stamina, IB Math students bring quantitative fluency, and IBDP Science students often find the optional ACT Science section accessible without much extra prep."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is One-On-One Or Group ACT Coaching Better?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Neither is universally better. One-on-one coaching gives faster feedback and personalised pacing, which suits students with uneven section scores or tight timelines. Group coaching gives a structured weekly rhythm, peer comparison, and a more affordable per-hour cost, which suits students with more time and balanced section performance. A hybrid approach, where a student joins a group programme and adds private hours for their weakest section in the final 4 weeks, often produces the strongest results for the cost. The honest answer for any individual student comes from looking at their diagnostic results, their schedule, and their target score together."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where In Dubai Can I Take ACT Classes, Sheikh Zayed Road, JLT, Or Online?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ignite Training Institute offers ACT classes at two centres in Dubai. The Sheikh Zayed Road location at Al Moosa Tower 1 is convenient for students near Emirates Towers Metro and the wider Downtown area. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutors. We also offer fully online ACT classes for students based in Abu Dhabi, Sharjah, or other emirates, as well as students whose school schedule makes commuting difficult. The online format uses live video sessions, shared digital whiteboards, and the same diagnostic and mock test workflow as in-person classes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is The ACT Accepted By UK And UAE Universities, Or Only US Colleges?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The ACT is primarily a US university entrance test, and almost every US university accepts it as an alternative to the SAT. It is also accepted by a growing number of UK universities, particularly for applicants who are not following an A-Level or IB pathway. Cambridge, Oxford, and several Russell Group universities accept ACT scores from international applicants, often with subject-specific tests required alongside. In the UAE, the American University of Sharjah and several international branch campuses accept ACT scores. Students applying primarily to UK universities through the UCAS system usually do not need the ACT if they have strong A-Level or IB Diploma predicted grades, but it can strengthen applications to highly selective US programmes alongside their UK options."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Do I Start ACT Tutoring At Ignite Training Institute In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The starting point is a free ACT demo class at Ignite Training Institute. The demo runs through a short diagnostic, a conversation about target score and timeline, and a walkthrough of how a personalised plan would look for the student. Parents are welcome to join. There is no obligation after the demo, and the conversation often makes it easier to decide whether ACT prep is the right priority right now or whether another path makes more sense for the student’s applications. To book, you can request a demo through the website or speak to an academic advisor directly."
-          }
+      "mainEntity": faqSections.act.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     },
     {
       "@context": "https://schema.org",
@@ -466,13 +413,7 @@ const act = ({ headerHeight }) => {
             </picture>
 
             <div className="row g-0 h-100">
-              <InfoCardLeft
-                title={subjectPages.act?.title || "ACT Tutors In Dubai, UAE<br /> For Assured High Scores"}
-                subtitle={subjectPages.act?.subtitle || "Your Path To Test Success"}
-                description={subjectPages.act?.description || "We offer personalized ACT tutoring tailored to each student's unique learning style. Our expert-led programs deliver targeted guidance & proven strategies to help students excel confidently in the ACT."}
-                infoRow={subjectPages.act?.infoRow || []}
-                buttons={subjectPages.act?.buttons || []}
-              />
+              <InfoCardLeft {...subjectPages.act} />
               <InfoCardForm formConfig={subjectFormConfigs.act} />
             </div>
           </div>
@@ -518,18 +459,62 @@ const act = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
+            <SectionBlocks />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <YearPlanner config={getYearPlannerData('act')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
             <SubjectSupport />
           </section>
         </LazySection>
 
         <LazySection>
           <section data-scroll-section>
-            <SubjectsCard />
+            <SubjectCard config={getSubjectCardData('act')} />
           </section>
         </LazySection>
+
         <LazySection>
           <section data-scroll-section>
-            <SubjectsCard1 />
+            <BoardsAndStructure />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <ReviewsSection
+              testimonials={actReviews}
+              title="What Students and Parents Say About Ignite"
+            />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <Trainers trainers={actTrainers} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('act')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <WhatWeOfferSection config={getWhatWeOfferData('act')} />
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <IgniteAchievementsSideBySide config={getSideBySideConfig('act')} />
           </section>
         </LazySection>
 
@@ -541,7 +526,16 @@ const act = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
+            <StartSteps config={getStartStepsData('act')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Our ACT Tutoring Centres in Dubai"
+              intro="Start your ACT prep in Dubai at either of our two learning centres or join live online tutoring sessions from home."
+            />
           </section>
         </LazySection>
 

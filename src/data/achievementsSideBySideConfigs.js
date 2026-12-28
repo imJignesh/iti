@@ -436,6 +436,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "physics tutor in dubai"
   },
+
+  act: {
+    title: "Over a Decade of Supporting Students' <highlight>Academic Goals</highlight>",
+    subtitle: "Our experience across international curricula and standardised tests helps us understand the different challenges students face throughout their education.",
+    description: "Our experience across international curricula and standardised tests helps us understand the different challenges students face throughout their education.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years of Tutoring Experience",
+        description: "Supporting students at different stages of their education.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Preparation Resources",
+        description: "Learning materials designed to support revision and exam practice.",
+        color: "blue-text"
+      },
+      {
+        number: "2",
+        title: "Learning Centres in Dubai",
+        description: "In-person tutoring at our DIFC and JLT centres.",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student Success Stories",
+        description: "Supporting academic progress across different curricula and examinations.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Get a Free Demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "act tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {
