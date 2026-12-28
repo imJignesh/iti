@@ -107,31 +107,32 @@ export const subjectPages = {
   },
 
   "ap": {
-    title: "AP Tutors In Dubai, UAE<br /> For Confident Exam Prep",
-    subtitle: "NEW AP BATCHES STARTS FROM 22ND AUGUST, 2025",
-    description: "Experience result-driven AP tutoring with programs tailored to each student's needs. Our AP courses build subject mastery & academic excellence in an interactive environment that prepares students for college.",
+    eyebrowAboveTitle: true,
+    title: "AP Tutors in Dubai Who Get You Ready for the May Exams",
+    subtitle: "ADVANCED PLACEMENT (AP) TUTORING IN DUBAI",
+    description: "Our AP tutoring in Dubai covers the full College Board syllabus. You get weekly classes, regular mock exams and steady free-response practice, either in a small group or one-on-one, online or at our DIFC and JLT centres.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
         iconAlt: "Grade Support",
-        text: "Grade 11 to 12<br /> Support"
+        text: "Grade support:<br /> Grades 11 to 12"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Learning mode:<br /> Online & in-person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Location:<br /> Dubai (DIFC, JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "AP Demo Class"
+        ariaLabel: "Get a Free Demo"
       }
     ]
   },
@@ -529,39 +530,39 @@ export const subjectPages = {
   },
 
   "maths": {
-    title: "Maths Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Expert Tutors, Outstanding Results",
-    description: "Achieve academic success with Dubai's top Maths tutors. Our expert mentors provide tailored guidance and a clear understanding of mathematical concepts, helping you excel in your exams.",
+    title: "Math Tutor in Dubai for <br /> IGCSE, A Level, IB and AP",
+    subtitle: "Maths Help You Can Actually Follow",
+    description: "Looking for a math tutor in Dubai often starts with a gap between how class feels and how tests go. We find where you're losing marks, explain that part in plain words, and practise it with you until it sticks.",
     infoRow: [
       {
-        icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        icon: "/assets/medal.webp",
+        iconAlt: "IB, IGCSE, A Level and AP Support",
+        text: "IB, IGCSE, A Level <br /> and AP Support"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online and <br /> In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "DIFC and JLT <br /> Centres"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Maths Tutors"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },
 
   "physics": {
-    title: "Physics Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
+    title: "Physics Tutors in Dubai – <br /> IB, IGCSE, A-Levels & AP",
     subtitle: "Learn Smarter, Score Higher",
-    description: "Achieve your academic goals with Dubai's top Physics tutors. Our experts provide personalized guidance and a clear understanding of complex concepts, empowering you to excel in your studies.",
+    description: "Preparing for IGCSE, IB, or A-Level physics? Get expert help from experienced physics tutors in Dubai who know exactly what examiners look for. Our one-to-one lessons cover theory, numericals, and past paper practice so you can walk into your exams fully prepared.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
@@ -581,9 +582,9 @@ export const subjectPages = {
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a free demo",
         href: "/join-free-demo-class",
-        ariaLabel: "Physics Tutors"
+        ariaLabel: "Get a free demo"
       }
     ]
   },
@@ -619,31 +620,31 @@ export const subjectPages = {
   },
 
   "spanish": {
-    title: "Spanish Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Learning That Fits You",
-    description: "Begin an enriching language journey with Dubai's finest Spanish tutors. Our expert mentors combine in-depth knowledge with personalized guidance to help you build fluency & confidence in Spanish.",
+    title: "Spanish Classes in Dubai That Get You Ready for Exam Day",
+    subtitle: "One-to-one Spanish tutoring for school students",
+    description: "A lot of students know their Spanish well on paper, then go quiet the moment an examiner asks them a question. In our one-to-one lessons, they get plenty of practice speaking, reading and writing, so that by exam day it all feels familiar and a lot less scary.",
     infoRow: [
       {
-        icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        icon: "/assets/medal.webp",
+        iconAlt: "Exam Boards",
+        text: "Exam Boards: IB, <br /> IGCSE, A Level and AP"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Classes: Online <br /> or In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Find Us: Sheikh Zayed <br /> Road and JLT"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Spanish Tutors"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },
@@ -679,9 +680,9 @@ export const subjectPages = {
   },
 
   "privateTutors": {
-    title: "Expert Private Tutors In Dubai <br /> Driving Real Results",
-    subtitle: "Where Ambition Meets Guidance",
-    description: "Empower your learning journey with Dubai's most trusted private tutors. Experience personalized one-on-one support that drives exam success & long-term achievement for IB, IGCSE, A-Levels, AP, & private candidates.",
+    title: "Expert Private Tutor in Dubai <br /> Driving Real Results",
+    subtitle: "Tutoring that starts with your child, not the textbook.",
+    description: "Better grades start with better guidance. Work with our experienced private tutors in Dubai for focused one-on-one tutoring across IB, IGCSE, A-Level and AP. Learn online or at our centres.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
@@ -701,39 +702,39 @@ export const subjectPages = {
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "Private Tutors"
+        ariaLabel: "Book a Free Demo"
       }
     ]
   },
 
   "tutorsDubai": {
-    title: "Ignite's Tutors In Dubai <br /> For Academic Excellence",
-    subtitle: "Achieve Better Grades With Ease",
-    description: "Take charge of your learning with Ignite's most trusted tutors in Dubai. Get personalized support from expert mentors across IB, IGCSE, A-Levels, & AP, carefully tailored to help you reach your full potential.",
+    title: "Expert Tutors in Dubai for Grades That Reflect Your Child's Potential",
+    subtitle: "Steady progress, one topic at a time",
+    description: "Some subjects simply don't click, and that is nothing to worry about. Our expert mentors work with IB, IGCSE, A-Level and AP students, find the exact gap and close it with clear explanations and plenty of practice. Every student is matched to the right exam board and year group.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Curricula Support",
+        text: "IB, IGCSE, A-Level, <br /> AP and ACT"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online and <br /> in-person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai (Sheikh Zayed <br /> Road, JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Demo Class",
         href: "/join-free-demo-class",
-        ariaLabel: "Tutors in Dubai"
+        ariaLabel: "Book a Free Demo Class"
       }
     ]
   },

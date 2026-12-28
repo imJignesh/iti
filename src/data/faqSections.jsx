@@ -125,58 +125,46 @@ export const faqSections = {
   },
 
   "ap": {
-    "subHeading": "FAQS",
-    "title": "Answers To Your Questions <br />About<highlight> AP</highlight> Tutoring Programs",
+    "subHeading": "HELPFUL ANSWERS",
+    "title": "<highlight>AP Tutoring</highlight> in Dubai – Clearing Up Your Doubts",
     "description": "Find out how Ignite prepares you for AP success through targeted, effective instruction.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What Are The Major Changes In The 2026 AP Exams For Students In Dubai?",
-        "answer": "Most 2026 AP exams are now delivered through the Bluebook testing app, with 16 subjects fully digital and 12 in hybrid format (digital multiple-choice, paper free-response). Calculator-permitted exams use a built-in Desmos calculator inside Bluebook. AP English Language and Literature multiple-choice questions have moved from 5 answer choices to 4, matching other AP subjects. AP Biology and AP Computer Science A have updated frameworks for 2025-26. Exam content and the 1 to 5 scoring scale remain unchanged."
+        "question": "What is the difference between AP and regular high school classes?",
+        "answer": "AP courses are college-level courses taught within high school. Your school grade comes from coursework across the year, such as tests, homework and projects. Your AP score comes from a College Board exam in May, and a few subjects also add portfolio or performance tasks. Both count, but only the AP score can earn you college credit."
       },
       {
-        "question": "How Many AP Subjects Should A Student Take In Dubai?",
-        "answer": "Most US universities expect 4 to 8 AP exams over a high school career, with highly selective universities looking for 8 plus across diverse subject areas. For Dubai students, the practical sweet spot is 3 to 5 APs concentrated in subjects aligned with the intended university major, taken alongside IB or A-Level coursework. Quality matters more than quantity: scoring 4 or 5 in 4 well-chosen APs is more useful than scattered 3s across 8\\. Our [how many AP classes to take guide](https://ignitetraininginstitute.com/blog/how-many-ap-classes-to-take) walks through the decision."
+        "question": "How are AP exams scored, and what is a good score?",
+        "answer": "AP exams are scored from 1 to 5. Your multiple-choice and free-response results are combined and converted to that scale. A 5 means extremely well qualified, a 4 well qualified and a 3 qualified. Many US colleges give credit or placement for a 3 or above, while selective ones often ask for a 4 or 5. Scores are released in July."
       },
       {
-        "question": "What Is A Realistic AP Score Improvement With Tutoring?",
-        "answer": "A realistic range with structured AP tutoring is 1 to 2 score points on the 1 to 5 scale, depending on starting point and subject. Students starting at a 2 or 3 typically see the largest gains because foundational gaps close quickly. Students starting at 4 and aiming for 5 see slower gains because each mark requires near-perfect FRQ technique. Ignite does not guarantee specific scores since outcomes depend on student effort and consistency, but every student gets a structured plan designed for their personal target."
+        "question": "Can AP scores earn university credit?",
+        "answer": "It depends on the university, because each one sets its own policy, and the policy can change by subject. You can check US colleges on the College Board's AP Credit Policy Search. Some universities outside the US, including in the UK, also look at AP results as part of an application. Check the requirements for each course you are aiming for."
       },
       {
-        "question": "When Do AP Exams Take Place And When Should AP Prep Start In Dubai?",
-        "answer": "AP exams run over two weeks in May each year. The 2026 window is May 4 to May 15, with a late-testing period of May 18 to May 22 for approved scheduling conflicts. AP preparation is most effective when it begins in August or September of the same academic year, giving 8 to 9 months of structured coaching. Students who join later can still benefit from an intensive 3 to 4 month programme between January and April, particularly if their school has already covered most of the syllabus."
+        "question": "When are the 2027 AP exams, and when should I start preparing?",
+        "answer": "The 2027 exams run from May 3 to 7 and May 10 to 14, with late testing from May 17 to 21. Start times have changed in some locations this year, so ask your school's AP coordinator for yours. The best time to start tutoring is August or September. If you are joining later, our intensive programme runs from January to April."
       },
       {
-        "question": "What’s The Difference Between Fully Digital And Hybrid AP Exams?",
-        "answer": "Fully digital AP exams complete both multiple-choice and free-response sections inside the Bluebook app on a school-managed device, with responses submitted automatically. Hybrid digital exams use Bluebook for multiple-choice but require handwritten free-response answers in a paper booklet collected at the end. Hybrid is used for subjects needing equations, graphs, or chemical structures, including AP Calculus AB and BC, AP Chemistry, AP Physics 1, 2, and C, AP Biology, and AP Statistics. Fully digital covers AP English Language and Literature, AP Psychology, AP Macroeconomics and Microeconomics, and AP Computer Science Principles."
+        "question": "Are AP exams digital?",
+        "answer": "Most are, and they run through the Bluebook app. In fully digital exams, you answer everything in Bluebook. In hybrid exams, you answer multiple-choice questions in Bluebook and handwrite free-response answers in a paper booklet. Biology, Calculus AB and BC, Chemistry, the Physics courses, Precalculus and the two economics exams are hybrid. English Language, Psychology, Environmental Science and Computer Science are fully digital. In 2027 AP Statistics also becomes fully digital, as do the world language exams."
       },
       {
-        "question": "Can AP Tutoring Run Alongside IB Or A-Level Coursework In Dubai?",
-        "answer": "Yes, and a significant share of Ignite’s AP students are doing exactly that. AP exam dates in early May overlap with both [IBDP exams](https://ignitetraininginstitute.com/courses/ibdp-tutors-in-dubai) and A-Level papers, so prep load needs careful sequencing. Students typically commit 2 to 3 hours per week to AP coaching during the main year, rising in the final 6 to 8 weeks. Skill overlap helps: A-Level Maths supports AP Calculus, IB HL Sciences map onto AP Physics, Chemistry, and Biology, and IB English needs minimal extra prep for AP English. Our [IB vs AP comparison](https://ignitetraininginstitute.com/blog/ib-vs-ap-comparison) covers how the pathways interact."
+        "question": "How do you practise free-response questions?",
+        "answer": "We set timed questions from past papers released by the College Board, then mark them against the published scoring guidelines. That shows you where marks are earned, such as showing your working in calculus or building an argument in English Language. For hybrid subjects you practise handwriting your answers, and for fully digital ones you practise typing them."
       },
       {
-        "question": "How Much Does AP Tutoring Cost In Dubai?",
-        "answer": "AP tutoring costs in Dubai vary based on session format, hours per week, and number of subjects. Group AP programmes spread tutor cost across a small cohort and tend to be more affordable per hour. One-on-one tutoring is priced higher because the tutor is dedicated to a single student. Most reputable AP institutes work on package pricing aligned with the August to May academic year rather than open-ended hourly billing, which makes the total cost easier to plan for. Specific pricing is shared during the free demo call."
+        "question": "How many AP subjects should I take?",
+        "answer": "There is no single right number. It depends on your intended degree, your school's workload and the subjects your school offers. A few subjects done well usually look better than many done thinly. Ask your school counsellor too, and we will go through it with you at the demo."
       },
       {
-        "question": "Are AP Scores Useful For UK And UAE Universities Or Only US Colleges?",
-        "answer": "AP scores are useful well beyond US universities. Cambridge and Oxford both accept APs from international applicants, typically requesting 5 plus scores at 5 alongside other qualifications, [per Cambridge’s international entry requirements](https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements). Many Russell Group universities accept APs as a primary qualification for non-A-Level applicants. In the UAE, the standard pathway remains high school grades plus IELTS or TOEFL, with APs supporting select branch campuses. APs strengthen US applications most directly and can earn college credit, [as our credit guide explains](https://ignitetraininginstitute.com/blog/do-ap-classes-count-as-college-credit)."
+        "question": "Can I do AP tutoring alongside IB or A Levels?",
+        "answer": "Yes. AP exams are in May, which overlaps with exam season for IB and A Level students in many schools. We plan your AP sessions around your timetable so the workload stays manageable."
       },
       {
-        "question": "Where In Dubai Does Ignite Run AP Classes, DIFC, JLT, Or Online?",
-        "answer": "Ignite Training Institute runs AP classes at two centres in Dubai. The DIFC location at Al Moosa Tower 1 on Sheikh Zayed Road is convenient for students near Emirates Towers Metro and Downtown. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutor team. Live online AP classes are also available for students across the UAE, using shared digital whiteboards and the same diagnostic and mock exam workflow as in-person sessions."
-      },
-      {
-        "question": "Are AP Exams Accepted In The UAE And By Top Dubai Schools?",
-        "answer": "AP exams are administered at several authorised schools across Dubai. American-curriculum institutions including Dubai American Academy, GEMS Wellington Academy, American School of Dubai, Universal American School, and Dubai International Academy offer AP courses and exam administration. Some IB and British-curriculum schools also support students taking APs independently. Students at schools that do not offer APs can register as external candidates through participating schools. The UAE Ministry of Education does not require APs for local university entry, but they strengthen applications to US and selective UK universities, including Cambridge and Oxford."
-      },
-      {
-        "question": "Which AP Subjects Are The Most Popular Among Dubai Students?",
-        "answer": "The most commonly taken AP subjects among Dubai students are AP Calculus AB and BC, AP Chemistry, AP Physics 1 and 2, AP Biology, AP Statistics, AP Computer Science A and Principles, AP Macroeconomics and Microeconomics, AP Psychology, and AP English Language and Literature. STEM-heavy combinations dominate because most Dubai AP students target US universities for engineering, computer science, business, or pre-med. Language APs (French, Spanish) are popular among heritage speakers. Our guides on the [easiest AP exams](https://ignitetraininginstitute.com/blog/easiest-ap-exams) and [whether AP exams are hard](https://ignitetraininginstitute.com/blog/are-ap-exams-hard) help with subject choice."
-      },
-      {
-        "question": "How Do I Start AP Tutoring At Ignite Training Institute?",
-        "answer": "The starting point is a [free AP demo class](https://ignitetraininginstitute.com/join-free-demo-class). The demo runs through a short diagnostic, a conversation about target AP subjects and score goals, and a walkthrough of how a personalised plan would look across the August to May programme. Parents are welcome to join, and there is no obligation afterwards. To book, request a demo through the website or [speak to an academic advisor](https://ignitetraininginstitute.com/contact-us) directly."
+        "question": "How does the free demo class work, and what does AP tutoring cost?",
+        "answer": "The demo includes a short diagnostic test, a chat about your subjects and score goals and a look at the study plan we would build. Cost depends on the format, the hours per week and the number of subjects. Group classes work out cheaper per hour than one-on-one. We share exact fees on the demo call."
       }
     ]
   },
@@ -591,42 +579,34 @@ export const faqSections = {
   },
 
   "tutorsDubai": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "Questions Parents Ask Before <highlight>Booking a Tutor</highlight>",
+    "description": "Straight answers on cost, timing and how our lessons work, so you can decide with confidence.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Is The Best Tutoring Centre In Dubai For IB, IGCSE, And A-Levels?",
-        "answer": "The best tutoring centre is the one whose tutors specialise in your child’s exact exam board, track progress regularly, and use past papers with mark scheme analysis as the core of their teaching. In Dubai, Ignite Training Institute is recognised for board-specific tuition across IB (MYP and IBDP), Cambridge and Edexcel IGCSE, all major A-Level boards, and AP. Before enrolling anywhere, book a demo class, ask about tutor qualifications, and confirm they teach the specific syllabus your child sits, not a generic version of the subject."
+        "question": "How much do private tutors charge in Dubai?",
+        "answer": "Most private tutors in Dubai charge roughly AED 100 to AED 500 per hour. The rate depends on the level, subject and tutor experience. Group classes usually cost less per student than one-to-one lessons. Also ask what is included, such as mock papers and progress feedback. At Ignite Training Institute, the demo class is free, so you can see how a tutor explains before you decide."
       },
       {
-        "question": "What Is The Difference Between A Tuition Centre And A Private Home Tutor In Dubai?",
-        "answer": "A tuition centre in Dubai operates from a fixed location with a team of subject specialists, structured progress tracking, and admin support. A private home tutor visits the student’s house and usually works alone. Centres are stronger when you want subject variety, structured progress reports, and centre-led mock exams. Home tutors are convenient when only one subject is needed, and parents are happy to coordinate everything themselves. Many families at Ignite use both: a centre-led plan with the option of online sessions when travel or school commitments make in-person classes difficult."
+        "question": "Is tutoring legal in Dubai?",
+        "answer": "Yes, but it is regulated. Individual tutors need a Private Teacher Work Permit, and teachers cannot tutor students from their own school. Before you enrol, ask any provider for their licence or permit details."
       },
       {
-        "question": "How Much Does Private Tutoring Cost In Dubai?",
-        "answer": "Private tutoring in Dubai typically ranges from AED 150 to AED 500 per hour, depending on the level, subject, and tutor experience. IB Diploma and A-Level specialists, especially for Maths, Sciences, and Economics, sit at the higher end. IGCSE and MYP rates are usually lower. Group classes work out cheaper per student. Beyond the hourly rate, ask what is included: do session notes, mock papers, and parent progress updates come at no extra cost? These extras often matter more than a small difference in the headline price."
+        "question": "Are online tutors as effective as in-person tutors?",
+        "answer": "For most secondary students, yes, especially one-to-one lessons in Maths and Sciences, where a shared digital whiteboard works well. In-person lessons can suit younger students who need closer supervision. At Ignite Training Institute, you can choose online or in-person."
       },
       {
-        "question": "When Should Students Start Tutoring In Dubai Before Their Exams?",
-        "answer": "For final board exams, six to twelve months is the realistic window. This gives time to complete the syllabus, identify weak areas, and work through full sets of past papers under timed conditions. Students starting just two or three months before exams can still see useful gains, but the focus shifts almost entirely to exam technique and high-yield topics. The best approach is to start tutoring at the beginning of the exam year (Year 11 for IGCSE, Year 13 for A-Levels, Grade 12 for IBDP) and build steadily rather than rush at the end."
+        "question": "What is the difference between a tuition centre and a private home tutor?",
+        "answer": "A centre has a fixed location, a team of subject specialists and progress tracking. A home tutor visits your house and usually works alone. Centres suit families who want several subjects and regular mock exams."
       },
       {
-        "question": "Are Online Tutors In Dubai As Effective As In-Person Tutoring?",
-        "answer": "For most secondary students, online tutoring is just as effective as in-person, particularly for one-to-one sessions in Maths, Sciences, and Economics, where a shared digital whiteboard can be more productive than a paper one. In-person tutoring still has an edge for younger students who need more direct supervision and for practical-heavy subjects. At Ignite, around half of our students study online, including many based outside Dubai. The format matters less than the quality of the tutor and the structure of the sessions."
+        "question": "When should my child start tutoring before exams?",
+        "answer": "Three to six months before the May/June exams is a good window for IGCSE and A Level. It gives time to cover weak topics and practise past papers. If you start later, the focus moves to exam technique."
       },
       {
-        "question": "Do Tutors In Dubai Support University Admissions And UCAS Preparation?",
-        "answer": "Yes. Strong tutoring centres in Dubai support university admissions alongside academic tuition. This includes UCAS personal statement guidance, predicted grade strategies for UK universities, SAT and ACT preparation for US applications, AP exam preparation for early college credit, and entrance tests such as UCAT for medical school applicants. At Ignite, university admissions support is offered to students already enrolled for tuition, and we have placed students into UCL, Edinburgh, Warwick, and other leading universities over the past several years. Families newer to the process often find our guide on [how to apply for university in the USA, UK, and UAE](https://ignitetraininginstitute.com/blog/how-do-you-apply-for-university) a useful starting point."
-      },
-      {
-        "question": "What Qualifications Should I Look For In A Tutor In Dubai?",
-        "answer": "Look for three things: a strong academic background in the subject they teach (a relevant degree, not just general teaching credentials), direct experience with the specific exam board your child sits, and a track record of student results you can verify through reviews or references. Years of experience matter less than recent and current exposure to the syllabus, since exam boards update specifications regularly. A tutor who taught CAIE Maths a decade ago but has not kept up with current question styles is not as useful as one teaching the current syllabus today."
-      },
-      {
-        "question": "How Do I Book A Tutor At Ignite Training Institute?",
-        "answer": "Booking is straightforward. Fill out the enquiry form on our [contact page](https://ignitetraininginstitute.com/contact-us) with your child’s curriculum, year group, and subjects needed. Our team will call within one working day to understand your goals, recommend a tutor, and schedule a [free demo class](https://ignitetraininginstitute.com/join-free-demo-class) either online or at our DIFC or JLT centre. If the demo session works for your child, we will move forward with a study plan and session schedule. There is no pressure to commit on the call, and the demo itself is genuinely free."
+        "question": "How do I book a tutor at Ignite?",
+        "answer": "Fill in the demo form with your child's curriculum, year group and subjects. Our team will contact you and arrange a free demo class, online or at one of our centres. If it suits your child, we plan the lessons from there."
       }
     ]
   },
@@ -665,30 +645,50 @@ export const faqSections = {
   },
 
   "privateTutors": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "<highlight>Private Tutor</highlight> in Dubai: Your Questions Answered",
+    "description": "Choosing a tutor is a big decision. Here are honest answers to the questions parents and students ask us most before they get started.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What Qualifications Do Your Private Tutors Possess?",
-        "answer": "At Ignite Training Institute, our private tutors are highly qualified professionals with advanced degrees and subject-matter expertise. They bring years of teaching experience and a strong track record of helping students."
+        "question": "How much does a private tutor in Dubai cost per hour?",
+        "answer": "It depends on the subject, grade, curriculum and tutor experience. Exam-year subjects like IGCSE, A Level and IBDP usually cost more than lower grades. Call or WhatsApp us on +971 58 858 9958 and we'll share a clear quote."
       },
       {
-        "question": "How Are The One-On-One Tutoring Sessions Conducted?",
-        "answer": "Tutoring is available both in-person and online, allowing students to choose the mode that best suits their schedule and preferences."
+        "question": "What happens in the free demo class?",
+        "answer": "Your child meets a tutor and tries a short lesson, and you see how they teach. There's no pressure to join afterwards. Book a free demo class to try it."
       },
       {
-        "question": "Can I Customize My Tutoring Schedule Based on My Availability?",
-        "answer": "Yes, Ignite offers flexible scheduling options to accommodate each student’s routine. We work around your availability to ensure consistent and stress-free learning."
+        "question": "Can I find a private tutor near me?",
+        "answer": "Our centres are on Sheikh Zayed Road, near Emirates Towers Metro, and in JLT, Dubai. If you live elsewhere in Dubai, our online lessons work from home."
       },
       {
-        "question": "What Is The Teaching Approach Of Ignite's Individual Tutoring Sessions?",
-        "answer": "We follow a personalized teaching approach tailored to each student’s learning style, with progress tracked through regular assessments and feedback."
+        "question": "Is online tutoring as good as in-person lessons?",
+        "answer": "Both work well. It comes down to how your child focuses. Online saves travel time, while in-person suits students who prefer face to face. The plan and resources are the same, and you can switch later."
       },
       {
-        "question": "How Can I Enroll In Tutoring Sessions At Ignite?",
-        "answer": "Getting started is simple. Schedule your free demo class today, and our team will personally reach out to you within the next 24 hours to guide you through the next steps."
+        "question": "What if my child doesn't get along with the tutor?",
+        "answer": "Tell us and we'll find a better match. Working with a centre means you aren't stuck with one person, and changing tutors is easy."
+      },
+      {
+        "question": "How many lessons a week does my child need?",
+        "answer": "It depends on their goals, how much ground they need to cover and how close the exams are. After the demo, we suggest a plan that fits your child, and you can adjust it as things change."
+      },
+      {
+        "question": "Can I book a tutor for just one subject?",
+        "answer": "Yes. Many students come to us for a single subject, such as a maths tutor in Dubai or a physics tutor in Dubai. You can add more subjects whenever you need."
+      },
+      {
+        "question": "Do your tutors know my child's exam board?",
+        "answer": "Yes. Our tutors teach to Cambridge, Edexcel and AQA, and cover IGCSE, A Level and IBDP students from Grades 6 to 13."
+      },
+      {
+        "question": "Do you support homeschooled students and private candidates?",
+        "answer": "Yes. We offer structured one-on-one tutoring for homeschooling students, and we can guide families through exam registration and deadlines."
+      },
+      {
+        "question": "Can you guarantee my child's grades?",
+        "answer": "No tutor honestly can. What we offer is clear teaching, regular practice, and progress checks. Our students have told us their marks and confidence improved, and you can read their words in our Google reviews."
       }
     ]
   },
@@ -954,67 +954,144 @@ export const faqSections = {
   },
 
   "maths": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Maths</highlight> Tutoring",
-    "description": "Find answers to the most common questions about our Maths tutoring programs, curriculums, and session formats.",
+    "subHeading": "FAQs",
+    "title": "FAQs About Finding a <highlight>Math Tutor</highlight> in Dubai",
+    "description": "Here are simple answers about our maths tuition, so you know what to expect.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Maths Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's maths tutors in Dubai cover Cambridge IGCSE Maths (0580) and Edexcel International (4MA1) at Core and Extended, plus Additional Maths (0606), Cambridge International AS and A-Level Maths (9709), Edexcel IAL, AQA and OCR A-Level, IB Maths (both Analysis and Approaches and Applications and Interpretation, at SL and HL), and the AP maths courses. Tutoring is matched to the exact board and level your school follows."
+        "question": "Where can I find a math tutor in Dubai?",
+        "answer": "Ignite teaches at its DIFC and JLT centres and online. Before you choose, check that the tutor covers your exact board and level, and use a free demo class to see whether the explanations make sense to you."
       },
       {
-        "question": "What Is The Difference Between IB Maths AA And AI, And Which Should I Choose?",
-        "answer": "IB Maths splits into two routes. Analysis and Approaches (AA) is the traditional, pure-maths-heavy course built around algebra, calculus, and proof, and it suits engineering, physics, and mathematics degrees. Applications and Interpretation (AI) is the applied, statistics-and-modelling course for fields like business, design, and social sciences. Both run at SL and HL. The right choice depends on the degree a student is aiming for, which is exactly what we help families work out."
+        "question": "How much does a math tutor charge per hour in Dubai?",
+        "answer": "Charges differ from one tutor to another, and they can depend on the course, level and lesson format. For Ignite's current maths tuition fee, please contact our team."
       },
       {
-        "question": "Do You Offer Online Maths Tutoring As Well As In-Person In Dubai?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online maths tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with a shared whiteboard for working through problems, graphs, and past paper questions step by step. Most students searching for a maths tutor near me end up using both formats across the year."
+        "question": "Which maths courses and boards do Ignite's tutors cover?",
+        "answer": "Our tutors cover Cambridge IGCSE Maths (0580) and Edexcel International (4MA1) at Core and Extended, Additional Maths (0606), Cambridge AS and A Level Maths (9709), Edexcel IAL, AQA and OCR A Level, IB Maths AA and AI at SL and HL, and AP maths courses. Tutoring is matched to the exact board and level your school follows."
       },
       {
-        "question": "Can One Tutor Cover Both Maths And Physics?",
-        "answer": "Yes, and many families ask for exactly this. The algebra, trigonometry, and calculus behind A-Level and IB Physics are the same skills students build in their maths course, so a tutor who teaches both can fix the root cause when physics marks are actually being lost on the maths. Several of our tutors specialise in Maths and Physics together, which suits students on STEM university pathways."
+        "question": "How do I choose the best math tutor in Dubai for my child?",
+        "answer": "The best math tutor for one child may not suit another. Check that the tutor knows your exam board, explains patiently, uses past papers and gives you an honest picture of how your child is doing."
       },
       {
-        "question": "How Are Private Maths Tutoring Sessions Structured?",
-        "answer": "Every new student starts with a diagnostic where the tutor works through recent class material and past paper attempts to find exactly where marks are being lost. Sessions are usually 60 minutes weekly during term, extending to 90-minute blocks during exam preparation. Each session combines targeted teaching, worked practice on the relevant topics, and past paper questions marked against the actual board mark scheme."
+        "question": "Do you have an IB math tutor in Dubai for AA and AI?",
+        "answer": "Yes, for both courses at SL and HL. Analysis and Approaches (AA) is the pure-maths-heavy route built around algebra, calculus and proof, and it suits engineering, physics and mathematics degrees. Applications and Interpretation (AI) leans towards statistics and modelling, for fields like business, design and social sciences. The right choice depends on the degree you want to study."
       },
       {
-        "question": "How Soon Before Exams Should A Student Start Maths Tutoring?",
-        "answer": "For IGCSE and A-Level Maths, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit from starting early in DP1, since the Internal Assessment runs across the course. AP students need at least four months before the May exams. Earlier starts let us spread topic coverage, problem-solving practice, and past papers across the full preparation arc rather than cramming."
+        "question": "Can I find a math tutor near me, or learn online?",
+        "answer": "Both are possible. We teach in person at DIFC and JLT, and we also run one-to-one online lessons across the UAE. Online lessons use the same tutors and structure, with a shared whiteboard for working through problems, graphs and past paper questions step by step."
+      },
+      {
+        "question": "Can one maths and science tutor help with Physics too?",
+        "answer": (
+          <>
+            Yes, some of our tutors teach both Maths and Physics. That helps when Physics marks are slipping because of weak algebra, trigonometry or calculus. Browse our{" "}
+            <a href="/physics-tutor-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              physics tutors in Dubai
+            </a>{" "}
+            for more.
+          </>
+        ),
+        "schemaAnswer": "Yes, some of our tutors teach both Maths and Physics. That helps when Physics marks are slipping because of weak algebra, trigonometry or calculus. Browse our physics tutors in Dubai for more."
+      },
+      {
+        "question": "How does a private math tutor in Dubai plan lessons at Ignite?",
+        "answer": "Every new student starts with a diagnostic that finds where marks are being lost. Lessons are usually 60 minutes a week during term, rising to 90 minutes during exam preparation. Each session mixes teaching, worked practice and past paper questions marked against the board mark scheme."
+      },
+      {
+        "question": "When should my child start maths tuition before exams?",
+        "answer": "For IGCSE and A Level, three to six months before the May/June exams is a sensible window. AP students need at least four months before the May exams. IB students should start early in DP1, because the Internal Assessment runs during the course."
       }
     ]
   },
 
   "physics": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Physics</highlight> Tutoring",
-    "description": "Find answers to the most common questions about our Physics tutoring programs, curriculums, and session formats.",
+    "subHeading": "Faqs",
+    "title": "Common Questions from <highlight>Students and Parents</highlight>",
+    "description": "Straightforward answers about our physics tutoring in Dubai, lesson formats, and exam preparation.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Physics Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's Physics tutors in Dubai cover Cambridge IGCSE Physics (0625, and the 9-1 graded 0972), GCSE Physics (AQA, OCR, Edexcel), Cambridge International AS and A-Level Physics (9702), UK A-Level Physics boards, IB Physics (SL and HL, plus MYP Sciences), and the AP Physics courses from the College Board. Tutoring is matched to the exact board and level your school follows, since paper structures differ across them."
+        "question": "How much does a physics tutor in Dubai cost?",
+        "answer": "Rates depend on the level (IGCSE, A Level, IB, or AP), the tutor's experience, and whether lessons are at home or online. Book a free demo class, and we will share a clear quote before you commit."
       },
       {
-        "question": "What Changed In The New IB Physics Syllabus (First Exams 2025)?",
-        "answer": "IB Physics was redesigned around five themes: Space, Time and Motion; The Particulate Nature of Matter; Wave Behaviour; Fields; and Nuclear and Quantum Physics. The optional topics were removed and astrophysics was dropped, so every SL and HL student now studies the same core. The standalone Paper 3 was removed and its experimental and data-analysis questions absorbed into Paper 1B. The Internal Assessment remains worth 20%."
+        "question": "How do I find the best physics tutor for my child?",
+        "answer": "Look for someone who knows your exact curriculum and exam board, not just general physics. We match you with a private physics tutor based on your syllabus, grade, and learning style."
       },
       {
-        "question": "How Do Ignite's Tutors Support The IB Physics Internal Assessment?",
-        "answer": "The IB Physics Internal Assessment is a scientific investigation worth 20% of the final grade, with a 3,000-word limit. Our tutors help students choose a focused research question, design a method that produces measurable data, handle uncertainties and error analysis correctly, and write the evaluation against the IB criteria. The most common mark loss is a vague research question or weak treatment of uncertainties, so we settle both early."
+        "question": "Can you help with the IB Physics IA?",
+        "answer": (
+          <>
+            Yes. Our tutors guide you through choosing a topic, planning the experiment, handling data analysis, and writing up the report. Explore our{" "}
+            <a href="/courses/ibdp-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              IB Physics tutors
+            </a>{" "}
+            for HL and SL support.
+          </>
+        ),
+        "schemaAnswer": "Yes. Our tutors guide you through choosing a topic, planning the experiment, handling data analysis, and writing up the report. Explore our IB Physics tutors for HL and SL support."
       },
       {
-        "question": "Can A Tutor Help With Both Physics And Maths Together?",
-        "answer": "Yes, and it is one of the most common requests we get. Physics marks are often lost on the maths, not the physics, so rearranging equations, handling units, and working with vectors and graphs hold students back even when they understand the concept. Many students book a physics and maths tutor in Dubai to fix both at once, since the algebra and trigonometry behind A-Level and IB Physics overlap directly with their maths course."
+        "question": "Do you offer an IB physics online tutor?",
+        "answer": "Yes. Online lessons use a shared whiteboard, so your tutor can draw diagrams and work through problems live, just like in person."
       },
       {
-        "question": "Are Private Physics Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through problems, diagrams, and past paper questions. Most students searching for a physics tutor near me use both formats across the year."
+        "question": "My child understands the lesson in class but fails the test. Can tutoring help?",
+        "answer": "Yes. This usually means the gap is in applying concepts, not understanding them. We focus on problem-solving, past papers, and exam technique to close that gap."
       },
       {
-        "question": "How Soon Should A Student Start Physics Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and A-Level Physics, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment runs across the course. AP Physics students need at least four months before the May exams. Earlier starts let us spread problem-solving practice, practical work, and past papers across the full preparation arc."
+        "question": "Which topics are the hardest in A Level physics, and can you help?",
+        "answer": (
+          <>
+            Students often struggle with circular motion, electromagnetic induction, and thermal physics. Our{" "}
+            <a href="/courses/a-level-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              A-level physics tutors
+            </a>{" "}
+            break these down with worked examples and graph practice.
+          </>
+        ),
+        "schemaAnswer": "Students often struggle with circular motion, electromagnetic induction, and thermal physics. Our A-level physics tutors break these down with worked examples and graph practice."
+      },
+      {
+        "question": "Are there tutors for physics near me in Dubai?",
+        "answer": "Yes. We offer home lessons across Dubai, including Marina, JLT, Downtown, Jumeirah, and Business Bay, plus in-person classes at our centres. Online is available too."
+      },
+      {
+        "question": "How soon will I see better grades?",
+        "answer": "Most students feel more confident within a few weeks. Grade improvement depends on your starting point and the time left before exams, so we share regular progress updates."
+      },
+      {
+        "question": "Do you cover IGCSE and AP physics as well?",
+        "answer": (
+          <>
+            Yes. See our{" "}
+            <a href="/courses/igcse-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              IGCSE physics tutors
+            </a>{" "}
+            and{" "}
+            <a href="/advanced-placements-tutors-in-dubai" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              AP Physics tutoring
+            </a>{" "}
+            pages for details on each syllabus.
+          </>
+        ),
+        "schemaAnswer": "Yes. See our IGCSE physics tutors and AP Physics tutoring pages for details on each syllabus."
+      },
+      {
+        "question": "Can I try a lesson before committing?",
+        "answer": (
+          <>
+            Yes. Book a{" "}
+            <a href="/join-free-demo-class" style={{ color: "inherit", textDecoration: "underline", fontWeight: 600 }}>
+              free demo class
+            </a>{" "}
+            to meet your tutor, check the teaching style, and discuss your goals. There is no obligation to continue.
+          </>
+        ),
+        "schemaAnswer": "Yes. Book a free demo class to meet your tutor, check the teaching style, and discuss your goals. There is no obligation to continue."
       }
     ]
   },
@@ -1049,34 +1126,50 @@ export const faqSections = {
   },
 
   "spanish": {
-    "subHeading": "FAQS",
-    "title": "Which ACT subjects does  <br /> <highlight> Ignite</highlight> offer tutoring for?",
-    "description": "Ignite provides expert tutoring in all ACT components: English, Math, Reading, Science, and the optional Writing section, covering content review, strategies, and exam-specific practice.",
+    "subHeading": "FAQs",
+    "title": "Questions Parents and Students Ask <highlight>Before They Join</highlight>",
+    "description": "Still unsure about something? Call or message us, and we will talk it through.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Spanish Courses Do Ignite's Spanish Tutors In Dubai Cover?",
-        "answer": "Ignite's Spanish tutors in Dubai cover Cambridge IGCSE Spanish (0530), Pearson Edexcel International GCSE Spanish (4SP1), Cambridge International AS and A-Level Spanish, IB Spanish (Ab Initio, Language B HL and SL, plus MYP), and AP Spanish Language and Culture from the College Board. Most students join us between Year 7 and Year 13, or Grades 11 to 12."
+        "question": "Where can I learn Spanish in Dubai?",
+        "answer": "You can study with Ignite on Sheikh Zayed Road, in JLT or online. All lessons are one-to-one. If you are comparing the best Spanish classes in Dubai, take a demo first and see how the tutor explains things."
       },
       {
-        "question": "What's The Difference Between IB Spanish Ab Initio, Language B, And Literature?",
-        "answer": "IB Spanish Ab Initio (SL only) is for beginners with little or no prior Spanish. IB Spanish B (HL or SL) is for students with 3+ years of Spanish study, focused on intermediate texts and conversations. IB Spanish A: Literature is for fluent students studying Spanish as a literary subject, usually mother-tongue speakers. Most UAE international school students sit Ab Initio or Language B. The IB coordinator at your school verifies placement following a diagnostic assessment."
+        "question": "How much money does it cost to learn Spanish?",
+        "answer": "The cost depends on your course, level and how many lessons you need. For the current price of our Spanish classes in Dubai, please contact our team. The demo class is free."
       },
       {
-        "question": "Are Ignite's Spanish Tutors Native Speakers?",
-        "answer": "We have both native Spanish speakers and highly proficient non-native tutors on the team. Native speakers typically excel in speaking assessments, oral presentations, and pronunciation exercises. Non-native instructors who have successfully completed IB, A-Level, or AP programs frequently provide a more systematic explanation of grammar and possess a deeper understanding of test-taking strategies. We match the tutor to the exam, the student's level, and parent preference."
+        "question": "Can I learn Spanish in 3 months?",
+        "answer": "In three months you can build useful basics and feel braver with simple talk, if you practise often. Full fluency usually takes much longer. The US Foreign Service Institute estimates about 24 weeks of intensive study for a strong English-speaking learner to reach professional working level."
       },
       {
-        "question": "Are Private Spanish Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "We conduct in-centre sessions at DIFC and JLT for in-person instruction, in addition to offering one-on-one online sessions for students throughout the broader UAE or those with busy schedules. Online sessions use the same tutors and lesson structure as in-centre ones. Most students searching for a private Spanish tutor in Dubai or a Spanish tutor near me use both formats across the year, switching to online during heavy exam weeks."
+        "question": "What is the 80/20 rule for learning Spanish?",
+        "answer": "It is a study tip, not an official rule. The idea is to spend most of your early effort on the words and grammar you will use most. For exams, you still need to cover the full syllabus."
       },
       {
-        "question": "How Are Speaking And Listening Skills Prepared For Spanish Exams?",
-        "answer": "Speaking and listening are the highest-anxiety components for most UAE students. Speaking sessions include structured conversation practice on the exam topic list, full mock orals timed to the real format (IB Individual Oral, IGCSE speaking test, A-Level oral, AP speaking tasks), and pronunciation work. Listening uses past paper audio from each exam board so students get used to the accent, speed, and question types they'll face."
+        "question": "Do you offer Spanish classes for beginners?",
+        "answer": "Yes, for school students. IB Spanish Ab Initio is made for those with little or no earlier study, and your tutor starts from the basics."
       },
       {
-        "question": "How Soon Should A Student Start Spanish Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and GCSE Spanish, start three to six months before the May/June exam series. IB Diploma students benefit most from beginning in DP1, since the Individual Oral is assessed before the final exam year. A-Level students are encouraged to enroll prior to the AS examinations in May or before the mock assessments in November or January. AP Spanish students need at least four months before the May AP exam window."
+        "question": "Are these Spanish classes for kids too?",
+        "answer": "We teach school-age learners. Most of our Spanish students are between Year 7 and Year 13. For younger children, please ask us before booking."
+      },
+      {
+        "question": "Which Spanish exams do you prepare students for?",
+        "answer": "Lessons are matched to your exam. We cover MYP, IB Ab Initio and Language B, Cambridge IGCSE, Edexcel International GCSE, GCSE, AS and A Level, and AP Spanish Language and Culture."
+      },
+      {
+        "question": "I searched for a Spanish tutor near me. Can I study online?",
+        "answer": "Yes. Online lessons use the same tutors and lesson style as our centres. This also helps families in Abu Dhabi and other parts of the UAE, so travel is not a problem."
+      },
+      {
+        "question": "Are your Spanish tutors native speakers?",
+        "answer": "Some are, and others are highly skilled non-native speakers. Native tutors often help a lot with speaking and accent, while others may explain grammar and exam skills very clearly."
+      },
+      {
+        "question": "When should my child start before the board exam?",
+        "answer": "For IGCSE and GCSE, start three to six months before the exam. IB students do best from DP1. A Level students should join before their AS exams or mocks, and AP students at least four months before May."
       }
     ]
   },

@@ -1,5 +1,25 @@
 const courseGalleryImages = [
   {
+    src: "/images/course-gallery/maths-whiteboard-session.webp",
+    alt: "Ignite tutor working with a student during a one-to-one lesson",
+  },
+  {
+    src: "/images/course-gallery/maths-small-group.webp",
+    alt: "Students practising problems during a small-group lesson",
+  },
+  {
+    src: "/images/course-gallery/maths-classroom-teaching.webp",
+    alt: "Tutor explaining a problem at the classroom whiteboard",
+  },
+  {
+    src: "/images/course-gallery/maths-one-to-one.webp",
+    alt: "Tutor writing a worked example on the whiteboard",
+  },
+  {
+    src: "/images/course-gallery/maths-whiteboard-detail.webp",
+    alt: "Close view of a tutor's worked example on the classroom whiteboard",
+  },
+  {
     src: "/images/course-gallery/classroom-team.webp",
     alt: "Ignite tutors in a classroom at the JLT centre",
   },
@@ -238,6 +258,226 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  maths: {
+    subHeading: "Maths Year Planner",
+    title: "When Should You Start Maths Tuition?",
+    description:
+      "For IGCSE or A Level maths, aim to start three to six months before your exams. That leaves time to revisit weak topics and work through past papers without rushing. IB Diploma students do best starting early in DP1, since the Internal Assessment runs across the course, and AP students need at least four months before the May exams.",
+    items: [
+      {
+        period: "July to August",
+        title: "Summer Head Start",
+        description:
+          "Moving into AS Level? The summer is a good window to learn first-term maths topics before school starts.",
+      },
+      {
+        period: "September",
+        title: "New School Year",
+        description:
+          "Year 10, Year 12 and IB DP1 students do best by starting now, before small doubts pile up.",
+      },
+      {
+        period: "After autumn mocks",
+        title: "Work on Weak Topics",
+        description:
+          "A mock paper shows exactly where marks went. Year 11 and Year 13 students can begin with those topics.",
+      },
+      {
+        period: "13 January 2027",
+        title: "UCAS Deadline",
+        description:
+          "Applying to UK universities? Send your application by this date for equal consideration on most courses.",
+      },
+      {
+        period: "May to June",
+        title: "Main Exams",
+        description:
+          "Revision, past papers and timed practice take over, so finishing on time becomes the goal.",
+      },
+      {
+        period: "October to November",
+        title: "Resit Series",
+        description:
+          "A better IGCSE or A Level maths grade starts with the topics that cost you marks, so that's where we begin.",
+      },
+    ],
+  },
+  privateTutors: {
+    subHeading: "Hassle-free Tutoring",
+    title: "What You Get with Our Private Tutors in Dubai",
+    description:
+      "Focused one-to-one tutoring built around how your child learns best, with flexible timings and full curriculum coverage.",
+    items: [
+      {
+        period: "01",
+        title: "Custom Study Plan",
+        description:
+          "Every plan starts with one-on-one tutoring built around how your child learns best. Your tutor works at their pace, clears up tricky topics and builds confidence lesson by lesson.",
+      },
+      {
+        period: "02",
+        title: "Grade Boost",
+        description:
+          "Stuck on one topic? Our tutors find the gaps and fix them with focused practice. Whether you need a maths tutor in Dubai or a physics tutor in Dubai, you'll see progress you can measure.",
+      },
+      {
+        period: "03",
+        title: "Exam Preparation",
+        description:
+          "Past papers, time management and focused revision, all in one place. We prepare students for IGCSE, A Level and IBDP exams, so they walk in calm and ready.",
+      },
+      {
+        period: "04",
+        title: "Flexible Scheduling",
+        description:
+          "Pick session times that fit around school, activities and family life. Lessons run online or in person at our Sheikh Zayed Road and JLT centres, and timings can change when your week does.",
+      },
+      {
+        period: "05",
+        title: "Goodies for Achievers",
+        description:
+          "Hard work deserves a pat on the back. We celebrate effort and progress with small rewards and surprises, which keeps younger students motivated and looking forward to their next lesson.",
+      },
+      {
+        period: "06",
+        title: "Covering Curricula",
+        description:
+          "From foundation to advanced level, our tutors cover IB, IGCSE, British, and homeschooling support. Not sure we teach yours? Book a free demo class and ask us.",
+      },
+    ],
+  },
+  tutorsDubai: {
+    subHeading: "Timing Guide",
+    title: "Not Sure If It's Too Early or Too Late? Start Here",
+    description:
+      "Tuition in Dubai works best when it begins before the pressure does. Here is a simple guide by year group.",
+    items: [
+      {
+        period: "Year 10 to 11",
+        title: "IGCSE",
+        description:
+          "Begin at the start of the exam year and build steadily, rather than rushing at the end. Starting in Year 10 gives even more room.",
+      },
+      {
+        period: "July and August",
+        title: "Summer before Year 12",
+        description:
+          "A six-week course in July and August gives students 24+ hours of head start, so the jump to AS Level feels smaller.",
+      },
+      {
+        period: "September or October",
+        title: "Year 12",
+        description:
+          "Joining at the start of AS gives time to settle in. Most students who join in October stay through Year 13.",
+      },
+      {
+        period: "After autumn mocks",
+        title: "Year 13",
+        description:
+          "Predicted grades arrive, and targets become clear. UCAS deadlines fall on 14 January, or 15 October for Oxbridge and medicine.",
+      },
+      {
+        period: "Final year",
+        title: "Grade 12 (IB Diploma)",
+        description:
+          "Start at the beginning of the final year with IBDP tutors in Dubai to leave room for internal assessments, the Extended Essay and exam technique.",
+      },
+      {
+        period: "2–3 months before",
+        title: "Late Exam Prep",
+        description:
+          "It is not too late. The focus moves to exam technique and the topics that carry the most marks.",
+      },
+    ],
+  },
+  ap: {
+    subHeading: "AP YEAR PLANNING",
+    title: "When to Start AP Tutoring in Dubai",
+    description:
+      "AP exams happen in May, so the months leading up to them are what really count toward your score. The 2027 exams run from May 3 to 7 and May 10 to 14, with late testing from May 17 to 21. Here's what a typical AP year looks like, and where tutoring fits in.",
+    items: [
+      {
+        period: "August to September",
+        title: "Start with the term",
+        description:
+          "Classes begin as the new school year does. You learn each unit alongside school and build a weekly routine early. Our full-year group programme starts here.",
+      },
+      {
+        period: "October to November",
+        title: "Build the base",
+        description:
+          "First unit tests come in. Any gaps from earlier years show up now, and they are much easier to fix in October than in March.",
+      },
+      {
+        period: "December to January",
+        title: "Mid-year check",
+        description:
+          "The winter break is a good time for a first full practice paper. Students who join late can start our intensive programme in January.",
+      },
+      {
+        period: "February to March",
+        title: "Exam-style practice",
+        description:
+          "We move from learning content to answering it. Timed free-response questions become a regular part of every week.",
+      },
+      {
+        period: "April",
+        title: "Final revision",
+        description:
+          "Full mock exams and targeted fixes. You practise in the format your exam will use: typed answers for fully digital subjects, handwritten free-response answers for hybrid ones.",
+      },
+      {
+        period: "May",
+        title: "Exam weeks",
+        description:
+          "Exams run May 3 to 7 and May 10 to 14, 2027. Start times have changed in some locations for 2027, so confirm yours with your school's AP coordinator.",
+      },
+    ],
+  },
+  spanish: {
+    subHeading: "Spanish study planner",
+    title: "Plan Your Spanish Classes Before Exam Pressure Builds",
+    description:
+      "Languages grow slowly, so an early start gives you room to practise without rushing.",
+    items: [
+      {
+        period: "Before term gets busy",
+        title: "Take a first look",
+        description:
+          "Try a free demo class and talk through what you find hard in Spanish.",
+      },
+      {
+        period: "IB DP1",
+        title: "Start your oral work early",
+        description:
+          "IB students gain the most by starting in DP1, as the Individual Oral comes before the final year.",
+      },
+      {
+        period: "September to October",
+        title: "Find your starting point",
+        description:
+          "Share your level and goals, so your lessons can be shaped around you.",
+      },
+      {
+        period: "November to January",
+        title: "Get ready for mocks and exams",
+        description:
+          "A-Level students should join before mocks. IGCSE and GCSE students need three to six months, and AP students should start by early January.",
+      },
+      {
+        period: "March to April",
+        title: "Practise out loud",
+        description:
+          "Rehearse with mock orals timed to the real speaking test.",
+      },
+      {
+        period: "May to June",
+        title: "Sit your exams calmly",
+        description:
+          "Revise with past papers and listening audio from your exam board.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -356,6 +596,163 @@ export const startStepsConfig = {
       },
     ],
   },
+  maths: {
+    subHeading: "How to Start",
+    title: "Start Maths Tuition in Three Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Choose your course, such as IB, IGCSE/GCSE, A Level or AP, and send us your details. Free study resources come with it.",
+      },
+      {
+        number: "2",
+        title: "Take a maths diagnostic",
+        text: "Your tutor goes through recent classwork and past paper attempts to find where marks are slipping.",
+      },
+      {
+        number: "3",
+        title: "Begin your lessons",
+        text: "Learn with a maths tutor at our DIFC or JLT centre, or take one-to-one classes online. Sessions usually run 60 minutes a week in term time, and 90 minutes during exam preparation.",
+      },
+    ],
+  },
+  privateTutors: {
+    subHeading: "How It Works",
+    title: "Start Learning with the Right Tutor in 3 Easy Steps",
+    ctaText: "Book a Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Choose your subject",
+        text: "Pick from Maths, Physics, Chemistry, Biology, Economics, English and more. Need a maths tutor in Dubai or a physics tutor in Dubai? Our qualified tutors know your curriculum, whether it's IGCSE, A Level or IBDP.",
+      },
+      {
+        number: "2",
+        title: "Fill in a short form",
+        text: "No long sign-up. Share your child's subject, year, curriculum and preferred timings in under five minutes. Ask us about flexible scheduling and cost per hour at the same time.",
+      },
+      {
+        number: "3",
+        title: "Start with a free demo",
+        text: "We match your child with the right private tutor in Dubai. Try a free demo class first, then follow a tailored learning plan with one-to-one tutoring, online or at our Sheikh Zayed Road and JLT centres.",
+      },
+    ],
+  },
+  privateTutorsBenefits: {
+    subHeading: "Focused help. Faster progress.",
+    title: "Benefits of Choosing a Private Tutor in Dubai",
+    steps: [
+      {
+        number: "1",
+        title: "Attention that's all your child's",
+        text: "Your child can ask anything and learn at their own pace.",
+      },
+      {
+        number: "2",
+        title: "Lessons built around their needs",
+        text: "Your tutor focuses on exactly where your child is stuck.",
+      },
+      {
+        number: "3",
+        title: "Confidence that carries into exams",
+        text: "Regular practice and honest feedback help students feel prepared.",
+      },
+    ],
+  },
+  tutorsDubai: {
+    subHeading: "Getting Started",
+    title: "From First Call to First Lesson in Three Steps",
+    ctaText: "Book a Free Demo Class",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Tell us about your child",
+        text: "Share the curriculum, year group and subjects on our enquiry form.",
+      },
+      {
+        number: "2",
+        title: "Try a free demo class",
+        text: "Our team calls within one working day, recommends a tutor and books your demo, online or at one of our centres.",
+      },
+      {
+        number: "3",
+        title: "Start your study plan",
+        text: "If the demo works, we set up a study plan and schedule. There is no pressure to commit on the call.",
+      },
+    ],
+  },
+  ap: {
+    subHeading: "HOW TO START",
+    title: "Getting Started With AP Tuition Is Simple",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Just fill in the form, or drop us a message on WhatsApp at +971 58 858 9958. Choose a day and time that works for you. Parents can sit in too, if they like. And once the demo is over, you're under no pressure to sign up.",
+      },
+      {
+        number: "2",
+        title: "Take a quick diagnostic test",
+        text: "In that first session, you'll do a short test so we can see where you are right now. After that, we sit down and chat about the AP subjects you're taking, the scores you're hoping for and the topics that feel tricky.",
+      },
+      {
+        number: "3",
+        title: "Walk away with your study plan",
+        text: "By the end, you'll have a clear plan for the whole year. It covers whether weekly group classes or one-on-one sessions suit you better, when your mock exams will happen and how we'll build up your free-response practice bit by bit. We'll also go over the fees with you during the demo call, so there are no surprises later.",
+      },
+    ],
+  },
+  spanish: {
+    subHeading: "How to start",
+    title: "Your First Lesson Is Only Three Small Steps Away",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "1",
+        title: "Book a free demo class",
+        text: "Tell us your school year, exam board and what worries you most. Pick a time for your free demo class.",
+      },
+      {
+        number: "2",
+        title: "Check your level",
+        text: "A short diagnostic test helps your tutor see where to begin.",
+      },
+      {
+        number: "3",
+        title: "Follow your study plan",
+        text: "Attend your lessons, practise between them and watch your confidence build.",
+      },
+    ],
+  },
+  physicsBenefits: {
+    subHeading: "Why It Works",
+    title: "Benefits of Learning with Our Physics Tutors in Dubai",
+    steps: [
+      {
+        number: "1",
+        title: "Better Understanding",
+        text: "Difficult concepts become clear, simple, and easy to apply in exams.",
+      },
+      {
+        number: "2",
+        title: "Higher Grades",
+        text: "Targeted practice and feedback help you score higher with confidence.",
+      },
+      {
+        number: "3",
+        title: "Flexible Learning",
+        text: "Choose home or online lessons that fit your schedule and pace.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -417,6 +814,66 @@ export const courseGalleryConfig = {
     description:
       "Get a closer look at our homeschooling programmes. See how our homeschool tutors in Dubai keep lessons clear, guide practice, and build student confidence across IGCSE, A-Levels, and AP.",
     dialogLabel: "Homeschooling photo gallery",
+    images: courseGalleryImages,
+  },
+  maths: {
+    id: "maths-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "Inside Our",
+    titleHighlight: "Maths Classes",
+    description:
+      "Here's a look at maths tuition at Ignite. Lessons are hands-on: you work through problems with your tutor and practise past paper questions, so you're doing far more than listening. Join us at DIFC or JLT, or learn online.",
+    dialogLabel: "Maths classes photo gallery",
+    images: courseGalleryImages,
+  },
+  privateTutors: {
+    id: "private-tutors-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Private Tutoring Sessions",
+    description:
+      "Step into our classrooms and see how homeschooling tutors in Dubai turn difficult topics into clear, confident learning. Real lessons, real students and real progress, every single session.",
+    dialogLabel: "Private tutoring sessions photo gallery",
+    images: courseGalleryImages,
+  },
+  tutorsDubai: {
+    id: "tutors-dubai-gallery",
+    subHeading: "Life at Ignite Training Institute",
+    titlePrefix: "Step Inside Our",
+    titleHighlight: "Classrooms",
+    description:
+      "Small groups of three to six, one-to-one lessons when a subject needs extra care, and live online sessions with interactive whiteboards and recordings to revise from. Whether your child studies in person or through online tutoring in the UAE, the focus stays on understanding and steady progress.",
+    dialogLabel: "Ignite Training Institute classrooms photo gallery",
+    images: courseGalleryImages,
+  },
+  ap: {
+    id: "ap-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "AP Classes",
+    description:
+      "Small groups, a tutor at the board, and students working through problems together. That is what an AP class looks like at our Ignite Training Institute, whether you join us at DIFC, in JLT or live online.",
+    dialogLabel: "AP classes photo gallery",
+    images: courseGalleryImages,
+  },
+  spanish: {
+    id: "spanish-gallery",
+    subHeading: "Life at Ignite",
+    titlePrefix: "Step Inside the Space Where Your",
+    titleHighlight: "Spanish Grows",
+    description:
+      "Learning Spanish in Dubai feels easier in a friendly place. Take a look at our classrooms and the people you will see each week.",
+    dialogLabel: "Spanish classes photo gallery",
+    images: courseGalleryImages,
+  },
+  physics: {
+    id: "physics-gallery",
+    subHeading: "Life at Ignite",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Physics Classes",
+    description:
+      "See how focused lessons, guided practice, and collaborative learning help our physics students build confidence and improve their grades.",
+    dialogLabel: "Physics classes photo gallery",
     images: courseGalleryImages,
   },
 };

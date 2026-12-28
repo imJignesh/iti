@@ -10,6 +10,7 @@ export default function SubjectCard({ config = {} }) {
     titleVariant,
     titleMobileBreak = false,
     description = "",
+    footerText = "",
     subjectRows = [],
     titleTag = "h2",
     bubbleTag = "div",
@@ -46,11 +47,12 @@ export default function SubjectCard({ config = {} }) {
       className="fade-in-section subjects-card1-section"
       style={{ "--reveal-delay": "0.2s" }}
     >
-      <div className="text-center mb-md-5 mb-4 fade-in-section"
-        data-scroll
-        data-scroll-class="is-inview"
-        data-scroll-repeat
-        style={{ "--reveal-delay": "0.2s" }}>
+      <div className="container">
+        <div className="text-center mb-md-5 mb-4 fade-in-section"
+          data-scroll
+          data-scroll-class="is-inview"
+          data-scroll-repeat
+          style={{ "--reveal-delay": "0.2s" }}>
         <div className="testHeadings">
           <div
             data-scroll
@@ -130,13 +132,15 @@ export default function SubjectCard({ config = {} }) {
                 background: "#233467",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
+                maxWidth: "760px",
                 "--reveal-delay": "0.2s",
                 fontSize: "1rem",
-                lineHeight: isMobile ? "1.3" : "1.2",
+                lineHeight: isMobile ? "1.5" : "1.5",
               }}>
               {description}
             </p>
           )}
+        </div>
         </div>
       </div>
       <div className="container">
@@ -216,6 +220,24 @@ export default function SubjectCard({ config = {} }) {
             </div>
           </div>
         </div>
+        {footerText && (
+          <p
+            className="mx-auto text-center fade-in-section"
+            data-scroll
+            data-scroll-class="is-inview"
+            data-scroll-repeat
+            style={{
+              color: "#233467",
+              maxWidth: "760px",
+              margin: "24px auto 0",
+              fontSize: "1rem",
+              lineHeight: "1.6",
+              "--reveal-delay": "0.2s",
+            }}
+          >
+            {footerText}
+          </p>
+        )}
       </div>
       <style jsx>{`
         /* Subject Section  */

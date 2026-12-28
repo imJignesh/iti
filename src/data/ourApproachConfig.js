@@ -110,20 +110,20 @@ export const getOurApproachData = (key) => {
       ],
     },
     ap: {
-      title: "How We Make AP Learning Truly",
-      highlightText: "Tailored Effective",
+      title: "How We Make AP Learning Work",
+      highlightText: "for You",
       items: [
         {
           heading: "TRAINING",
-          text: "Expert-led classes to clarify concepts & strengthen foundations.",
+          text: "Your tutor teaches each unit from the College Board course framework, so the concepts make sense before the practice questions start.",
         },
         {
-          heading: "RESOURCES",
-          text: "Comprehensive guides that aid effective self-study & revision.",
+          heading: "FREQUENCY",
+          text: "Weekly classes through the school year keep revision steady. It is far easier than trying to cover a whole course in April.",
         },
         {
           heading: "TESTING",
-          text: "Regular mock exams to monitor progress & refine exam skills.",
+          text: "Unit tests and full mock exams show exactly where marks are going missing. Your tutor then changes the plan around those gaps.",
         },
       ],
     },
@@ -196,6 +196,100 @@ export const getOurApproachData = (key) => {
         {
           heading: "TESTING",
           text: "Frequent assessments to track progress & boost performance.",
+        },
+      ],
+    },
+    maths: {
+      title: "How Our Maths Tuition",
+      highlightText: "Works",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "Your maths tutor explains each topic in simple words first, and then you solve questions together.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "Tailored study resources and past papers for your own exam board show you exactly what to revise.",
+        },
+        {
+          heading: "TESTING",
+          text: "Past paper questions are marked against the official mark scheme, and then your tutor goes through every mistake with you.",
+        },
+      ],
+    },
+    privateTutors: {
+      subHeading: "Focused help. Faster progress.",
+      title: "Benefits of Choosing a Private Tutor in",
+      highlightText: "Dubai",
+      items: [
+        {
+          heading: "Attention that's all your child's",
+          text: "Your child can ask anything and learn at their own pace.",
+        },
+        {
+          heading: "Lessons built around their needs",
+          text: "Your tutor focuses on exactly where your child is stuck.",
+        },
+        {
+          heading: "Confidence that carries into exams",
+          text: "Regular practice and honest feedback help students feel prepared.",
+        },
+      ],
+    },
+    tutorsDubai: {
+      subHeading: "Our Approach",
+      title: "Three Habits Behind Every Grade We",
+      highlightText: "Help Lift",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "Expert-led sessions focus on understanding each concept, not memorising it.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "Study material matched to the curriculum gives your child something solid to revise from.",
+        },
+        {
+          heading: "TESTING",
+          text: "Frequent assessments show what is improving and what needs more work.",
+        },
+      ],
+    },
+    spanish: {
+      subHeading: "Our approach",
+      title: "Lessons Built Around How You Actually",
+      highlightText: "Learn",
+      items: [
+        {
+          heading: "Teaching",
+          text: "One tutor works with you, at your pace, on the parts of Spanish you find hard.",
+        },
+        {
+          heading: "Study material",
+          text: "Study resources and past papers that match your own exam board.",
+        },
+        {
+          heading: "Practice tests",
+          text: "Full mock orals and past paper audio, so the real day feels familiar.",
+        },
+      ],
+    },
+    physics: {
+      subHeading: "Our Approach",
+      title: "A Smarter Way to Learn Physics in",
+      highlightText: "Dubai",
+      items: [
+        {
+          heading: "Step 1: Assess Your Level",
+          text: "Our private physics tutor checks your strengths, gaps, and exam goals first.",
+        },
+        {
+          heading: "Step 2: Build a Personalized Plan",
+          text: "We create a custom roadmap, whether you need an A-level physics tutor or an IB physics online tutor.",
+        },
+        {
+          heading: "Step 3: Teach, Practice, and Track",
+          text: "Your physics tutor in Dubai explains clearly, practices past papers, and shares regular progress updates.",
         },
       ],
     },

@@ -50,27 +50,29 @@ export const whatWeOfferData = {
     ]
   },
   "ap": {
-    heading: "Comprehensive Guidance For Every Academic",
+    subHeading: "WHAT SETS US APART",
+    heading: "Support at Every Step of Your AP Pathway",
+    fullHeading: true,
     steps: [
       {
         number: "01",
-        title: "SCHOOL OPTIONS",
-        description: "Discover schools that align with your core strengths & goals."
+        title: "AP SUBJECT CHOICES",
+        description: "Not sure which APs to take? We look at your intended degree and your school workload before suggesting subjects and how many to take."
       },
       {
         number: "02",
-        title: "IDEAL CURRICULUM",
-        description: "Choose the right-fit curriculum for lasting academic success."
+        title: "SCHOOL LOAD",
+        description: "AP exams fall in May, close to other high school exam periods. We help you balance AP revision with the rest of your timetable."
       },
       {
         number: "03",
-        title: "SUBJECT CHOICES",
-        description: "Choose subjects that match your career & higher education goals."
+        title: "CREDIT AND PLACEMENT",
+        description: "Every university sets its own AP policy. We show you how to check the score each one asks for, so you can set a realistic target."
       },
       {
         number: "04",
         title: "UNIVERSITY PATHWAYS",
-        description: "Map a clear, strategic path to top international universities."
+        description: "We connect your subjects and score goals to the universities on your list, in the US and elsewhere."
       }
     ]
   },
@@ -229,6 +231,141 @@ export const whatWeOfferData = {
         number: "04",
         title: "UNIVERSITY PATHWAYS",
         description: "Map a clear, strategic path to top international universities."
+      }
+    ]
+  },
+  "maths": {
+    subHeading: "BEYOND THE LESSON",
+    heading: "Maths Tutor Guidance for Course and University Choices",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Exam board and level",
+        description: "Lessons are matched to your IGCSE, A Level, IB or AP course."
+      },
+      {
+        number: "02",
+        title: "IB Maths AA or AI",
+        description: "Not sure which to pick? Our IB maths tutors help you compare the two."
+      },
+      {
+        number: "03",
+        title: "Exam planning",
+        description: "Work out when to start, so there's time for topics and past papers."
+      },
+      {
+        number: "04",
+        title: "University pathways",
+        description: "AA suits degrees like engineering, physics and mathematics, while AI suits fields like business, design and social sciences."
+      }
+    ]
+  },
+  "privateTutors": {
+    subHeading: "What More Do We Offer?",
+    heading: "Support That Goes Beyond the Lesson",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Choosing the right curriculum",
+        description: "Unsure whether IGCSE, A Level, IB or AP suits your child? We'll help you decide before you pick a private tutor in Dubai."
+      },
+      {
+        number: "02",
+        title: "Picking subjects",
+        description: "We help students choose subjects that fit their strengths and university plans."
+      },
+      {
+        number: "03",
+        title: "Exam registration guidance",
+        description: "We guide families through registration and deadlines, especially for homeschooling students and private candidates."
+      },
+      {
+        number: "04",
+        title: "What comes next",
+        description: "After IGCSEs, students can move on to A-level tutors in Dubai or IBDP tutors in Dubai."
+      }
+    ]
+  },
+  "tutorsDubai": {
+    subHeading: "Beyond Tuition",
+    heading: "Help With the Big Decisions, Not Just the Homework",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "School options",
+        description: "Find schools that suit your child's strengths and goals."
+      },
+      {
+        number: "02",
+        title: "Ideal curriculum",
+        description: "Choose the curriculum that fits where your child wants to go next."
+      },
+      {
+        number: "03",
+        title: "Subject choices",
+        description: "Pick subjects that match future career and university plans."
+      },
+      {
+        number: "04",
+        title: "University pathways",
+        description: "Plan a clear route to top universities worldwide. Enrolled students also receive UCAS personal statement guidance, and Ignite students have gone on to UCL, Edinburgh and Warwick."
+      }
+    ]
+  },
+  "spanish": {
+    subHeading: "More than lessons",
+    heading: "Extra Help for the Moments That Feel Difficult",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Course guidance",
+        description: "Not sure about Ab Initio or Language B? We check your level, and your school's IB coordinator confirms the choice."
+      },
+      {
+        number: "02",
+        title: "Mock orals",
+        description: "Practise the speaking test in its real timed format, then hear what to improve."
+      },
+      {
+        number: "03",
+        title: "Past paper practice",
+        description: "Get used to the accents, speed and question types before your exam."
+      },
+      {
+        number: "04",
+        title: "Other languages",
+        description: "We also have a French and English tutor in Dubai for students who need them."
+      }
+    ]
+  },
+  "physics": {
+    subHeading: "Our Physics Tutoring Services",
+    heading: "Learning Options That Fit Your Goals",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "One-to-One Home Tuition",
+        description: "Get a private physics tutor at your home anywhere in Dubai, with lessons shaped around your pace and syllabus."
+      },
+      {
+        number: "02",
+        title: "Online Physics Lessons",
+        description: "Learn from the best physics tutor through live online sessions, ideal for IB physics online tutor support from anywhere."
+      },
+      {
+        number: "03",
+        title: "Exam Preparation Support",
+        description: "Practice past papers, sharpen problem-solving, and build exam technique with an A level physics tutor who knows the mark scheme."
+      },
+      {
+        number: "04",
+        title: "Free Demo Class",
+        description: "Try a free demo class with a physics tutor in Dubai, meet your match, and start learning with confidence."
       }
     ]
   }

@@ -7,22 +7,38 @@ import SEO from "@/components/SEO";
 // Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
 
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
 import PhysicsTutorsChooseApp from '@/components/physics-tutoring/choose-app';
 import PhysicsTutorsSubjectSyllabus from '@/components/physics-tutoring/SubjectSyllabus';
-import PhysicsTutorsUsps from "@/components/physics-tutoring/Usps";
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
 const Trainers = dynamic(() => import("@/components/physics-tutoring/Trainers"));
-import PhysicsTutorsIgniteAchievements from '@/components/physics-tutoring/IgniteAchievements';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+} from '@/data/coursePageSectionsConfig';
 import PhysicsTutorsFAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
+
+const physicsReviews = getReviewsData("englishTutoring");
 //comment
 // Renamed main component: SubjectTutoring -> PhysicsTutorsInDubai
 const PhysicsTutorsInDubai = ({ headerHeight }) => {
@@ -53,56 +69,14 @@ const PhysicsTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Physics Courses And Boards Do Ignite's Tutors Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's Physics tutors in Dubai cover Cambridge IGCSE Physics (0625, and the 9-1 graded 0972), GCSE Physics (AQA, OCR, Edexcel), Cambridge International AS and A-Level Physics (9702), UK A-Level Physics boards, IB Physics (SL and HL, plus MYP Sciences), and the AP Physics courses from the College Board. Tutoring is matched to the exact board and level your school follows, since paper structures differ across them."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Changed In The New IB Physics Syllabus (First Exams 2025)?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "IB Physics was redesigned around five themes: Space, Time and Motion; The Particulate Nature of Matter; Wave Behaviour; Fields; and Nuclear and Quantum Physics. The optional topics were removed and astrophysics was dropped, so every SL and HL student now studies the same core. The standalone Paper 3 was removed and its experimental and data-analysis questions absorbed into Paper 1B. The Internal Assessment remains worth 20%."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Ignite's Tutors Support The IB Physics Internal Assessment?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The IB Physics Internal Assessment is a scientific investigation worth 20% of the final grade, with a 3,000-word limit. Our tutors help students choose a focused research question, design a method that produces measurable data, handle uncertainties and error analysis correctly, and write the evaluation against the IB criteria. The most common mark loss is a vague research question or weak treatment of uncertainties, so we settle both early."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can A Tutor Help With Both Physics And Maths Together?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes, and it is one of the most common requests we get. Physics marks are often lost on the maths, not the physics, so rearranging equations, handling units, and working with vectors and graphs hold students back even when they understand the concept. Many students book a physics and maths tutor in Dubai to fix both at once, since the algebra and trigonometry behind A-Level and IB Physics overlap directly with their maths course."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Private Physics Tutoring Sessions In Dubai Available Online Or In Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through problems, diagrams, and past paper questions. Most students searching for a physics tutor near me use both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Should A Student Start Physics Tutoring Before Their Board Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Physics, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment runs across the course. AP Physics students need at least four months before the May exams. Earlier starts let us spread problem-solving practice, practical work, and past papers across the full preparation arc."
-                    }
+            "mainEntity": faqSections.physics.faqData.map(({ question, answer, schemaAnswer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": schemaAnswer || (typeof answer === "string" ? answer : "")
                 }
-            ]
+            }))
         },
         {
             "@context": "https://schema.org/",
@@ -229,7 +203,7 @@ const PhysicsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <PhysicsTutorsChooseApp />
+                        <OurApproach config={getOurApproachData('physics')} />
                     </section>
                 </LazySection>
 
@@ -241,7 +215,22 @@ const PhysicsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <PhysicsTutorsChooseApp />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('physics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <ReviewsSection
+                            testimonials={physicsReviews}
+                            title="What Students and Parents Say About Our Physics Tutors"
+                        />
                     </section>
                 </LazySection>
 
@@ -253,13 +242,38 @@ const PhysicsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
-                        <PhysicsTutorsIgniteAchievements />
+                        <CourseGallery config={getCourseGalleryData('physics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('physics')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('physics')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <PhysicsTutorsUsps />
+                        <OurPromise config={getOurPromiseData('physics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <StartSteps config={getStartStepsData('physicsBenefits')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <CourseCentres
+                            title="Physics Tutoring Centres Across Dubai"
+                            intro="Join in-person AS and A Level physics classes at our Dubai centres."
+                        />
                     </section>
                 </LazySection>
 

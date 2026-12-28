@@ -15,7 +15,7 @@ export default function OurApproach({ config = {} }) {
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-  const { title = "", highlightText = "", description = "", items = [] } = config;
+  const { subHeading = "OUR APPROACH", title = "", highlightText = "", description = "", items = [] } = config;
 
   return (
     <div
@@ -33,7 +33,7 @@ export default function OurApproach({ config = {} }) {
         style={{ maxWidth: "1140px", "--reveal-delay": "0.15s" }}
       >
         <div className="curriculumSubSection">
-          <div className="SubHeading testSubheading eyebrowTag">OUR APPROACH</div>
+          <div className="SubHeading testSubheading eyebrowTag">{subHeading}</div>
           <div className="testHeadings">
             <h2
               data-scroll

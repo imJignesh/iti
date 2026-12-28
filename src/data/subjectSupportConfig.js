@@ -186,35 +186,67 @@ export const subjectSupportConfig = {
     ]
   },
   ap: {
+    subHeading: "COURSES",
     courseTitle: "Tailored AP",
+    heading: "AP Courses Built Around Your School Year",
     accordionItems: [
       {
-        title: "AP Full Syllabus Preparation In Groups",
+        title: "AP Full Syllabus Group Classes",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Full AP syllabus coverage under the expert's guidance",
-          "Weekly structured classes aligned with the academic calendar",
-          "Extensive use of in-house customized resources",
-          "Strategic preparation through regular mock exam series",
-          "Performance tracking with personalized reviews and feedback",
-          "Ideal for students pursuing AP courses in school"
+          "Full AP syllabus covered, unit by unit",
+          "Weekly classes that follow the school calendar",
+          "Ignite Training Institute's own notes and worksheets",
+          "Mock exam series and regular feedback",
+          "A good fit for students taking AP courses at school"
         ],
-        description: "A 9-month program running from August to May, offering consistent support alongside the schooling year. With 70+ hours of in-depth training in the chosen subjects, we offer group / one-on-one learning opportunities in weekly sessions conducted both in-person and online."
+        description: "A nine-month programme that runs from August to May next to your school timetable. You get 70+ hours of teaching in your chosen subject, with weekly sessions in small groups, online or in person."
       },
       {
-        title: "One-On-One Tutoring For Advanced Placements",
+        title: "One-on-One AP Tutoring",
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Ongoing academic support throughout the AP calendar",
-          "Personalized subject lessons and flexible scheduling",
-          "One-on-one attention to match individual learning styles",
-          "Progress tracking through regular review and feedback",
-          "Extensive use of in-house customized resources",
-          "Consistent evaluation with unit-wise tests and mock exams"
+          "Lessons planned around your subject and your target score",
+          "Flexible timings",
+          "Unit tests and mock exams throughout the year",
+          "Regular reviews so you can see your progress"
         ],
-        description: "Our year-round AP-focused course is thoughtfully designed around each student's unique academic goals. It begins with a diagnostic test to assess current strengths and areas of improvement, ensuring a fully customized learning plan that moves at the student's pace."
+        description: "A year-round course built around your goals. It starts with a diagnostic test, so we know your strong areas and weak ones before the first lesson. After that, the plan moves at your pace."
+      },
+      {
+        title: "AP Intensive Revision (January to April)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A good fit if your school has already covered most of the syllabus",
+          "Finishes before the AP exam window in May",
+          "Can be started after a free demo class"
+        ],
+        description: "For students who start later in the year. Over three to four months, we focus on the topics that carry the most marks, plus timed practice and mock exams."
+      },
+      {
+        title: "Pre-AP Foundation Sessions",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Part of our AP support for Grade 11 to 12 students",
+          "Sits alongside the full syllabus and one-on-one AP courses",
+          "Can be started after a free demo class"
+        ],
+        description: "For students who want a firmer base before an AP course begins. We work on the core skills the course will lean on, so the first weeks feel less steep."
+      },
+      {
+        title: "Online AP Classes",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Available as an alternative to in-person classes at the DIFC and JLT centres",
+          "Taught through our institute’s AP programme, so you can choose the format that suits you",
+          "Can be started after a free demo class"
+        ],
+        description: "Live online classes for students anywhere in the UAE. You get shared digital whiteboards and the same diagnostic and mock exam process as our centre classes."
       }
     ]
   },
@@ -345,6 +377,188 @@ export const subjectSupportConfig = {
           "Support for students transitioning from an accredited online school"
         ],
         description: "A structured programme with the accountability of a classroom, without enrolling in a traditional school. Small groups of 3 to 6 students."
+      }
+    ]
+  },
+  maths: {
+    subHeading: "COURSES",
+    heading: "Choose Your Maths Tuition Course in Dubai",
+    accordionItems: [
+      {
+        title: "Private Math Tutor in Dubai for One-to-One Lessons",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A diagnostic before lessons begin",
+          "Tailored study resources for your board",
+          "Flexible timings, online or in person",
+          "Progress tracking and regular tutor feedback"
+        ],
+        description: "Lessons run at your pace. We check what you already know with a diagnostic, then plan around your school topics and exam dates."
+      },
+      {
+        title: "IGCSE and GCSE Maths Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Core and Extended content covered",
+          "Exam-style questions and past papers",
+          "Answers marked against the board mark scheme",
+          "Online or at our DIFC and JLT centres"
+        ],
+        description: <>Year 10 and Year 11 students prepare for Cambridge IGCSE (0580), Edexcel International (4MA1) or Additional Maths (0606). See our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE maths tutors</a>.</>
+      },
+      {
+        title: "A Level Maths Tutors for AS and A2",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "AS and A2 topics taught step by step",
+          "Board-specific past paper practice",
+          "Mark scheme guidance on how marks are won",
+          "Feedback on every mistake"
+        ],
+        description: <>Year 12 and Year 13 students work with tutors who know Cambridge (9709), Edexcel IAL, AQA and OCR. Meet our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level maths tutors</a>.</>
+      },
+      {
+        title: "IB Maths Tutors for AA and AI",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "AA and AI guidance matched to your degree plans",
+          "SL and HL support",
+          "An early start in DP1 to spread the workload",
+          "Past paper practice as exams near"
+        ],
+        description: <>Tutoring covers Analysis and Approaches or Applications and Interpretation, at SL and HL, as well as <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>MYP maths</a>. Not sure which route fits? Our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB maths tutors</a> can help you choose.</>
+      },
+      {
+        title: "AP Maths Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "At least four months of preparation before May",
+          "Topic practice followed by exam-style questions",
+          "Clear step-by-step explanations",
+          "Online or in-person lessons"
+        ],
+        description: <>AP students work through calculus, statistics and problem solving with tutors who plan around the May exams. Explore <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP Calculus and Statistics tutors</a>.</>
+      }
+    ]
+  },
+  tutorsDubai: {
+    subHeading: "Courses",
+    heading: "Pick the Programme That Fits Your Child's Curriculum",
+    accordionItems: [
+      {
+        title: "01. IB (MYP and IBDP)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Support for Internal Assessments, the Extended Essay and Theory of Knowledge (TOK)",
+          "Tutors who follow the current IB syllabus and assessment criteria",
+          "One-to-one lessons, or small groups of 2 to 4 students at a similar level",
+          "A diagnostic in the first session for students switching curricula or joining mid-year",
+          "Live online sessions with interactive whiteboards and recordings"
+        ],
+        description: <>Our tutors for IB support students at both stages. <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IB MYP tutors in Dubai</a> help students build a strong foundation and apply concepts to real-world contexts. For the Diploma, tutors guide students through all six subject groups at Standard and Higher Level, including Maths AA and AI, the sciences, Economics, Business Management, languages and Psychology.</>
+      },
+      {
+        title: "02. British Curriculum (IGCSE and A-Levels)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Tutors matched to your child's exact exam board",
+          "A diagnostic test first for one-to-one lessons, so teaching starts at the right point",
+          "Unit-wise worksheets, regular unit tests and full mock exams under real test conditions",
+          "Paper review sessions that show where marks were lost",
+          "Extra options: a six-week AS summer head start and an October/November resit programme"
+        ],
+        description: <>We support Cambridge and Edexcel IGCSE with specialist <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>. For AS and A2, <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a> cover CAIE, Pearson Edexcel and Oxford AQA. Students can choose one-to-one lessons all year, or a small group of 3 to 6 in a 10-month programme with over 70 hours of teaching.</>
+      },
+      {
+        title: "03. Homeschooling (Private Candidates)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Subject specialists for the exact syllabus and exam technique each paper needs",
+          "Help with subject selection and study planning",
+          "Guidance on exam registration",
+          "Online and in-person tutoring"
+        ],
+        description: <>Studying outside school means sitting the same externally assessed exams as school students, as a private candidate. Our <a href="/courses/homeschooling-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>homeschooling tutors in Dubai</a> support private candidates across IGCSE and A-Levels, on both Cambridge and Edexcel boards.</>
+      },
+      {
+        title: "04. Standardised Tests (ACT, AP and UCAT)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "ACT: content review, strategies and exam-specific practice across every section",
+          "AP: a 9-month group programme (August to May) with 70+ hours of teaching, or year-round one-to-one lessons that begin with a diagnostic test",
+          "AP: weekly classes that follow the school calendar, in-house resources and regular mock exam series",
+          "AP: performance tracking with personal feedback",
+          "Online or in-person formats"
+        ],
+        description: <>Our <a href="/act-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>ACT tutors in Dubai</a> cover English, Mathematics, Reading, Science and the optional Writing section. Our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutors in Dubai</a> teach Grade 11 and 12 students across subjects such as Calculus, Biology, Chemistry, Physics, Economics and Psychology. Our UCAT tutors in Dubai support medical school applicants.</>
+      }
+    ]
+  },
+  spanish: {
+    subHeading: "Courses",
+    heading: "Find the Spanish Language Course That Matches Your School Paper",
+    accordionItems: [
+      {
+        title: "One-to-one Spanish lessons",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A tutor who focuses only on you",
+          "Starts with a diagnostic check of your level",
+          "Taken at our centres, or as online Spanish classes with the same lesson structure"
+        ]
+      },
+      {
+        title: "IB Spanish: MYP, Ab Initio and Language B",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Ab Initio (SL) for students who are new to the language",
+          "Language B (SL and HL) for those who have studied it for some years",
+          "Regular practice for the individual oral, alongside our wider support from IBDP tutors in Dubai"
+        ],
+        description: <>Prepare for MYP, Ab Initio, and Language B with specialist <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a>.</>
+      },
+      {
+        title: "IGCSE and GCSE Spanish",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge IGCSE (0530) and Pearson Edexcel International GCSE (4SP1)",
+          "Work on listening, reading, speaking and writing",
+          "Students taking more subjects can also meet our IGCSE tutors in Dubai"
+        ],
+        description: <>Students taking more subjects can also meet our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>.</>
+      },
+      {
+        title: "AS and A Level Spanish",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge International AS and A Level",
+          "Structured conversation and mock practice for the A Level oral",
+          "Sits well with help from our A Level tutors in Dubai"
+        ],
+        description: <>Sits well with help from our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "AP Spanish Language and Culture",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Follows the College Board course",
+          "Mock practice for the AP speaking tasks",
+          "Best started at least four months before the May exam"
+        ]
       }
     ]
   }
