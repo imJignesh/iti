@@ -58,7 +58,7 @@ export default function GmbFindUs() {
           <aside className="mapCard" aria-label="JLT centre map">
             <iframe
               title="Map showing Tiffany Tower in Cluster W, Jumeirah Lake Towers"
-              src="https://www.google.com/maps?q=Tiffany+Tower+Cluster+W+Jumeirah+Lake+Towers+Dubai&output=embed"
+              src="https://www.google.com/maps?cid=5302559779513017463&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
