@@ -9,7 +9,7 @@ export const sideBySideConfigs = {
     description: "Each achievement reflects the progress, effort, & outcomes we've built with our IB students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         color: "teal-text"
@@ -45,7 +45,7 @@ export const sideBySideConfigs = {
     description: "Each accomplishment highlights the dedication & success our students have achieved through the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward success",
         color: "teal-text"
@@ -81,7 +81,7 @@ export const sideBySideConfigs = {
     description: "Each achievement reflects the progress, effort, & outcomes we've built with our IB students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         color: "teal-text"
@@ -118,7 +118,7 @@ export const sideBySideConfigs = {
     description: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         color: "teal-text"
@@ -155,7 +155,7 @@ export const sideBySideConfigs = {
     description: "Behind every achievement at our institute is a student who grew in confidence and skill with one-on-one tutoring.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in driving long-term student progress",
         color: "teal-text"
@@ -191,9 +191,9 @@ export const sideBySideConfigs = {
     description: "Every number below comes from students we have taught in Dubai, one lesson and one exam at a time.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years in Dubai's Classrooms",
-        description: "Over ten years of teaching students for IB, IGCSE, A-Level and AP.",
+        description: "Over 12 years of teaching students for IB, IGCSE, A-Level and AP.",
         color: "teal-text"
       },
       {
@@ -227,7 +227,7 @@ export const sideBySideConfigs = {
     description: "Every achievement at Ignite represents the progress & academic growth our students have achieved over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward success",
         color: "teal-text"
@@ -263,7 +263,7 @@ export const sideBySideConfigs = {
     description: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         color: "teal-text"
@@ -299,9 +299,9 @@ export const sideBySideConfigs = {
     description: "Real experience should sit behind the lessons when you pick a math tutor. Here's what Ignite has built over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years of Experience",
-        description: "Over ten years of guiding students with their studies.",
+        description: "Over 12 years of guiding students with their studies.",
         color: "teal-text"
       },
       {
@@ -371,7 +371,7 @@ export const sideBySideConfigs = {
     description: "These numbers cover Ignite as a whole, across all the subjects we teach.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years of experience",
         description: "A long record of guiding school students.",
         color: "teal-text"
@@ -407,7 +407,7 @@ export const sideBySideConfigs = {
     description: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         color: "teal-text"
