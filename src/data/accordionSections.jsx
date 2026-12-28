@@ -1670,7 +1670,7 @@ export const accordionSections = {
   "maths": {
     title: "Expert Maths Tutor In Dubai UAE For Academic Confidence",
     subtitle: (
-      <>Ignite Training Institute offers expert Maths tutors in Dubai who provide focused guidance tailored to each student’s level. Whether you're catching up or aiming to excel, our tutors help strengthen your core concepts and problem-solving skills. We ensure students build confidence in Maths through step-by-step support and targeted strategies. With a deep understanding of school and international curricula, we make complex topics simple and engaging. Our tutors adapt to different learning styles, making sessions productive and impactful. Join hundreds of students across Dubai who’ve boosted their grades with our expert maths support.</>
+      <>Ignite Training Institute offers expert Maths tutors in Dubai who provide focused guidance tailored to each student’s level. Whether you're catching up or aiming to excel, our tutors help strengthen your core concepts and problem-solving skills. We ensure students build confidence in Maths through step-by-step support and targeted strategies. With a deep understanding of school and international curricula, we make complex topics simple and engaging. Our tutors adapt to different learning styles, making sessions productive and impactful. Join 2600+ students across Dubai who’ve boosted their grades with our expert maths support.</>
     ),
     content: (
       <>

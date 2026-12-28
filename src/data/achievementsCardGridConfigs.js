@@ -183,7 +183,7 @@ export const cardGridConfigs = {
       {
         number: "12+",
         title: "Years Of Experience",
-        description: "A decade of helping students through IGCSE exams.",
+        description: "12+ years of helping students through IGCSE exams.",
         bgImage: "/assets/linear1.webp",
         gradient: ["#00A491", "#003E37"],
         color: "teal-text"
