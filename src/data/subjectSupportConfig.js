@@ -561,6 +561,77 @@ export const subjectSupportConfig = {
         ]
       }
     ]
+  },
+  bc: {
+    subHeading: "OUR TUTORING PROGRAMMES",
+    heading: "Find the Right British Curriculum Tutoring Programme",
+    accordionItems: [
+      {
+        title: "One-to-One British Curriculum Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Individual learning plans and flexible lesson timings",
+          "Diagnostic assessments that show where the gaps are",
+          "Subject help from KS3 right up to A-Level",
+          "Learning resources that match your exam board",
+          "Regular assessments with feedback made for the student"
+        ],
+        description: "Personal support for students in Years 8-13 who learn best with one-to-one attention. The tutor finds out where things are going wrong, then plans every lesson around the syllabus, the student's pace and their priorities."
+      },
+      {
+        title: "GCSE & IGCSE Year 10 Group Classes",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Sessions that follow the school year",
+          "Small groups of 3-6 students",
+          "Topic-wise worksheets and exam-style questions",
+          "Help getting ready for school tests and assessments",
+          "Ongoing feedback on how they're progressing"
+        ],
+        description: "Get a solid grip on the syllabus in the first year of GCSE or IGCSE. Our small-group classes help students keep up with what school is teaching and start building good revision habits well before Year 11."
+      },
+      {
+        title: "GCSE & IGCSE Final Exam Preparation",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Syllabus revision that covers everything",
+          "Past paper practice for your own exam board",
+          "Mock exams under real timed conditions",
+          "Tips on what questions ask for and how mark schemes work",
+          "Extra time on the topics that feel tough"
+        ],
+        description: "This one's for Year 11 students heading into their final examinations. We blend syllabus revision with timed practice and detailed paper reviews, so you can see exactly where marks are still up for grabs."
+      },
+      {
+        title: "AS-Level Year 12 Group Classes",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A structured programme that runs right through the academic year",
+          "Small-group subject tutoring",
+          "AS-Level exam preparation",
+          "Worksheets and learning materials that match your curriculum",
+          "Regular mock exams and performance reviews"
+        ],
+        description: "Moving from IGCSE to AS-Level isn't easy, since the content gets harder and teachers expect a lot more from you. Our Year 12 programme helps students settle in with steady teaching, problem-solving and assessment practice."
+      },
+      {
+        title: "A-Level Year 13 Group Classes",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Full coverage of the advanced A-Level syllabus",
+          "Exam-focused problem-solving sessions",
+          "Timed past papers and mock exams",
+          "Detailed feedback on your answers and exam technique",
+          "Academic support that fits your university plans"
+        ],
+        description: "This is for students who are finishing their A-Levels. We go through the advanced topics, build up your analytical skills and get you ready for the final papers, the ones that count towards university entry."
+      }
+    ]
   }
 };
 

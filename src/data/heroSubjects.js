@@ -41,36 +41,32 @@ export const subjectPages = {
   },
 
   "bc": {
-    title: "Succeed With Expert British<br /> Curriculum Tutors In UAE",
-    subtitle: "Boost Your University Prospects",
-    description: "At Ignite, we offer the best-suited support with British curriculum tutors for IGCSE & A-Levels. Our expert trainers are dedicated to guiding students towards exam success with a focused learning approach.",
+    eyebrowAboveTitle: true,
+    title: "British Curriculum Tutors in Dubai for Years 8–13",
+    subtitle: "CURRICULUM-SPECIFIC ACADEMIC SUPPORT",
+    description: "Give your child the right academic support from Key Stage 3 through A-Level. At Ignite Training Institute, our subject-specialist tutors offer personalised lessons for Key Stage 3, GCSE, IGCSE, AS and A-Level students, with teaching aligned to their school syllabus, exam board and academic goals.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
         iconAlt: "Grade Support",
-        text: "Year 8 To Year <br /> 13 Support"
+        text: "KS3 to<br /> A-Level"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online &<br /> In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai –<br /> DIFC & JLT"
       }
     ],
     buttons: [
       {
-        text: "IGCSE TUTORS",
-        href: "/courses/igcse-tutors-in-dubai/",
-        ariaLabel: "IGCSE Tutors"
-      },
-      {
-        text: "A LEVEL TUTORS",
-        href: "/courses/a-level-tutors-in-dubai/",
-        ariaLabel: "A Level Tutors"
+        text: "GET A FREE DEMO",
+        href: "/join-free-demo-class",
+        ariaLabel: "Get a free demo"
       }
     ]
   },

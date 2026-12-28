@@ -40,36 +40,36 @@ export const sideBySideConfigs = {
   },
 
   bc: {
-    title: "Milestones That Reflect <highlight>Our Journey</highlight> Of Mentoring",
-    subtitle: "Each accomplishment highlights the dedication & success our students have achieved through the years.",
-    description: "Each accomplishment highlights the dedication & success our students have achieved through the years.",
+    title: "Years of Teaching, Learning and <highlight>Progress You Can See</highlight>",
+    subtitle: "Every result here belongs to a student who kept going through tough academics, with steady guidance, focused prep and mentors who've been there.",
+    description: "Every result here belongs to a student who kept going through tough academics, with steady guidance, focused prep and mentors who've been there.",
     stats: [
       {
         number: "10+",
-        title: "Years Of Experience",
-        description: "Proven expertise in guiding students toward success",
+        title: "Years of Experience",
+        description: "Helping students get through tough academic programmes.",
         color: "teal-text"
       },
       {
         number: "1K+",
         title: "Exam Prep Resources",
-        description: "Extensive curricula guides to master every subject",
+        description: "Materials built to make subjects click.",
         color: "blue-text"
       },
       {
         number: "A*",
-        title: "Grades Across Subjects",
-        description: "Strategic tutoring that helps aim for steady progress",
+        title: "Grades Achieved",
+        description: "Top grades our students have reported across different subjects.",
         color: "blue-text"
       },
       {
         number: "2K+",
         title: "Student Success Stories",
-        description: "Consistent results through focused student journeys",
+        description: "Journeys built on good teaching and a lot of hard work from students.",
         color: "teal-text"
       }
     ],
-    buttonText: "GET FREE DEMO",
+    buttonText: "GET A FREE DEMO",
     buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "british curriculum tutors in dubai"

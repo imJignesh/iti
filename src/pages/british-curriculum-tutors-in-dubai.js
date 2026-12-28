@@ -10,19 +10,33 @@ import { faqSections } from '@/data/faqSections';
 const Accordion = dynamic(() => import('@/components/shared/Accordion'));
 import { accordionSections } from '@/data/accordionSections';
 const Blog = dynamic(() => import("@/components/bc/Blog"));
-const IBCurriculumStages = dynamic(() => import('@/components/bc/Curriculum.jsx'));
 const FAQSection = dynamic(() => import('@/components/shared/FaqSection'));
 const IgniteAchievements = dynamic(() => import('@/components/bc/IgniteAchievements'));
 const OurApproach = dynamic(() => import("@/components/bc/OurApproach"));
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+const SubjectSupport = dynamic(() => import('@/components/shared/SubjectSupport'));
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
 const Trainers = dynamic(() => import("@/components/bc/Trainers"));
+const CourseGallery = dynamic(() => import('@/components/shared/CourseGallery'));
 const WhatWeOfferSection = dynamic(() => import('@/components/bc/WhatWeOfferSection'));
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
-const ReviewsSection = dynamic(() => import('@/components/bc/ReviewsSection'));
+const ReviewsSection = dynamic(() => import('@/components/shared/ReviewsSection'));
+import { getReviewsData } from '@/data/reviewsData';
 const SubjectsCard = dynamic(() => import('@/components/bc/SubjectCard'));
+const BoardsAndStructure = dynamic(() => import('@/components/bc/BoardsAndStructure'));
 const UniImagesCard = dynamic(() => import('@/components/bc/universityCrad'));
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import { getMarqueeData } from "@/data/marqueeConfig";
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+
+const bcReviews = getReviewsData("bc");
 
 
 
@@ -37,88 +51,14 @@ const BC = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which Levels And Year Groups Does Ignite's British Curriculum Tutoring Cover?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ignite covers Year 8 to Year 13 across the British Curriculum, including Key Stage 3 (Year 8 and Year 9), IGCSE and GCSE (Year 10 and Year 11), and AS and A-Level (Year 12 and Year 13). Subject support spans core academic subjects and the wider option-subject range across all three exam boards."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Ignite Tutor For All Three British Exam Boards (CAIE, Edexcel, Oxford AQA)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Ignite's British Curriculum tutoring covers Cambridge Assessment International Education (CAIE), Pearson Edexcel, and Oxford International AQA. Tutors are matched to the student's specific board for each subject, with past paper practice and mark-scheme work tailored to that board's exact specification and grading."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Ignite's British Curriculum Tutoring Available Online And In Person?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both formats are available across Year 8 to Year 13. In-person sessions run from our DIFC and JLT centres in Dubai. Online sessions run live with interactive whiteboards, real-time mark-scheme annotation, and recordings for review. Many students switch between formats depending on the subject and the week."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Students Try A Free Demo Class Before Enrolling?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every new student is offered a free demo class with a matched British Curriculum tutor before any enrolment commitment. The demo lets the student assess teaching style, ask exam-board-specific questions, and see how a real session runs. Parents typically use it to confirm fit before discussing a regular schedule."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Are Ignite's British Curriculum Sessions Personalised, And How Is Progress Tracked?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every new student starts with a diagnostic in their weak subject. The tutor maps current performance against the specific exam board's mark scheme, identifies the topic strands holding the grade back, and builds a lesson plan around closing those gaps. Progress is reviewed every few weeks through unit tests, mock papers, and termly reports."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do Ignite's Tutors Cover Both IGCSE/GCSE And A-Level Within The Same Programme?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The same British Curriculum framework runs from Year 10 IGCSE through to Year 13 A-Level, and Ignite's tutors are matched to the level the student is sitting. Tutors often work with the same subject tutor through both stages, which keeps continuity across IGCSE, AS, and A2."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When Should Students Start British Curriculum Tutoring In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most students benefit from starting in Year 9 to build foundations before IGCSE begins, or in early Year 10 once the IGCSE syllabus is set. Year 12 students benefit from starting at the beginning of AS to build technique before predicted grades land. Year 8 students can start earlier if foundation gaps are present."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Ignite Suitable For Students From British International Schools In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Ignite's tutors regularly work with students from British international schools across Dubai, including those following CAIE, Edexcel, and Oxford AQA. Lessons align with the school's pacing and specification rather than running a parallel curriculum, and tutors track the unit the student is currently studying at school."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Ignite Offer Year 9, Year 10, Year 11, Year 12, And Year 13 Tutoring?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Ignite offers tutoring across all five secondary year groups. Year 9 tutoring focuses on KS3 consolidation and IGCSE option-subject preparation. Year 10 and Year 11 cover the IGCSE/GCSE syllabus and exam prep. Year 12 and Year 13 cover AS and A-Level, with predicted-grade work in the autumn of Year 13 for UCAS applications."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Should Parents Look For When Hiring A British Curriculum Tutor In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Look for exam-board-specific knowledge (CAIE Maths is structured differently from Edexcel), genuine subject and year-level match, transparent progress tracking against mark schemes, and a teaching style your child responds to. Ask whether the tutor has taught your child's exact board and year before. A free demo class confirms fit."
-          }
+      "mainEntity": faqSections.bc.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     },
     {
       "@context": "https://schema.org",
@@ -472,7 +412,13 @@ const BC = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <IBCurriculumStages />
+            <YearPlanner config={getYearPlannerData('bc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <SubjectSupport config={getSubjectSupportData('bc')} />
           </section>
         </LazySection>
 
@@ -481,6 +427,13 @@ const BC = ({ headerHeight }) => {
             <SubjectsCard />
           </section>
         </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <BoardsAndStructure />
+          </section>
+        </LazySection>
+
         <LazySection>
           <section data-scroll-section>
             <MarqueeBanner config={getMarqueeData('standard')} />
@@ -489,7 +442,10 @@ const BC = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
+            <ReviewsSection
+              testimonials={bcReviews}
+              title="What Families Say About Ignite's British Curriculum Tutors in Dubai"
+            />
           </section>
         </LazySection>
 
@@ -499,12 +455,16 @@ const BC = ({ headerHeight }) => {
           </section>
         </LazySection>
 
+        <LazySection>
+          <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('bc')} />
+          </section>
+        </LazySection>
+
         {/* what we offer Start */}
         <LazySection>
           <WhatWeOfferSection />
         </LazySection>
-
-
         {/* What We Offer End */}
 
         <LazySection>
@@ -516,6 +476,21 @@ const BC = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <OurPromise config={getOurPromiseData('bc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <StartSteps config={getStartStepsData('bc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Our British Curriculum Tuition Centres in Dubai"
+              intro="Take British curriculum tuition in person at either of our Dubai centres, or join online from anywhere in the UAE."
+            />
           </section>
         </LazySection>
 

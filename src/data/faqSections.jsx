@@ -67,59 +67,49 @@ export const faqSections = {
 
   "bc": {
     subHeading: "FAQS",
-    title: "Key Questions About <highlight>British Curriculum</highlight> Tutoring Programs",
-    description: "Understand how our British Curriculum tutoring ensures conceptual clarity & exam success.",
+    title: "Everything Parents Need to Know About <highlight>British Curriculum</highlight> Tutoring",
+    description: "Quick answers to what parents usually ask about our tutoring programmes, qualifications, lesson formats and exam preparation.",
     backgroundImage: "/assets/faqbg.webp",
     faqData: [
       {
-        question: "Which Levels And Year Groups Does Ignite's British Curriculum Tutoring Cover?",
+        question: "How do I choose the best British curriculum tutors in Dubai for my child?",
         answer:
-          "Ignite covers Year 8 to Year 13 across the British Curriculum, including Key Stage 3 (Year 8 and Year 9), IGCSE and GCSE (Year 10 and Year 11), and AS and A-Level (Year 12 and Year 13). Subject support spans core academic subjects and the wider option-subject range across all three exam boards.",
+          "Start with a tutor who knows your child's subject, year group and exam board well. Then check that they explain clearly, track progress often and know what the exams ask for. At Ignite, your child can try a free demo class before enrolling.",
       },
       {
-        question: "Does Ignite Tutor For All Three British Exam Boards (CAIE, Edexcel, Oxford AQA)?",
+        question: "Which year groups and qualifications do Ignite's British curriculum tutors cover?",
         answer:
-          "Yes. Ignite's British Curriculum tutoring covers Cambridge Assessment International Education (CAIE), Pearson Edexcel, and Oxford International AQA. Tutors are matched to the student's specific board for each subject, with past paper practice and mark-scheme work tailored to that board's exact specification and grading.",
+          "We teach students from Year 8 to Year 13, so that covers Key Stage 3, Key Stage 4, GCSE, IGCSE, AS and A-Level. Every lesson follows the student's syllabus and exam board, whether that's Cambridge International, Pearson Edexcel or OxfordAQA.",
       },
       {
-        question: "Is Ignite's British Curriculum Tutoring Available Online And In Person?",
+        question: "How much does British curriculum tutoring cost in Dubai?",
         answer:
-          "Both formats are available across Year 8 to Year 13\\. In-person sessions run from our DIFC and JLT centres in Dubai. Online sessions run live with interactive whiteboards, real-time mark-scheme annotation, and recordings for review. Many students switch between formats depending on the subject and the week.",
+          "Fees depend on the subject, the year group, how many sessions you need each week and whether your child goes for individual or small-group lessons. Contact Ignite to talk through your child's needs, and we'll send a personalised quotation.",
       },
       {
-        question: "Can Students Try A Free Demo Class Before Enrolling?",
+        question: "How many hours of British curriculum tuition does a student need each week?",
         answer:
-          "Yes. Every new student is offered a free demo class with a matched British Curriculum tutor before any enrolment commitment. The demo lets the student assess teaching style, ask exam-board-specific questions, and see how a real session runs. Parents typically use it to confirm fit before discussing a regular schedule.",
+          "It depends on where the student is now, what they're aiming for and when their exams are. For IGCSE, one or two lessons a week in each tough subject is a good place to start, with extra sessions as exams get closer. We fix the weekly hours when planning the schedule.",
       },
       {
-        question: "How Are Ignite's British Curriculum Sessions Personalised, And How Is Progress Tracked?",
+        question: "Is British curriculum tutoring available online for students across the UAE?",
         answer:
-          "Every new student starts with a diagnostic in their weak subject. The tutor maps current performance against the specific exam board's mark scheme, identifies the topic strands holding the grade back, and builds a lesson plan around closing those gaps. Progress is reviewed every few weeks through unit tests, mock papers, and termly reports.",
+          "Yes, it is. Ignite runs live online tutoring as well as in-person classes at its two Dubai centres. Our British curriculum tutors in the UAE also help international students and families moving to Dubai who are getting used to a new school, syllabus or exam board.",
       },
       {
-        question: "Do Ignite's Tutors Cover Both IGCSE/GCSE And A-Level Within The Same Programme?",
+        question: "How does Ignite prepare students for GCSE, IGCSE and A-Level examinations?",
         answer:
-          "Yes. The same British Curriculum framework runs from Year 10 IGCSE through to Year 13 A-Level, and Ignite's tutors are matched to the level the student is sitting. Students often work with the same subject tutor through both stages, which keeps continuity across IGCSE, AS, and A2.",
+          "Students practise past papers for their own board, tackle the tricky syllabus topics and sit timed mocks. Tutors check answers against the mark scheme, give feedback and help students stop repeating the same mistakes.",
       },
       {
-        question: "When Should Students Start British Curriculum Tutoring In Dubai?",
+        question: "Which British curriculum schools in Dubai are best for my child?",
         answer:
-          "Most students benefit from starting in Year 9 to build foundations before IGCSE begins, or in early Year 10 once the IGCSE syllabus is set. Year 12 students benefit from starting at the beginning of AS to build technique before predicted grades land. Year 8 students can start earlier if foundation gaps are present.",
+          "The right school depends on your child's needs, interests, location and future plans. When you compare British curriculum schools, look at their published KHDA inspection ratings, the exam boards they use, the subjects on offer and the sixth-form pathways.",
       },
       {
-        question: "Is Ignite Suitable For Students From British International Schools In Dubai?",
+        question: "Can I book a free British curriculum demo class before enrolling?",
         answer:
-          "Yes. Ignite's tutors regularly work with students from British international schools across Dubai, including those following CAIE, Edexcel, and Oxford AQA. Lessons align with the school's pacing and specification rather than running a parallel curriculum, and tutors track the unit the student is currently studying at school.",
-      },
-      {
-        question: "Does Ignite Offer Year 9, Year 10, Year 11, Year 12, And Year 13 Tutoring?",
-        answer:
-          "Yes. Ignite offers tutoring across all five secondary year groups. Year 9 tutoring focuses on KS3 consolidation and IGCSE option-subject preparation. Year 10 and Year 11 cover the IGCSE/GCSE syllabus and exam prep. Year 12 and Year 13 cover AS and A-Level, with predicted-grade work in the autumn of Year 13 for UCAS applications.",
-      },
-      {
-        question: "What Should Parents Look For When Hiring A British Curriculum Tutor In Dubai?",
-        answer:
-          "Look for exam-board-specific knowledge (CAIE Maths is structured differently from Edexcel), genuine subject and year-level match, transparent progress tracking against mark schemes, and a teaching style your child responds to. Ask whether the tutor has taught your child's exact board and year before. A free demo class confirms fit.",
+          "Yes. Ignite offers a free demo class, so students can meet a tutor, see how lessons work and talk about what they need before committing to regular ones.",
       },
     ],
   },

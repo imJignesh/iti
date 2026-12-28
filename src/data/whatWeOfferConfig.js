@@ -25,27 +25,29 @@ export const whatWeOfferData = {
     ]
   },
   "bc": {
-    heading: "Comprehensive Guidance For Every Academic",
+    subHeading: "BEYOND SUBJECT TUTORING",
+    heading: "Guidance for Every Stage of the British Curriculum",
+    fullHeading: true,
     steps: [
       {
         number: "01",
-        title: "SCHOOL OPTIONS",
-        description: "Discover schools that align with your core strengths & goals."
+        title: "School Options",
+        description: "Not sure which school suits? We look at curriculum, KHDA ratings and your child's needs."
       },
       {
         number: "02",
-        title: "IDEAL CURRICULUM",
-        description: "Choose the right-fit curriculum for lasting academic success."
+        title: "Curriculum Guidance",
+        description: "Choosing or switching pathways? We help you decide with confidence."
       },
       {
         number: "03",
-        title: "SUBJECT CHOICES",
-        description: "Choose subjects that match your career & higher education goals."
+        title: "Subject Choices",
+        description: "Pick GCSE, IGCSE and A-Level subjects that fit what you enjoy and want to do."
       },
       {
         number: "04",
-        title: "UNIVERSITY PATHWAYS",
-        description: "Map a clear, strategic path to top international universities."
+        title: "University Pathways",
+        description: "See how your grades and subject choices affect UK university entry and other higher education routes."
       }
     ]
   },

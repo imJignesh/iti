@@ -478,6 +478,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  bc: {
+    subHeading: "YOUR ACADEMIC PATHWAY",
+    title: "When Should Students Start British Curriculum Tuition in Dubai?",
+    description:
+      "Whether it's building foundations in Key Stage 3 or getting ready for university entry, the right support at each year group makes the next step feel a lot easier.",
+    items: [
+      {
+        period: "YEAR 8 · KEY STAGE 3",
+        title: "Build Strong Foundations",
+        description:
+          "Fix any learning gaps early, so the core subjects make proper sense.",
+      },
+      {
+        period: "YEAR 9 · KEY STAGE 3",
+        title: "Prepare for GCSE & IGCSE",
+        description:
+          "Get the subject knowledge solid before the externally assessed exams begin.",
+      },
+      {
+        period: "YEAR 10 · KEY STAGE 4",
+        title: "Stay Ahead of the Syllabus",
+        description:
+          "Keep up with new topics, and start building exam skills from day one.",
+      },
+      {
+        period: "YEAR 11 · KEY STAGE 4",
+        title: "Prepare for Final Exams",
+        description:
+          "Focus on revision that counts, past papers, and the spots where marks are slipping.",
+      },
+      {
+        period: "YEAR 12 · SIXTH FORM",
+        title: "Manage the Step Up to AS-Level",
+        description:
+          "Get used to harder content and tougher assessments without feeling overwhelmed.",
+      },
+      {
+        period: "YEAR 13 · SIXTH FORM",
+        title: "Work Towards University Entry",
+        description:
+          "Sharpen exam technique and get ready for the final A-Levels, keeping university goals in mind.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -753,6 +797,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  bc: {
+    subHeading: "GETTING STARTED",
+    title: "Starting British Curriculum Tuition Takes Three Simple Steps",
+    ctaText: "BOOK YOUR FREE DEMO",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a Free Demo Class",
+        text: "Meet a subject tutor, tell them your goals and see how we teach.",
+      },
+      {
+        number: "02",
+        title: "Identify Learning Gaps",
+        text: "A short diagnostic test shows what's going well and where you need help.",
+      },
+      {
+        number: "03",
+        title: "Begin Your Study Plan",
+        text: "Lessons begin, built around your year group, syllabus, and what matters most.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -874,6 +941,16 @@ export const courseGalleryConfig = {
     description:
       "See how focused lessons, guided practice, and collaborative learning help our physics students build confidence and improve their grades.",
     dialogLabel: "Physics classes photo gallery",
+    images: courseGalleryImages,
+  },
+  bc: {
+    id: "bc-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "British Curriculum Classes",
+    description:
+      "See how students work through challenging topics, practise exam-style questions and receive individual guidance in a focused and supportive classroom environment.",
+    dialogLabel: "British Curriculum classes photo gallery",
     images: courseGalleryImages,
   },
 };

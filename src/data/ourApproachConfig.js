@@ -128,20 +128,21 @@ export const getOurApproachData = (key) => {
       ],
     },
     bc: {
-      title: "How We Make British Learning Truly",
+      subHeading: "OUR TEACHING APPROACH",
+      title: "Making British Curriculum Learning More",
       highlightText: "Effective",
       items: [
         {
           heading: "TRAINING",
-          text: "Expert-led lessons for clear concepts & robust, solid foundations.",
+          text: "Subject-focused lessons that simplify difficult concepts and address individual learning gaps.",
         },
         {
           heading: "RESOURCES",
-          text: "Comprehensive guides & materials to empower self-learning.",
+          text: "Exam-board-specific worksheets, revision materials and past papers for independent study.",
         },
         {
           heading: "TESTING",
-          text: "Regular mock exams to monitor growth & sharpen performance.",
+          text: "Regular assessments and mock exams to monitor understanding and refine exam technique.",
         },
       ],
     },
