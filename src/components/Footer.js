@@ -120,6 +120,7 @@ export default function Footer() {
             <div className="brandColumn">
               <a href="/" className="footerLogo" aria-label="Ignite Training Institute home"><Image src="/images/logo.webp" alt="Ignite Training Institute" width={150} height={62} /></a>
               <p>Online and in-person tutoring in Dubai for IB, IGCSE, A Level, AP, ACT and homeschooling students.</p>
+              <p><strong>2600+</strong> students taught · <strong>12+</strong> years of experience</p>
               <a className="googleRating" href={locations[0].reviewsUrl} target="_blank" rel="noreferrer"><span className="stars" aria-label="5 stars">★★★★★</span><strong>4.9</strong><span>on Google</span></a>
               <div className="socialLinks" aria-label="Social media links">
                 <a href="https://www.facebook.com/ignitetraininginstitute" target="_blank" rel="noreferrer" aria-label="Facebook"><img src="/images/fb-footer.webp" alt="" width="36" height="36" /></a>
