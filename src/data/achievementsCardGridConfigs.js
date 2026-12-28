@@ -33,8 +33,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -76,8 +76,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -162,8 +162,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IBDP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -205,8 +205,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Students we’ve supported on their way to better results.",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -248,8 +248,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IGCSE student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -291,8 +291,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Students supported through different academic stages.",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -334,8 +334,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised MYP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -377,8 +377,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised homeschooling student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
