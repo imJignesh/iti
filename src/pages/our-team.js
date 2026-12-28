@@ -216,7 +216,7 @@ const OurTeam = ({ headerHeight }) => {
             <JsonLd schema={pageSchemas["our-team"]} />
             <SEO
                 title="Meet Our Expert Trainers | Know Our Team Better"
-                description="Get to know Ignite Training Institute’s expert mentors in the UAE, shaping bright futures with 2000+ trained students & remarkable academic results"
+                description="Get to know Ignite Training Institute’s expert mentors in the UAE, shaping bright futures with 2600+ trained students & remarkable academic results"
                 url="https://ignitetraininginstitute.com/our-team"
             />
             <Head>
