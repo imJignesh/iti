@@ -756,6 +756,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    testSeries: {
+      title: "What Do Students Get From <span class=\"highlight\">Ignite's Mock Exams</span> In Dubai?",
+      mobileTitle: "What Do Students Get From <span class=\"highlight\">Ignite's Mock Exams</span> In Dubai?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Realistic Exam Conditions" width={205} height={134} />,
+          title: "Realistic Exam Conditions",
+          desc: "Sit your mocks under timed, supervised conditions, so the real exam feels less scary, and you walk in feeling sure of yourself.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Relevant Past Papers" width={221} height={134} />,
+          title: "Relevant Past Papers",
+          desc: "Work through timed past papers and key questions that match your curriculum, so you know what your final exams will actually ask.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Varied Question Formats" width={221} height={134} />,
+          title: "Varied Question Formats",
+          desc: "Get used to different question styles, like multiple-choice, short-answer and extended-response, wherever your exam has them.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Curriculum Alignment" width={226} height={134} />,
+          title: "Curriculum Alignment",
+          desc: "Every paper is built around your syllabus, so the question formats and marking requirements are the ones you'll face.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Detailed Marked Feedback" width={222} height={134} />,
+          title: "Detailed Marked Feedback",
+          desc: "See how marks are given and where you slipped, with examiner-style marking and detailed feedback on every paper.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Performance Reports" width={229} height={134} />,
+          title: "Performance Reports",
+          desc: "Find out what you're good at, which topics need work and where you stand right now, through report cards and grade estimates.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Flexible Scheduling" width={214} height={134} />,
+          title: "Flexible Scheduling",
+          desc: "Pick mock exam slots that fit your free time, your subjects and whatever else is already on your plate.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Focused Revision Support" width={221} height={134} />,
+          title: "Focused Revision Support",
+          desc: "If there's a gap in your learning, ask for personalised revision or doubt-clearing sessions, and we'll work on it with you.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

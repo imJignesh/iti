@@ -610,6 +610,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  testSeries: {
+    subHeading: "EXAM READINESS",
+    title: "When Should Students Start Mock Exams In Dubai?",
+    description:
+      "Sit timed papers at the right stage of your revision so you have time to review mistakes and fix weak topics before finals.",
+    items: [
+      {
+        period: "01",
+        title: "Before Final Exams",
+        description:
+          "Check where you stand in each subject early on. That way you've got enough time to fix the weak topics before the real exams begin.",
+      },
+      {
+        period: "02",
+        title: "After Syllabus Completion",
+        description:
+          "Once you've finished the syllabus, sit a few full-length papers. It's the easiest way to see how much of it has actually stuck.",
+      },
+      {
+        period: "03",
+        title: "After School Mocks",
+        description:
+          "If your school mocks showed topics you struggled with, go back to them. Sort out the mistakes that keep turning up, so they don't follow you into the final exam.",
+      },
+      {
+        period: "04",
+        title: "When Grades Are Inconsistent",
+        description:
+          "If your marks keep going up and down, mocks can show you why. You'll spot the same mistakes repeating and know which topics need another look.",
+      },
+      {
+        period: "05",
+        title: "When Time Management Is Difficult",
+        description:
+          "If you often run out of time, practise finishing papers within the time limit. Try to stay accurate while you do it, whatever type of question comes up.",
+      },
+      {
+        period: "06",
+        title: "When Aiming For Higher Grades",
+        description:
+          "If you're after top grades, push yourself with harder exam-style questions. You'll also learn what the markers are looking for, so you know where the extra marks come from.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -954,6 +998,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  testSeries: {
+    subHeading: "GET STARTED",
+    title: "Start Your Mock Exam Preparation In Three Steps",
+    ctaText: "Book Your Mock Exams",
+    ctaHref: "#reserve-form-section",
+    steps: [
+      {
+        number: "01",
+        title: "Tell Us What You Need",
+        text: "Let us know your curriculum, exam board and subjects, so we can see exactly what you're preparing for.",
+      },
+      {
+        number: "02",
+        title: "Pick Your Mock Exams",
+        text: "We'll go through the subject assessments we have, and you choose a schedule that fits the way you prepare.",
+      },
+      {
+        number: "03",
+        title: "Practise, Review & Improve",
+        text: "Sit your timed papers, get detailed feedback, and use the results to decide what to revise next.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1105,6 +1172,16 @@ export const courseGalleryConfig = {
     description:
       "Take a look around Ignite, where every student gets personal attention, tackles tough questions, and builds understanding through hands-on tutoring sessions.",
     dialogLabel: "ACT classrooms photo gallery",
+    images: courseGalleryImages,
+  },
+  testSeries: {
+    id: "test-series-gallery",
+    subHeading: "INSIDE IGNITE",
+    titlePrefix: "A Look At Our",
+    titleHighlight: "Learning & Assessment Environment",
+    description:
+      "Take a look inside Ignite’s learning centres in Dubai, where students practise under timed examination conditions, review their papers with experienced tutors and receive guidance to prepare for their final examinations.",
+    dialogLabel: "Test series assessment environment photo gallery",
     images: courseGalleryImages,
   },
 };

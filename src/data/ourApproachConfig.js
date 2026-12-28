@@ -296,6 +296,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    testSeries: {
+      subHeading: "OUR APPROACH",
+      title: "How We Make Mock Exam Preparation More",
+      highlightText: "Effective",
+      items: [
+        {
+          heading: "PRACTICE",
+          text: "Work through curriculum-specific questions that reflect the format and requirements of your final examinations.",
+        },
+        {
+          heading: "ASSESSMENT",
+          text: "Complete timed papers under supervised conditions to assess your subject knowledge and examination technique.",
+        },
+        {
+          heading: "FEEDBACK",
+          text: "Understand where you lose marks through detailed corrections, performance reviews and subject-specific tutor feedback.",
+        },
+      ],
+    },
   };
 
   return config[key];

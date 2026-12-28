@@ -646,31 +646,32 @@ export const subjectPages = {
   },
 
   "testSeries": {
-    title: "Ace Your 2026 Final Exams With Ignite's Structured Test Series",
-    subtitle: "IGCSE, A-Levels & IBDP | 12th March To 30th June 2026",
-    description: "Prepare smarter for your final exams through real exam simulations, detailed performance analysis, & competitive ranking to maximize your final scores.",
+    eyebrowAboveTitle: true,
+    title: "Mock Exams In Dubai For IGCSE, A-Level & IBDP Students",
+    subtitle: "STRUCTURED EXAM PREPARATION",
+    description: "Knowing the syllabus is one thing; applying that knowledge under exam pressure is another. At Ignite Training Institute, our structured mock exams help IGCSE, A-Level and IBDP students practise under timed conditions, understand where they lose marks and build confidence before their final examinations.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
-        iconAlt: "Grade Support",
-        text: "Curriculum <br />Specific Papers"
+        iconAlt: "Curriculum-Specific Papers",
+        text: "Curriculum-Specific <br /> Papers"
       },
       {
         icon: "/assets/person.webp",
-        iconAlt: "Learning Mode",
-        text: "Full Syllabus <br />Evaluation"
+        iconAlt: "Full Syllabus Assessment",
+        text: "Full Syllabus <br /> Assessment"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "In Person At <br />DIFC & JLT"
+        text: "In-Person Exams <br /> In Dubai"
       }
     ],
     buttons: [
       {
-        text: "Reserve Your Test Slots Now",
+        text: "Reserve Your Mock Exam Slot",
         action: "shake",
-        ariaLabel: "ACT Tutor Dubai"
+        ariaLabel: "Reserve Your Mock Exam Slot"
       }
     ]
   },

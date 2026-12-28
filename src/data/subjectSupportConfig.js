@@ -739,6 +739,72 @@ export const subjectSupportConfig = {
         description: "Revision that gets students back to the tough topics before their final Diploma exams. They also practise answering questions under timed conditions."
       }
     ]
+  },
+  testSeries: {
+    subHeading: "OUR MOCK EXAM PROGRAMMES",
+    heading: "Prepare For Your Finals With Structured Mock Exams",
+    accordionItems: [
+      {
+        title: "IGCSE Mock Exams",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Papers that follow the relevant IGCSE exam boards.",
+          "Practice with the different question formats that show up in exams.",
+          "Timed assessments, so students get quicker and more accurate.",
+          "Detailed feedback that shows exactly where the subject-specific gaps are."
+        ],
+        description: <>Our IGCSE mock exams let students check how well they know each subject before the finals arrive. They practise curriculum-specific questions, get used to what the marking actually asks for and spot the topics that still need another look. If a student needs extra help in a subject, they can work with our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>.</>
+      },
+      {
+        title: "A-Level Mock Exams",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Curriculum-aligned papers for the exam boards we support.",
+          "Practice with analytical and application-based questions.",
+          "Full-syllabus assessments under timed conditions.",
+          "Examiner-style feedback that sharpens answer technique."
+        ],
+        description: <>Our A-Level mock exams let students try out everything they&apos;ve learned in a setting that feels like the real thing. Along the way, they get used to tackling tricky questions, keeping an eye on the clock and seeing exactly how marks are given. If some topics feel hard, students can learn with our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "IBDP Mock Exams",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Exam practice that matches IBDP assessment requirements.",
+          "Questions that test knowledge, understanding and application.",
+          "Detailed evaluation against the relevant marking criteria.",
+          "Predicted grade estimates, plus the weaker topics pointed out."
+        ],
+        description: <>Our IB mock exams are built around what the IB Diploma Programme actually assesses. Students sit timed papers and get feedback based on the relevant IB criteria, so they know where they stand before the finals. Students who want more curriculum support can explore our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a>.</>
+      },
+      {
+        title: "Unit Tests & Timed Past Paper Practice",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Unit tests that check understanding of syllabus topics.",
+          "Questions from previous exams, chosen for relevance.",
+          "Multiple-choice, short-answer and extended-response questions, where they apply.",
+          "Full-length assessments that show how exam-ready a student really is."
+        ],
+        description: "Going through individual topics before trying full papers helps students see where their understanding is thin. Our approach to past paper practice in Dubai mixes topic-based assessments with timed past papers, so students feel ready for their final examinations."
+      },
+      {
+        title: "Performance Analysis & Paper Review",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Detailed marking based on relevant examination standards.",
+          "Topic-wise performance analysis and report cards.",
+          "Identification of strengths, weaknesses and predicted grade estimates.",
+          "Personalised revision and doubt-clearing sessions on request."
+        ],
+        description: "Finishing a mock exam is only half the job. Once students understand why they lost marks, it's much easier to decide what to revise next. Our subject specialists go through each student's performance and give feedback they can actually use to improve their preparation."
+      }
+    ]
   }
 };
 

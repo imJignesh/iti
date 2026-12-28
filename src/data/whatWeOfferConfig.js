@@ -399,6 +399,33 @@ export const whatWeOfferData = {
         description: "Preparing for Advanced Placement exams too? Take a look at our AP tutoring in Dubai."
       }
     ]
+  },
+  "testSeries": {
+    subHeading: "WHAT MORE DO WE OFFER?",
+    heading: "Support That Goes Beyond Completing Mock Papers",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Paper Reviews",
+        description: "Understand where marks were lost through detailed reviews of your completed papers with experienced tutors."
+      },
+      {
+        number: "02",
+        title: "Doubt Clearing",
+        description: "Stuck on a tough question or a concept that still won't click? Ask for a personalised revision session, and we'll go through it with you until it makes sense."
+      },
+      {
+        number: "03",
+        title: "Grade Estimates",
+        description: "Want to know where you stand right now? You'll get detailed assessments, report cards and indicative predicted grades, so you can see your current performance in clear words."
+      },
+      {
+        number: "04",
+        title: "Performance Ranking",
+        description: "See how your exam results compare with those of other students across the UAE. Percentile rankings show you exactly where you place, so you can aim a little higher each time."
+      }
+    ]
   }
 };
 

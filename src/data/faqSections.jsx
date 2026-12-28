@@ -311,101 +311,50 @@ export const faqSections = {
   },
 
   "testSeries": {
-    subHeading: "FAQS",
-    title: "Got Questions? We’ve <highlight>Answered Them</highlight>",
-    description: "Get clarity on how the Test Series works, what students can expect, and how it supports better final exam performance.",
+    subHeading: "FAQs",
+    title: "All You Need To Know About <highlight>Mock Exams</highlight> In Dubai",
+    description: "Find out how our mock examinations work, what students can expect during assessments and how detailed feedback can help them prepare for their final examinations.",
     backgroundImage: "/assets/faqbg.webp",
     faqData: [
       {
-        question: "What is an IGCSE, A Levels, and IBDP Test Series in Dubai?",
-        answer: () => (
-          <>An IGCSE, A Levels, and IBDP Test Series in Dubai is a structured mock exam program designed to help students practice under real exam conditions. It includes subject-wise tests, full-length mock exams, and detailed performance analysis aligned with official board standards.</>
-        ),
+        question: "What are mock exams, and why should students take them before their finals?",
+        answer:
+          "Mock exams are practice papers set up to look and feel like the real thing: same format, same conditions. They show students which topics are still shaky, help them get better at managing their time and make it clear what examiners actually expect in an answer. At Ignite, every student gets detailed feedback, so their revision goes where it's needed most.",
       },
       {
-        question: "Which exam boards does the test series cover?",
-        answer: () => (
-          <>
-            Our test papers are strictly aligned with major international boards, including:
-            <ul>
-              <li>Cambridge Assessment International Education</li>
-              <li>Pearson Edexcel</li>
-              <li>Oxford International AQA Examinations</li>
-              <li>International Baccalaureate Organization</li>
-            </ul>
-            This ensures complete curriculum-specific accuracy and updated marking standards.
-          </>
-        ),
+        question: "Which curricula and examination boards do Ignite's mock exams cover?",
+        answer:
+          "We cover IGCSE, A-Level and IBDP. The papers follow the requirements of Cambridge International, Pearson Edexcel, OxfordAQA and the International Baccalaureate, so students can prepare for their own curriculum, subjects and board.",
       },
       {
-        question: "Is the test series suitable for students aiming for top scores (7 in IB or A* in A Levels)?",
-        answer: () => (
-          <>Yes, advanced-level mock exams challenge high-achieving students with application-based and higher-order thinking questions. This prepares them to aim for top grades like 7/7 in IB and A* in A Levels.</>
-        ),
+        question: "Are Ignite's mock exams conducted under real examination conditions?",
+        answer:
+          "Yes, they are. Every mock is timed and invigilated, just like the real exam day. That way students get used to the clock, feel less nervous about it and gain the confidence to finish a paper on their own.",
       },
       {
-        question: "Can students enroll in subject-specific test series in Dubai?",
-        answer: () => (
-          <>Yes, students can choose subject-specific test series for core subjects like Mathematics, Physics, Chemistry, Biology, Economics, and English. This flexibility allows focused preparation where improvement is most needed.</>
-        ),
+        question: "How do IGCSE mocks and A-Level mock exams help students improve their preparation?",
+        answer:
+          "IGCSE mocks show students where their syllabus knowledge has gaps and get them comfortable with different types of questions. A-Level mocks give them practice with analytical and application-based questions. Either way, students learn how marks are awarded and sharpen their exam technique well before the finals.",
       },
       {
-        question: "Are mock exams conducted under real exam conditions?",
-        answer: () => (
-          <>Yes, most IGCSE, A Levels, and IB Diploma Test Series programs in Dubai conduct exams in strict, timed conditions to mirror the actual board examination environment. This helps reduce exam anxiety and improve performance under pressure.</>
-        ),
+        question: "Do students receive marked feedback and predicted grades after their mock exams?",
+        answer:
+          "Yes. Students get their papers back with corrections, examiner-style comments, a topic-by-topic breakdown of how they did and a predicted grade estimate. The estimate is there to show where they stand right now. It doesn't replace the predicted grades your school issues or the final results awarded by the exam boards.",
       },
       {
-        question: "How does a test series help IGCSE students improve their grades?",
-        answer: () => (
-          <>An IGCSE Test Series in Dubai helps students identify weak areas, improve time management, and gain exam confidence. Regular practice with past-paper-style questions ensures better accuracy and familiarity with Cambridge and Edexcel exam patterns.</>
-        ),
+        question: "Can students enrol for mock exams in individual subjects?",
+        answer:
+          "Yes, students can pick just the subjects they need. These include Mathematics, Physics, Chemistry, Biology, Economics, Business Studies, Accounting, Computer Science and English. Ignite also offers per-subject pricing, with discounts if a student signs up for more than one.",
       },
       {
-        question: "Is the A Level test series aligned with the different exam boards?",
-        answer: () => (
-          <>Yes, the A Level Test Series in Dubai is typically aligned with leading boards such as Cambridge Assessment International Education, Pearson Edexcel, & OxfordAQA, ensuring students practice in line with the latest syllabus updates and marking schemes.</>
-        ),
+        question: "When should students start taking mock exams in Dubai?",
+        answer:
+          "It's best to start early, so there's enough time to go through the papers, revise the weak spots and practise a bit more before the finals. The right time really depends on how much of the syllabus is done, how the student is performing at the moment and when their exams are scheduled.",
       },
       {
-        question: "How is an IBDP test series different from regular tuition classes?",
-        answer: () => (
-          <>An IBDP Test Series focuses specifically on exam practice rather than concept teaching. It includes timed mock exams, examiner-style feedback, and grading based on International Baccalaureate Organization assessment criteria to simulate the real Diploma Programme experience.</>
-        ),
-      },
-      {
-        question: "Does a test series improve predicted grades for university applications?",
-        answer: () => (
-          <>Yes, consistent performance in mock exams can help teachers assess academic progress more accurately. Improved test results can positively impact predicted grades, which are crucial for competitive university admissions.</>
-        ),
-      },
-      {
-        question: "Can private candidates in Dubai join the test series?",
-        answer: () => (
-          <>Yes, private candidates appearing for IGCSE, A Levels, or IB Diploma exams in Dubai can enroll in test series programs to practice in a structured and guided environment.</>
-        ),
-      },
-      {
-        question: "Will students receive detailed feedback after each test?",
-        answer: () => (
-          <>
-            Absolutely. Each paper is corrected using official marking standards with:
-            <ul>
-              <li>Examiner-style comments</li>
-              <li>Topic-wise score breakdown</li>
-              <li>Strength & weakness mapping</li>
-              <li>Predicted grade estimation</li>
-              <li>Improvement strategy guidance (on request)</li>
-            </ul>
-            This helps students make targeted improvements before the final exams.
-          </>
-        ),
-      },
-      {
-        question: "How early should students join the Test Series before the May 2026 exams?",
-        answer: () => (
-          <>Starting from March 2026 allows students approximately 8–10 weeks of structured assessment, correction cycles, and performance refinement, ideal for maximizing final board exam scores.</>
-        ),
+        question: "How are mock exams different from regular tuition classes?",
+        answer:
+          "Regular tuition is about building subject knowledge and making sense of difficult concepts. Mock exams test how well students can use that knowledge under exam conditions. At Ignite, students also get examiner-style feedback and performance analysis, so they know exactly which areas need more revision.",
       },
     ],
   },

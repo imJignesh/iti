@@ -258,39 +258,39 @@ export const sideBySideConfigs = {
   },
 
   "test-series": {
-    title: "Milestones That Showcase Our <highlight>Legacy</highlight> Of Learning",
-    subtitle: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
-    description: "Each achievement reflects the progress, effort, & outcomes we've built with our students over the years.",
+    title: "Years Of Supporting Students Through <highlight>Important Examinations</highlight>",
+    subtitle: "Behind every academic achievement is consistent effort, regular practice and the right guidance. Over the years, we've worked with students from all kinds of international curricula, and that's exactly what shapes how we help them get ready for their exams.",
+    description: "Behind every academic achievement is consistent effort, regular practice and the right guidance. Over the years, we've worked with students from all kinds of international curricula, and that's exactly what shapes how we help them get ready for their exams.",
     stats: [
       {
         number: "10+",
         title: "Years Of Experience",
-        description: "Proven expertise in guiding students toward excellence",
+        description: "We've been guiding students across international curricula.",
         color: "teal-text"
       },
       {
         number: "1K+",
-        title: "Exam Prep Resources",
-        description: "Extensive guides to master every subject",
+        title: "Exam Preparation Resources",
+        description: "Study materials that help you revise with focus.",
         color: "blue-text"
       },
       {
         number: "7/7",
         title: "Scores Across Subjects",
-        description: "Strategic tutoring that helps you aim for perfection",
+        description: "We help students aim for the top grades.",
         color: "blue-text"
       },
       {
         number: "2K+",
         title: "Student Success Stories",
-        description: "Proven results through focused student journeys",
+        description: "Real academic wins, from learners on very different journeys.",
         color: "teal-text"
       }
     ],
-    buttonText: "GET FREE DEMO",
+    buttonText: "Get A Free Demo",
     buttonLink: "/join-free-demo-class",
     backgroundImage: "/assets/Rectangle125.webp",
-    altText: "test series dubai"
+    altText: "mock exams dubai"
   },
 
   "maths-tutoring": {
