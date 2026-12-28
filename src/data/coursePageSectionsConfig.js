@@ -1,5 +1,25 @@
 const courseGalleryImages = [
   {
+    src: "/images/course-gallery/maths-whiteboard-session.webp",
+    alt: "Ignite tutor working with a student during a one-to-one lesson",
+  },
+  {
+    src: "/images/course-gallery/maths-small-group.webp",
+    alt: "Students practising problems during a small-group lesson",
+  },
+  {
+    src: "/images/course-gallery/maths-classroom-teaching.webp",
+    alt: "Tutor explaining a problem at the classroom whiteboard",
+  },
+  {
+    src: "/images/course-gallery/maths-one-to-one.webp",
+    alt: "Tutor writing a worked example on the whiteboard",
+  },
+  {
+    src: "/images/course-gallery/maths-whiteboard-detail.webp",
+    alt: "Close view of a tutor's worked example on the classroom whiteboard",
+  },
+  {
     src: "/images/course-gallery/classroom-team.webp",
     alt: "Ignite tutors in a classroom at the JLT centre",
   },
