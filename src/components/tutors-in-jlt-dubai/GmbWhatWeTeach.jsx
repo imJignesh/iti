@@ -41,7 +41,6 @@ const SUBJECTS = [
   ["Economics", "/economics-tutor-in-dubai"],
   ["Business Studies", "/business-studies-tutor-in-dubai"],
   ["Psychology", "/psychology-tutor-in-dubai"],
-  ["Psychology", "/psychology-tutor-in-dubai"],
   ["Accounting", "/accounting-tutor-in-dubai"],
   ["French", "/french-tutor-in-dubai"],
   ["Spanish", "/spanish-tutor-in-dubai"],
