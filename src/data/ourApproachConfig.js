@@ -315,6 +315,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    economics: {
+      subHeading: "Our Approach",
+      title: "Helping Economics Make More Sense to",
+      highlightText: "You",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "Understand economic ideas through simple explanations, real-life examples and guided discussions.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "Revise with syllabus-based worksheets, helpful study notes and handpicked past papers.",
+        },
+        {
+          heading: "TESTING",
+          text: "Try exam-style questions, then check your answers to see what needs work.",
+        },
+      ],
+    },
   };
 
   return config[key];

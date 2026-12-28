@@ -1,27 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import EconomicsTutorsChooseApp from '@/components/economics-tutoring/choose-app';
-import EconomicsTutorsSubjectSyllabus from '@/components/economics-tutoring/SubjectSyllabus';
-import EconomicsTutorsUsps from "@/components/economics-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/economics-tutoring/Trainers"));
-import EconomicsTutorsIgniteAchievements from '@/components/economics-tutoring/IgniteAchievements';
-import EconomicsTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/economics-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> EconomicsTutorsInDubai
@@ -54,56 +70,14 @@ const EconomicsTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Economics Courses Do Ignite's Economics Tutors In Dubai Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's Economics tutors in Dubai cover Cambridge IGCSE Economics (0455), UK GCSE Economics (AQA, OCR, Edexcel), Cambridge International AS and A-Level Economics (9708), Pearson Edexcel A-Level Economics (9EC0), AQA A-Level Economics (7136), IB Economics (SL and HL), and both College Board AP courses: AP Microeconomics and AP Macroeconomics. Tutoring is matched to the exact board and level your school follows."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What's The Difference Between IB Economics SL And HL?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "IB Economics SL and HL share the same four units and both sit Paper 1 (extended-response essays) and Paper 2 (data-response). The key difference is Paper 3, which only HL students take. Paper 3 is a quantitative paper requiring calculations like price elasticity of demand (PED), cross elasticity (XED), price elasticity of supply (PES), and the multiplier. HL also covers topics in greater analytical depth. Both levels complete the Internal Assessment."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Is The DEED Framework And How Does It Help In IB Economics Essays?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "DEED stands for Define, Explain, Example, Diagram. This is a framework for addressing extended-response questions in IB Economics Paper 1, which includes defining each key term, elucidating the economic reasoning, providing a real-world example, and an accurate diagram supports the analysis. Following DEED helps students hit the IB assessment criteria consistently and avoid the most common mark loss: writing strong explanations but forgetting diagrams or real-world application."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Private Economics Tutoring Sessions In Dubai Available Online Or In Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones. Most students searching for an economics tutor near me use both formats across the year, switching to online during heavy exam weeks."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Are Diagrams, Evaluation, And Data-Response Questions Practiced?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "These three skills separate top-band Economics students from the rest, so they're built into every session. Diagram work covers accurate drawing and labelling of supply and demand, cost curves, and market structure diagrams. Evaluation practice focuses on building balanced arguments that weigh multiple perspectives, assumptions, and real-world context. Data-response practice uses past paper extracts so students learn to interpret tables, calculate figures, and structure answers to the command word being asked."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Should A Student Start Economics Tutoring Before Their Board Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Economics, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment portfolio of three commentaries is built across both years. AP Microeconomics and AP Macroeconomics students need at least four months before the May AP exam window."
-                    }
+            "mainEntity": faqSections.economics.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         },
         {
             "@context": "http://schema.org",
@@ -223,49 +197,104 @@ const EconomicsTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('economics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('economics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('economics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('economics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EconomicsTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="How Ignite's Students Feel About Their Economics Tutoring"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EconomicsTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("economics-tutoring")}
+                            title="Meet Your Experienced Economics Tutors in Dubai"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('economics')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('economics')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('economics')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('economics')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EconomicsTutorsIgniteAchievements />
+                        <StartSteps config={getStartStepsData('economics')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EconomicsTutorsUsps />
+                        <CourseCentres
+                            title="Study Economics With Us in Dubai"
+                            intro="You can sit down with our Economics tutors in Dubai at either of our two learning centres, or learn online if getting here is tricky."
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EconomicsTutorsFAQSection {...faqSections.economics} />
+                        <FAQSection {...faqSections.economics} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="Study Smarter With Economics Resources and Exam Tips" />
                     </section>
                 </LazySection>
 

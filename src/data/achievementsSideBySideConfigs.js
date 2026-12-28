@@ -472,6 +472,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "act tutors in dubai"
   },
+
+  economics: {
+    title: "Helping Students at <highlight>Every Study Stage</highlight>",
+    subtitle: "Behind our institute's numbers are years of teaching, one-to-one help and focused exam practice across international curricula.",
+    description: "Behind our institute's numbers are years of teaching, one-to-one help and focused exam practice across international curricula.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years of Teaching",
+        description: "Experienced tutors guide students towards their academic goals.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Practice Materials",
+        description: "Comprehensive study materials help students prepare for examinations.",
+        color: "blue-text"
+      },
+      {
+        number: "7/7",
+        title: "Marks Across Subjects",
+        description: "Focused tuition helps students aim for top grades.",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student Success Stories",
+        description: "Personalised guidance supports students throughout their academic journey.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Get a Free Demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "economics tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

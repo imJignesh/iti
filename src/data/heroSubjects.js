@@ -436,29 +436,30 @@ export const subjectPages = {
   },
 
   "economics": {
-    title: "Economics Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Experienced Tutors, Better Grades",
-    description: "Unlock your potential with Dubai's best Economics tutors. Our experts combine deep subject knowledge with tailored guidance to build a strong, confident understanding, driving you toward academic excellence.",
+    eyebrowAboveTitle: true,
+    title: "Economics Tutors in Dubai for Confident Exam Preparation",
+    subtitle: "Understand Economics Beyond the Textbook",
+    description: "Our Economics tutors in Dubai help students make sense of economic theories, interpret diagrams and develop well-reasoned exam answers. At Ignite Training Institute, lessons follow your child's curriculum, exam board and learning needs, with practical examples and focused revision to build confidence.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Curriculum Support",
+        text: "IGCSE, A-Level, IB & AP Support"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online & In-Person Lessons"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai (Sheikh Zayed Road & JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
         ariaLabel: "Economics Tutors"
       }

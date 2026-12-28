@@ -805,6 +805,77 @@ export const subjectSupportConfig = {
         description: "Finishing a mock exam is only half the job. Once students understand why they lost marks, it's much easier to decide what to revise next. Our subject specialists go through each student's performance and give feedback they can actually use to improve their preparation."
       }
     ]
+  },
+  economics: {
+    subHeading: "Our Courses",
+    heading: "Economics Tutoring That Follows Your Child's Curriculum",
+    accordionItems: [
+      {
+        title: "One-to-One Economics Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Lessons planned around your child's syllabus and goals",
+          "A first assessment to spot strengths and gaps",
+          "Economic theories and diagrams explained in clear terms",
+          "Flexible timings for online or in-person lessons",
+          "Regular practice and helpful feedback"
+        ],
+        description: "Some students are stuck on one topic, while others need steady help all year. Our Economics tutors in Dubai start from what your child already understands and show them how to improve their written answers."
+      },
+      {
+        title: "IGCSE and GCSE Economics Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Lessons matched to your child's exam-board specification",
+          "Help with supply and demand, elasticity and how markets behave",
+          "Practice with economic calculations and diagrams",
+          "Past-paper questions and well-organised written answers",
+          "Revision focused on the areas your child finds hard"
+        ],
+        description: "Get comfortable with economics, from how resources are shared to why governments step in. An IGCSE Economics tutor helps students read information properly and explain the thinking behind their answers."
+      },
+      {
+        title: "AS and A-Level Economics Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Help for both AS and full A-Level students",
+          "Microeconomic and macroeconomic theory",
+          "Support with essays, data extracts and economic models",
+          "Practice questions and mark schemes from your exam board",
+          "Mock papers, with feedback on how to evaluate better"
+        ],
+        description: "Definitions alone won't take students very far at this stage. An A Level Economics tutor helps them analyse, evaluate and see how theories apply to markets, government choices and the wider economy."
+      },
+      {
+        title: "IB Economics Tuition (MYP and IBDP)",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "MYP help that follows the school's Individuals and Societies course",
+          "IBDP tuition at both Higher Level and Standard Level",
+          "Real-life examples and correctly labelled diagrams",
+          "Paper 1 essays and Paper 2 data-response questions",
+          "HL Paper 3 preparation and guidance for your child's own Internal Assessment work"
+        ],
+        description: "At Ignite, your IB Economics tutor plans lessons around your child's programme. MYP students get to know economic ideas better through their school course, while Diploma students prepare for what IB Economics HL and SL will ask of them."
+      },
+      {
+        title: "AP Economics Exam Preparation",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Help with AP Microeconomics and AP Macroeconomics",
+          "Support with economic models, graphs and calculations",
+          "Practice with multiple-choice and free-response questions",
+          "Resources that suit the curriculum, plus regular revision",
+          "Feedback to sharpen accuracy and exam technique"
+        ],
+        description: "Whether your child takes AP Microeconomics or AP Macroeconomics, the help fits their course. We link economic models to everyday situations and get students used to the AP exam format."
+      }
+    ]
   }
 };
 

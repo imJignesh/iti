@@ -810,6 +810,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    economics: {
+      title: "Why Students Choose <span class=\"highlight\">Ignite</span> for Economics Tutoring",
+      mobileTitle: "Why Students Choose <span class=\"highlight\">Ignite</span> for Economics Tutoring",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Tutors Who Know" width={205} height={134} />,
+          title: "Tutors Who Know",
+          desc: "Your tutor knows what's taught in international Economics and what examiners want.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Easy To Follow" width={221} height={134} />,
+          title: "Easy To Follow",
+          desc: "Stuck on a theory? Daily examples, diagrams, calculations and simple words help.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Your Own Pace" width={221} height={134} />,
+          title: "Your Own Pace",
+          desc: "We won't rush you. We'll work on your weak spots and goals.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Beyond The Textbook" width={226} height={134} />,
+          title: "Beyond The Textbook",
+          desc: "You'll see how theories work in real markets, businesses and government decisions.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Flexible Learning" width={222} height={134} />,
+          title: "Flexible Learning",
+          desc: "Study online or face-to-face, whichever suits your school week better.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Better Exam Technique" width={229} height={134} />,
+          title: "Better Exam Technique",
+          desc: "Get better at reading questions, planning answers and arguing both sides fairly.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Course-Matched Resources" width={214} height={134} />,
+          title: "Course-Matched Resources",
+          desc: "Worksheets and past papers for your course help you remember and revise alone.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress Tracking" width={221} height={134} />,
+          title: "Progress Tracking",
+          desc: "Regular tests and feedback show what you understand and what needs work.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

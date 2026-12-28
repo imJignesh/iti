@@ -654,6 +654,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  economics: {
+    subHeading: "Planning Your Child's Economics Year",
+    title: "When Should Your Child Start Economics Tuition in Dubai?",
+    description:
+      "Honestly, it comes down to your child's course, their next exams and the parts they find hard. Here's where a bit of Economics support fits into the year.",
+    items: [
+      {
+        period: "Before the New School Year",
+        title: "Start Off on Solid Ground",
+        description:
+          "Your child can get comfortable with the key ideas before starting Economics or moving up a level.",
+      },
+      {
+        period: "When School Starts",
+        title: "Keep Pace With the Class",
+        description:
+          "Tuition can follow what's being taught at school, so any doubts get cleared before they build up.",
+      },
+      {
+        period: "Through the First Term",
+        title: "Untangle the Harder Topics",
+        description:
+          "Some diagrams, sums and theories need a second look, ideally before they make later chapters even harder.",
+      },
+      {
+        period: "After School Tests",
+        title: "Fix What's Costing Marks",
+        description:
+          "Check the marks and the teacher's comments, then put your revision time into the weaker topics and questions.",
+      },
+      {
+        period: "Three to Six Months Before Finals",
+        title: "Revise Without the Last-Minute Rush",
+        description:
+          "Allow plenty of time for IGCSE and A-Level past papers, a topic recap and some timed questions.",
+      },
+      {
+        period: "In the Final Weeks",
+        title: "Refine Exam Technique",
+        description:
+          "Practise under timed conditions, review common mistakes and improve answer structure before final examinations.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1021,6 +1065,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  economics: {
+    subHeading: "Ready to Start?",
+    title: "Three Steps to Start Your Economics Tuition",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Come for a Free Demo",
+        text: "Meet a tutor, tell us your child's syllabus and watch us teach.",
+      },
+      {
+        number: "02",
+        title: "See What's Missing",
+        text: "We find out what your child knows and where they're getting stuck.",
+      },
+      {
+        number: "03",
+        title: "Begin a Personalised Study Plan",
+        text: "Start lessons matched to the student's syllabus, needs and preferred learning format.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1182,6 +1249,16 @@ export const courseGalleryConfig = {
     description:
       "Take a look inside Ignite’s learning centres in Dubai, where students practise under timed examination conditions, review their papers with experienced tutors and receive guidance to prepare for their final examinations.",
     dialogLabel: "Test series assessment environment photo gallery",
+    images: courseGalleryImages,
+  },
+  economics: {
+    id: "economics-gallery",
+    subHeading: "Life at Ignite",
+    titlePrefix: "Inside an",
+    titleHighlight: "Economics Class at Ignite",
+    description:
+      "Here's how our students learn at Ignite, in focused one-to-one lessons or small group chats, and what they work through before their exams.",
+    dialogLabel: "Economics class photo gallery",
     images: courseGalleryImages,
   },
 };

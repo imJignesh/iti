@@ -426,6 +426,33 @@ export const whatWeOfferData = {
         description: "See how your exam results compare with those of other students across the UAE. Percentile rankings show you exactly where you place, so you can aim a little higher each time."
       }
     ]
+  },
+  "economics": {
+    subHeading: "How Else Can We Help?",
+    heading: "Support for Your Child Beyond the Economics Lesson",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Finding Schools",
+        description: "Look at schools that match what your child studies and how they learn."
+      },
+      {
+        number: "02",
+        title: "Curriculum Advice",
+        description: "Find the curriculum that fits your child's strengths and plans for later."
+      },
+      {
+        number: "03",
+        title: "Picking Subjects",
+        description: "Pick well-matched subjects your child enjoys and that help their long-term goals."
+      },
+      {
+        number: "04",
+        title: "University Plans",
+        description: "Think about which subject mix suits your child's chosen university and career."
+      }
+    ]
   }
 };
 

@@ -783,34 +783,42 @@ export const faqSections = {
   },
 
   "economics": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Economics </highlight> Tutoring",
-    "description": "Here are some of the most common questions we receive about our Economics tutoring services in Dubai.",
+    "subHeading": "FAQs",
+    "title": "Your Questions About <highlight>Economics</highlight> Tutoring, Answered",
+    "description": "Wondering about our Economics lessons, the courses we cover or exam preparation? Start right here.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Economics Courses Do Ignite's Economics Tutors In Dubai Cover?",
-        "answer": "Ignite's Economics tutors in Dubai cover Cambridge IGCSE Economics (0455), UK GCSE Economics (AQA, OCR, Edexcel), Cambridge International AS and A-Level Economics (9708), Pearson Edexcel A-Level Economics (9EC0), AQA A-Level Economics (7136), IB Economics (SL and HL), and both College Board AP courses: AP Microeconomics and AP Macroeconomics. Tutoring is matched to the exact board and level your school follows."
+        "question": "Which curricula do your Economics tutors in Dubai support?",
+        "answer": "Ignite provides Economics tuition for IGCSE and GCSE, AS and A-Level, IB MYP and IBDP, and both AP Microeconomics and AP Macroeconomics. Lessons are matched to the qualification and syllabus followed by the student."
       },
       {
-        "question": "What's The Difference Between IB Economics SL And HL?",
-        "answer": "IB Economics SL and HL share the same four units and both sit Paper 1 (extended-response essays) and Paper 2 (data-response). The key difference is Paper 3, which only HL students take. Paper 3 is a quantitative paper requiring calculations like price elasticity of demand (PED), cross elasticity (XED), price elasticity of supply (PES), and the multiplier. HL also covers topics in greater analytical depth. Both levels complete the Internal Assessment."
+        "question": "Can an IGCSE Economics tutor help with Cambridge and Edexcel?",
+        "answer": "Yes. We plan IGCSE lessons around your exam board. Whether you're actually taking Cambridge IGCSE Economics (0455) or Pearson Edexcel International GCSE Economics (4EC1), we'll help with the key ideas, diagrams, calculations and exam questions."
       },
       {
-        "question": "What Is The DEED Framework And How Does It Help In IB Economics Essays?",
-        "answer": "DEED stands for Define, Explain, Example, Diagram. This is a framework for addressing extended-response questions in IB Economics Paper 1, which includes defining each key term, elucidating the economic reasoning, providing a real-world example, and an accurate diagram supports the analysis. Following DEED helps students hit the IB assessment criteria consistently and avoid the most common mark loss: writing strong explanations but forgetting diagrams or real-world application."
+        "question": "How can an A Level Economics tutor help improve exam answers?",
+        "answer": "Tutors help you go beyond memorising definitions. You'll apply theory to the given situation, make sense of data and build logical arguments. You'll practise essay writing, diagrams and evaluation with questions suited to your exam board."
       },
       {
-        "question": "Are Private Economics Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones. Most students searching for an economics tutor near me use both formats across the year, switching to online during heavy exam weeks."
+        "question": "What is the difference between IB Economics HL and SL?",
+        "answer": "Both levels study introductory economics, microeconomics, macroeconomics and the global economy. HL involves additional depth and an extra examination, Paper 3, which includes quantitative tasks and policy recommendations. Both levels complete an Internal Assessment portfolio of three commentaries."
       },
       {
-        "question": "How Are Diagrams, Evaluation, And Data-Response Questions Practiced?",
-        "answer": "These three skills separate top-band Economics students from the rest, so they're built into every session. Diagram work covers accurate drawing and labelling of supply and demand, cost curves, and market structure diagrams. Evaluation practice focuses on building balanced arguments that weigh multiple perspectives, assumptions, and real-world context. Data-response practice uses past paper extracts so students learn to interpret tables, calculate figures, and structure answers to the command word being asked."
+        "question": "Does Ignite prepare students for AP Microeconomics and AP Macroeconomics?",
+        "answer": "Yes. We teach each course separately, with its own economic models, graphs, calculations and exam questions. Our tutors help you practise the multiple-choice and free-response questions you'll see in AP Economics exams."
       },
       {
-        "question": "How Soon Should A Student Start Economics Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and A-Level Economics, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment portfolio of three commentaries is built across both years. AP Microeconomics and AP Macroeconomics students need at least four months before the May AP exam window."
+        "question": "Can I study with an online Economics tutor at Ignite?",
+        "answer": "Yes. Ignite offers one-to-one Economics lessons online, as well as face-to-face tuition at our two Dubai centres. Online classes work well if you need flexible timings or live elsewhere in the UAE."
+      },
+      {
+        "question": "How can I find the right Economics tutor near me in Dubai?",
+        "answer": "Consider your child's qualification, exam board and learning needs. Ignite has centres on Sheikh Zayed Road and in JLT. A free demo class gives your child an opportunity to experience the teaching approach before enrolling."
+      },
+      {
+        "question": "When should students start Economics tutoring before their exams?",
+        "answer": "Ideally, IGCSE and A-Level students should allow three to six months for structured examination preparation. IB students may benefit from beginning in DP1, while AP students should allow at least four months to prepare for the May AP examination window. Earlier support is useful when students struggle to understand foundational concepts."
       }
     ]
   },

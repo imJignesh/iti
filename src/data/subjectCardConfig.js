@@ -591,6 +591,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  economics: {
+    subHeading: "Topics We Cover",
+    title: 'Making Every Part of <span class="highlight">Economics</span> Clear',
+    subjectRows: [
+      ["Scarcity and Opportunity Cost", "Resource Allocation", "Demand and Supply", "Elasticity"],
+      ["Market Structures", "Costs and Revenue", "Market Failure", "Government Intervention"],
+      ["Economic Growth", "Inflation", "Unemployment", "Fiscal Policy"],
+      ["Monetary Policy", "International Trade", "Exchange Rates", "Economic Development"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "economics tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

@@ -79,7 +79,8 @@ export const trainersData = {
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },
   ],
   "economics-tutoring": [
-    { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Economics & Business", experience: "10+ YEARS", color: "blue" },
+    { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Economics & Business Studies", experience: "10+ YEARS", color: "blue" },
+    { name: "BUSHRA SHAIKH", img: "/images/team/bushra-tutor.webp", subtitle: "Economics & Business Studies", experience: "5 YEARS", color: "green" },
   ],
   "english-tutoring": [
     { name: "ANUJA", img: "/images/team/Anuja.webp", subtitle: "English", experience: "10+ YEARS", color: "green" },
