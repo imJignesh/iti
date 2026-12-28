@@ -587,7 +587,7 @@ export const faqSections = {
         "answer": "Your child meets a tutor and tries a short lesson, and you see how they teach. There's no pressure to join afterwards. Book a free demo class to try it."
       },
       {
-        "question": "Can I find a private tutor near me?",
+        "question": "Where can I find a private tutor in Dubai?",
         "answer": "Our centres are on Sheikh Zayed Road, near Emirates Towers Metro, and in JLT, Dubai. If you live elsewhere in Dubai, our online lessons work from home."
       },
       {
@@ -637,7 +637,7 @@ export const faqSections = {
       },
       {
         "question": "Do You Offer Online Accounting Tutoring As Well As In-Person?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many students searching for an accounting tutor near me end up using both formats across the year."
+        "answer": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many accounting students end up using both formats across the year."
       },
       {
         "question": "How Do Tutors Help With The Calculation-Heavy Parts Of Accounting?",
@@ -670,7 +670,7 @@ export const faqSections = {
       },
       {
         "question": "Are Private Biology Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for diagrams, data questions, and past paper review. Most students searching for a biology tutor near me use both formats across the year, switching to online during heavy exam weeks."
+        "answer": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for diagrams, data questions, and past paper review. Most biology students use both formats across the year, switching to online during heavy exam weeks."
       },
       {
         "question": "Which Biology Topics Do Students Most Often Need Help With?",
@@ -748,7 +748,7 @@ export const faqSections = {
       },
       {
         "question": "Are Private Chemistry Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most students searching for a chemistry tutor near me use both formats across the year."
+        "answer": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most chemistry students use both formats across the year."
       },
       {
         "question": "How Soon Should A Student Start Chemistry Tutoring Before Their Board Exams?",
@@ -851,7 +851,7 @@ export const faqSections = {
       },
       {
         "question": "Do You Offer Online English Tutoring As Well As In-Person In Dubai?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most students searching for an English tutor near me end up using both formats across the year."
+        "answer": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most English students end up using both formats across the year."
       },
       {
         "question": "How Do Tutors Help With English Essays And Unseen Text Analysis?",
@@ -884,7 +884,7 @@ export const faqSections = {
       },
       {
         "question": "Do You Offer Online French Tutoring As Well As In-Person In Dubai?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most students searching for a French tutor near me end up using both formats across the year."
+        "answer": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most French students end up using both formats across the year."
       },
       {
         "question": "How Are Speaking And Listening Skills Prepared For French Exams?",
@@ -924,8 +924,8 @@ export const faqSections = {
         "answer": "Yes, for both courses at SL and HL. Analysis and Approaches (AA) is the pure-maths-heavy route built around algebra, calculus and proof, and it suits engineering, physics and mathematics degrees. Applications and Interpretation (AI) leans towards statistics and modelling, for fields like business, design and social sciences. The right choice depends on the degree you want to study."
       },
       {
-        "question": "Can I find a math tutor near me, or learn online?",
-        "answer": "Both are possible. We teach in person at DIFC and JLT, and we also run one-to-one online lessons across the UAE. Online lessons use the same tutors and structure, with a shared whiteboard for working through problems, graphs and past paper questions step by step."
+        "question": "Can I learn maths in person in Dubai, or online?",
+        "answer": "Both are possible. We teach in person on Sheikh Zayed Road and in JLT, and we also run one-to-one online lessons across the UAE. Online lessons use the same tutors and structure, with a shared whiteboard for working through problems, graphs and past paper questions step by step."
       },
       {
         "question": "Can one maths and science tutor help with Physics too?",
@@ -1000,7 +1000,7 @@ export const faqSections = {
         "schemaAnswer": "Students often struggle with circular motion, electromagnetic induction, and thermal physics. Our A-level physics tutors break these down with worked examples and graph practice."
       },
       {
-        "question": "Are there tutors for physics near me in Dubai?",
+        "question": "Are there physics tutors across Dubai?",
         "answer": "Yes. We offer home lessons across Dubai, including Marina, JLT, Downtown, Jumeirah, and Business Bay, plus in-person classes at our centres. Online is available too."
       },
       {
@@ -1060,7 +1060,7 @@ export const faqSections = {
       },
       {
         "question": "Do You Offer Online Psychology Tutoring As Well As In-Person?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online psychology tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, essay plans, and past paper questions. Many students searching for a psychology tutor near me end up using both formats across the year."
+        "answer": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online psychology tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, essay plans, and past paper questions. Many psychology students end up using both formats across the year."
       },
       {
         "question": "How Soon Before Exams Should A Student Start Psychology Tutoring?",
@@ -1104,7 +1104,7 @@ export const faqSections = {
         "answer": "Lessons are matched to your exam. We cover MYP, IB Ab Initio and Language B, Cambridge IGCSE, Edexcel International GCSE, GCSE, AS and A Level, and AP Spanish Language and Culture."
       },
       {
-        "question": "I searched for a Spanish tutor near me. Can I study online?",
+        "question": "Can I study Spanish online?",
         "answer": "Yes. Online lessons use the same tutors and lesson style as our centres. This also helps families in Abu Dhabi and other parts of the UAE, so travel is not a problem."
       },
       {
