@@ -375,7 +375,7 @@ export const faqSections = {
       },
       {
         "question": "Do you have an IGCSE tuition centre in Dubai?",
-        "answer": "Yes. We teach at our Sheikh Zayed Road and JLT centres. If you’re searching for IGCSE tuition near me, pick the one that’s closer to home or school. You can also learn online."
+        "answer": "Yes. We teach at our Sheikh Zayed Road and JLT centres. Pick the one that’s closer to home or school. You can also learn online."
       },
       {
         "question": "Is IGCSE online tuition as good as in-person classes?",

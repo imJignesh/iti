@@ -132,7 +132,7 @@ export default function GmbLandingPage() {
         <GmbHowItWorks />
         <LazySection>
           <div data-scroll-section>
-            <GmbTutors />
+            <GmbTutors location="Sheikh Zayed Road, Dubai" />
           </div>
         </LazySection>
         <LazySection>
