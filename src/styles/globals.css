@@ -520,3 +520,73 @@ option {
     white-space: normal;
   }
 }
+
+/* Course pages: body copy in the same size and colour as the homepage */
+.courseCopy p.heading-subtitle,
+.courseCopy .yearPlannerHeader p.intro,
+.courseCopy .plannerCard p,
+.courseCopy p.desc,
+.courseCopy li.fontSizeL span,
+.courseCopy [class*="testimonialText"],
+.courseCopy .galleryHeader p,
+.courseCopy .step-desc,
+.courseCopy .mindsetIntro,
+.courseCopy p.text-muted,
+.courseCopy .stepCard p,
+.courseCopy .courseCentres p,
+.courseCopy .border-bottom div,
+.courseCopy .testimonialHeader ~ p,
+.courseCopy .blogCardDesc {
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 1.7 !important;
+}
+
+.courseCopy p.heading-subtitle,
+.courseCopy .yearPlannerHeader p.intro,
+.courseCopy .plannerCard p,
+.courseCopy li.fontSizeL span,
+.courseCopy [class*="testimonialText"],
+.courseCopy .galleryHeader p,
+.courseCopy .step-desc,
+.courseCopy .mindsetIntro,
+.courseCopy p.text-muted,
+.courseCopy .stepCard p,
+.courseCopy .courseCentres p,
+.courseCopy .border-bottom div,
+.courseCopy .testimonialHeader ~ p,
+.courseCopy .blogCardDesc,
+.courseCopy .border-bottom h3 {
+  color: var(--blue-color) !important;
+}
+
+@media (max-width: 575px) {
+  .courseCopy p.heading-subtitle,
+  .courseCopy .yearPlannerHeader p.intro,
+  .courseCopy .plannerCard p,
+  .courseCopy p.desc,
+  .courseCopy li.fontSizeL span,
+  .courseCopy [class*="testimonialText"],
+  .courseCopy .galleryHeader p,
+  .courseCopy .step-desc,
+  .courseCopy .mindsetIntro,
+  .courseCopy p.text-muted,
+  .courseCopy .stepCard p,
+  .courseCopy .courseCentres p,
+  .courseCopy .border-bottom div,
+  .courseCopy .testimonialHeader ~ p,
+  .courseCopy .blogCardDesc {
+    font-size: 14px !important;
+  }
+}
+
+.courseCopy .col-md-6 > p.desc {
+  color: var(--blue-color) !important;
+}
+
+/* Course pages: shown once the element has entered the screen (see RevealOnView) */
+.courseCopy .fade-in-section[data-seen] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}

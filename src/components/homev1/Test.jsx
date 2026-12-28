@@ -4,8 +4,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 
 const tests = [
-    { number: "01.", title: "ACT", label: "American College Testing", details: ["Total Courses: 2", "Online & In-Person"], image: "/images/test-section1.webp", href: "/act-tutors-in-dubai/" },
-    { number: "02.", title: "AP", label: "Advanced Placements", details: ["Total Courses: 2", "Online & In-Person"], image: "/images/test-section2.webp", href: "/advanced-placements-tutors-in-dubai/" },
+    { number: "01.", title: "ACT", label: "American College Testing", details: ["Total Courses: 2", "Online & In-Person"], image: "/images/test-section1.webp", href: "/act-tutors-in-dubai" },
+    { number: "02.", title: "AP", label: "Advanced Placements", details: ["Total Courses: 2", "Online & In-Person"], image: "/images/test-section2.webp", href: "/advanced-placements-tutors-in-dubai" },
     { number: "03.", title: "UCAT", label: "University Clinical Aptitude Test", details: ["Total Courses: 2", "Online & In-Person"], image: "/images/test-section3.webp", href: "#" },
 ];
 

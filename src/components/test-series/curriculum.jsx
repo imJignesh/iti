@@ -126,7 +126,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/ib-curriculum-tutors-in-dubai/"
+                        href="/ib-curriculum-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
@@ -146,7 +146,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/courses/igcse-tutors-in-dubai/"
+                        href="/courses/igcse-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
@@ -166,7 +166,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/courses/a-level-tutors-in-dubai/"
+                        href="/courses/a-level-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
@@ -213,7 +213,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/act-tutors-in-dubai/"
+                        href="/act-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
@@ -233,7 +233,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/advanced-placements-tutors-in-dubai/"
+                        href="/advanced-placements-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
@@ -253,7 +253,7 @@ const IBCurriculumStages = () => {
                     />{" "}
                     <h3>
                       <a
-                        href="/ucat-tutors-in-dubai/"
+                        href="/join-free-demo-class"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}

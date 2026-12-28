@@ -54,19 +54,7 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
             "@type": "Organization",
             "name": "Ignite Training Institute - Maths Tutors In Dubai",
             "url": "https://ignitetraininginstitute.com/maths-tutor-in-dubai/",
-            "logo": "https://ignitetraininginstitute.com/wp-content/uploads/2023/02/ignitefinallogos_1.svg",
-            "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.9",
-                "reviewCount": "79",
-                "bestRating": "5",
-                "author": {
-                    "@type": "Organization",
-                    "name": "Google",
-                    "sameAs": "https://www.google.com/"
-                },
-                "url": "https://www.google.com/maps/place/Ignite+Training+Institute/@25.2166721,55.2777655,15z/data=!4m6!3m5!1s0x3e5f43b8f8e29eb3:0x44b31b9a92cc00dc!8m2!3d25.2166721!4d55.2777655!16s%2Fg%2F11gng101r0"
-            }
+            "logo": "https://ignitetraininginstitute.com/wp-content/uploads/2023/02/ignitefinallogos_1.svg"
         },
         {
             "@context": "https://schema.org/",
@@ -277,7 +265,7 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
                     <section data-scroll-section>
                         <CourseCentres
                             title="Visit Our Maths Tuition Centres"
-                            intro="Whether you search for a math tutor near me or maths tuition near me, we have two centres in Dubai, in DIFC and JLT. Learn in person at either one, or take one-to-one lessons online from anywhere in the UAE."
+                            intro="Whether you search for a math tutor near me or maths tuition near me, we have two centres in Dubai, on Sheikh Zayed Road and in JLT. Learn in person at either one, or take one-to-one lessons online from anywhere in the UAE."
                         />
                     </section>
                 </LazySection>

@@ -1,4 +1,5 @@
 import LazySection from "@/components/LazySection";
+import RevealOnView from "@/components/shared/RevealOnView";
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
 import dynamic from 'next/dynamic';
@@ -111,7 +112,7 @@ const homeschoolingSchema = [
         "name": "Does Ignite Offer One-On-One And Small Group Homeschooling Sessions?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. The Customised One-on-One Programme suits students who need fully individualised pacing, mid-year curriculum switches, or focused weak-subject support. The Full Syllabus Group Programme runs 3-6 students in small cohorts across a 10-month structured calendar. Both programmes are available online and in-person at the DIFC and JLT centres."
+          "text": "Yes. The Customised One-on-One Programme suits students who need fully individualised pacing, mid-year curriculum switches, or focused weak-subject support. The Full Syllabus Group Programme runs 3-6 students in small cohorts across a 10-month structured calendar. Both programmes are available online and in-person at the Sheikh Zayed Road and JLT centres."
         }
       },
       {
@@ -473,7 +474,8 @@ const HomeSchooling = ({ headerHeight, faqConfig }) => {
       />
 
       {/* 3. APPLY the style for paddingTop to the scroll container */}
-      <div className='overflow-hidden innerpage page-content-padding'>
+      <div className='overflow-hidden innerpage page-content-padding courseEyebrows courseCopy'>
+        <RevealOnView scope=".courseCopy" />
         <section className="hero-section">
           <div className="hero-container">
             {/* LCP Image moved here for immediate painting (SSR) */}

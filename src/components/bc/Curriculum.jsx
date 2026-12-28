@@ -112,7 +112,7 @@ export default function IBCurriculumStages() {
             </div>
             <div className="text-center">
               <a
-                href="/courses/igcse-tutors-in-dubai/"
+                href="/courses/igcse-tutors-in-dubai"
                 style={{ textDecoration: "none" }}
               >
                 <button
@@ -193,7 +193,7 @@ export default function IBCurriculumStages() {
             </div>
             <div className="text-center">
               <a
-                href="/courses/a-level-tutors-in-dubai/"
+                href="/courses/a-level-tutors-in-dubai"
                 style={{ textDecoration: "none" }}
               >
                 <button

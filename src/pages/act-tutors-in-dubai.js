@@ -91,10 +91,10 @@ const act = ({ headerHeight }) => {
         },
         {
           "@type": "Question",
-          "name": "Where In Dubai Can I Take ACT Classes, DIFC, JLT, Or Online?",
+          "name": "Where In Dubai Can I Take ACT Classes, Sheikh Zayed Road, JLT, Or Online?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ignite Training Institute offers ACT classes at two centres in Dubai. The DIFC location at Al Moosa Tower 1 on Sheikh Zayed Road is convenient for students near Emirates Towers Metro and the wider Downtown area. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutors. We also offer fully online ACT classes for students based in Abu Dhabi, Sharjah, or other emirates, as well as students whose school schedule makes commuting difficult. The online format uses live video sessions, shared digital whiteboards, and the same diagnostic and mock test workflow as in-person classes."
+            "text": "Ignite Training Institute offers ACT classes at two centres in Dubai. The Sheikh Zayed Road location at Al Moosa Tower 1 is convenient for students near Emirates Towers Metro and the wider Downtown area. The JLT location at Tiffany Tower in Cluster W serves students from Dubai Marina, JBR, and the Greens. Both centres run the same programmes with the same tutors. We also offer fully online ACT classes for students based in Abu Dhabi, Sharjah, or other emirates, as well as students whose school schedule makes commuting difficult. The online format uses live video sessions, shared digital whiteboards, and the same diagnostic and mock test workflow as in-person classes."
           }
         },
         {

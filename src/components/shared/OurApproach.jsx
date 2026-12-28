@@ -71,12 +71,6 @@ export default function OurApproach({ config = {} }) {
       </div>
 
       <style jsx>{`
-        @font-face {
-          font-family: "Monstra";
-          src: url("/fonts/Monstra.ttf") format("truetype");
-          font-weight: normal;
-          font-style: normal;
-        }
 
         .aboutignite-card {
           text-align: center;

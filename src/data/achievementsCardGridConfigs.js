@@ -9,7 +9,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our A-Level students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -33,8 +33,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -52,7 +52,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our A-Level students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -76,8 +76,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -120,7 +120,7 @@ export const cardGridConfigs = {
       },
       {
         number: "2600+",
-        title: "Student Success Stories",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IBDP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -138,7 +138,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our IBDP students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -162,8 +162,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IBDP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -181,9 +181,9 @@ export const cardGridConfigs = {
     description: "Each number below reflects the effort of students who came to us for IGCSE tuition and left with stronger grades and more confidence.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
-        description: "A decade of helping students through IGCSE exams.",
+        description: "12+ years of helping students through IGCSE exams.",
         bgImage: "/assets/linear1.webp",
         gradient: ["#00A491", "#003E37"],
         color: "teal-text"
@@ -205,8 +205,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Students we’ve supported on their way to better results.",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -224,7 +224,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our IGCSE students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -248,8 +248,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IGCSE student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -267,7 +267,7 @@ export const cardGridConfigs = {
     description: "Each achievement reflects the work of students and tutors who have been part of the Ignite learning journey.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Supporting students across international curricula.",
         bgImage: "/assets/linear1.webp",
@@ -291,8 +291,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Students supported through different academic stages.",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -310,7 +310,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our MYP students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -334,8 +334,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised MYP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],
@@ -353,7 +353,7 @@ export const cardGridConfigs = {
     description: "Each achievement at Ignite reflects the dedication & academic growth of our homeschooling students over the years.",
     stats: [
       {
-        number: "10+",
+        number: "12+",
         title: "Years Of Experience",
         description: "Proven expertise in guiding students toward excellence",
         bgImage: "/assets/linear1.webp",
@@ -377,8 +377,8 @@ export const cardGridConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised homeschooling student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],

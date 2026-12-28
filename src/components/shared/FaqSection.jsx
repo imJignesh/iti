@@ -50,6 +50,20 @@ export default function FaqSection({
       </span>
     ));
 
+  // Turns the phrases listed in faq.links into links inside a plain-text answer.
+  const renderAnswer = ({ answer, links }) => {
+    if (typeof answer === "function") return answer();
+    if (!links) return answer;
+    const phrases = Object.keys(links).map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return answer.split(new RegExp(`(${phrases.join("|")})`)).map((part, i) =>
+      links[part] ? (
+        <a key={i} href={links[part]} style={{ color: "#1e3a8a", textDecoration: "underline" }}>{part}</a>
+      ) : (
+        part
+      )
+    );
+  };
+
   return (
     <div
       className=" d-flex justify-content-center align-items-center bg-white mx-auto fade-in-section"
@@ -192,7 +206,7 @@ export default function FaqSection({
                         marginBottom: "1em"
                       }}
                     >
-                      {typeof faq.answer === 'function' ? faq.answer() : faq.answer}
+                      {renderAnswer(faq)}
                     </div>
                   </div>
                 </div>

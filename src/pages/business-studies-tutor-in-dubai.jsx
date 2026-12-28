@@ -83,7 +83,7 @@ const BusinessTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online Business Studies Tutoring As Well As In-Person?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online business studies tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, calculations, and past paper questions. Many students use a mix of both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online business studies tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, calculations, and past paper questions. Many students use a mix of both formats across the year."
                     }
                 },
                 {

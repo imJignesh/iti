@@ -6,7 +6,7 @@ const testData = [
     label: "AMERICAN COLLEGE TESTING",
     details: ["Online & In-Person"],
     btn: "VIEW COURSES",
-    link: "/act-tutors-in-dubai/",
+    link: "/act-tutors-in-dubai",
   },
   {
     number: "02.",
@@ -15,7 +15,7 @@ const testData = [
     label: "ADVANCED PLACEMENTS",
     details: ["Online & In-Person"],
     btn: "VIEW COURSES",
-    link: "/advanced-placements-tutors-in-dubai/",
+    link: "/advanced-placements-tutors-in-dubai",
   },
   {
     number: "03.",

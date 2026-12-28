@@ -111,7 +111,7 @@ const ChemistryTutorsInDubai = ({ headerHeight }) => {
                     "name": "Are Private Chemistry Tutoring Sessions In Dubai Available Online Or In Person?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most students searching for a chemistry tutor near me use both formats across the year."
+                        "text": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most students searching for a chemistry tutor near me use both formats across the year."
                     }
                 },
                 {

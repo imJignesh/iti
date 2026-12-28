@@ -142,6 +142,21 @@ export const subjectCardConfig = {
       ["Accounting", "English Language & Literature", "Psychology"],
       ["Computer Science", "French", "Spanish", "Statistics"],
     ],
+    subjectLinks: {
+      "Mathematics & Further Mathematics": "/maths-tutor-in-dubai",
+      "Physics": "/physics-tutor-in-dubai",
+      "Chemistry": "/chemistry-tutor-in-dubai",
+      "Biology": "/biology-tutor-in-dubai",
+      "Economics": "/economics-tutor-in-dubai",
+      "Business Studies": "/business-studies-tutor-in-dubai",
+      "Accounting": "/accounting-tutor-in-dubai",
+      "English Language & Literature": "/english-tutor-in-dubai",
+      "Psychology": "/psychology-tutor-in-dubai",
+      "Computer Science": "/computer-science-tutor-in-dubai",
+      "French": "/french-tutor-in-dubai",
+      "Spanish": "/spanish-tutor-in-dubai",
+      "Statistics": "/maths-tutor-in-dubai",
+    },
     titleTag: "h3",
     bubbleTag: "h3",
     bubblePadding: "11px 24px",
@@ -396,7 +411,7 @@ export const subjectCardConfig = {
     description:
       "Board and level matter when choosing a math tutor in Dubai. Our IGCSE, A Level and IB maths tutors match lessons to the exact course your school follows.",
     footerText:
-      "Get help with algebra, geometry, trigonometry, calculus, probability, statistics and problem solving, along with past paper practice, one-to-one online or in person at DIFC and JLT.",
+      "Get help with algebra, geometry, trigonometry, calculus, probability, statistics and problem solving, along with past paper practice, one-to-one online or in person on Sheikh Zayed Road and in JLT.",
     subjectRows: [
       ["Cambridge IGCSE Maths (0580)", "Edexcel International GCSE Maths (4MA1)"],
       ["Core and Extended", "Additional Maths (0606)", "Cambridge AS and A Level Maths (9709)"],

@@ -96,8 +96,7 @@ export default function BoardsAndStructure() {
         </div>
 
         <p className="bsLinks">
-          Comparing pathways? Read our{" "}
-          <a href="/blog/ib-vs-ap-comparison">IB vs AP comparison</a>. Wondering about credit? See{" "}
+          Wondering about credit? See{" "}
           <a href="/blog/do-ap-classes-count-as-college-credit">whether AP classes count as college credit</a>.
         </p>
       </div>

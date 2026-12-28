@@ -110,7 +110,7 @@ const PsychologyTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online Psychology Tutoring As Well As In-Person?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online psychology tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, essay plans, and past paper questions. Many students searching for a psychology tutor near me end up using both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online psychology tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, essay plans, and past paper questions. Many students searching for a psychology tutor near me end up using both formats across the year."
                     }
                 },
                 {

@@ -242,7 +242,7 @@ export const subjectSupportConfig = {
         bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
         mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
         highlights: [
-          "Available as an alternative to in-person classes at the DIFC and JLT centres",
+          "Available as an alternative to in-person classes at the Sheikh Zayed Road and JLT centres",
           "Taught through our institute’s AP programme, so you can choose the format that suits you",
           "Can be started after a free demo class"
         ],
@@ -404,7 +404,7 @@ export const subjectSupportConfig = {
           "Core and Extended content covered",
           "Exam-style questions and past papers",
           "Answers marked against the board mark scheme",
-          "Online or at our DIFC and JLT centres"
+          "Online or at our Sheikh Zayed Road and JLT centres"
         ],
         description: <>Year 10 and Year 11 students prepare for Cambridge IGCSE (0580), Edexcel International (4MA1) or Additional Maths (0606). See our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE maths tutors</a>.</>
       },

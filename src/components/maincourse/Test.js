@@ -17,7 +17,7 @@ const testData = [
     label: "Targeted AP tutoring to strengthen concepts & exam readiness",
     details: ["Total Courses: 2", "Online & In-Person"],
     btn: "VIEW COURSES",
-    link: "/act-tutors-in-dubai/",
+    link: "/act-tutors-in-dubai",
   },
   {
     number: "02.",
@@ -26,7 +26,7 @@ const testData = [
     label: "Score higher on the ACT with personalized, proven preparation",
     details: ["Total Courses: 2", "Online & In-Person"],
     btn: "VIEW COURSES",
-    link: "/advanced-placements-tutors-in-dubai/",
+    link: "/advanced-placements-tutors-in-dubai",
   },
   {
     number: "03.",
