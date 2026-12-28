@@ -259,7 +259,7 @@ const CurriculumTutors = ({ config }) => {
                     />{" "}
                     <h3>
                       <a
-                        href="/ucat-tutors-in-dubai"
+                        href="/join-free-demo-class"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
