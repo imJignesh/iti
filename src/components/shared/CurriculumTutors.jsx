@@ -163,7 +163,7 @@ const CurriculumTutors = ({ config }) => {
                     />{" "}
                     <h3>
                       <a
-                        href="/courses/igcse-tutors-in-dubai"
+                        href="/courses/homeschooling-tutors-in-dubai"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{ textDecoration: "none", color: "inherit" }}
