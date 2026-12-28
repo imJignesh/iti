@@ -120,7 +120,7 @@ export const cardGridConfigs = {
       },
       {
         number: "2600+",
-        title: "Student Success Stories",
+        title: "Students Taught",
         description: "Trusted outcomes through personalised IBDP student journeys",
         bgImage: "/assets/linear4.webp",
         gradient: ["#00A491", "#003E37"],

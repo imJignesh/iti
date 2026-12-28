@@ -27,8 +27,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven results through focused IB student journeys",
         color: "teal-text"
       }
@@ -63,8 +63,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Consistent results through focused student journeys",
         color: "teal-text"
       }
@@ -99,8 +99,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven results through focused IB student journeys",
         color: "teal-text"
       }
@@ -136,8 +136,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven results through focused student journeys",
         color: "teal-text"
       }
@@ -173,8 +173,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven outcomes through tailored & goal-driven guidance",
         color: "teal-text"
       }
@@ -209,8 +209,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Real students, each with a personal plan and steady progress.",
         color: "teal-text"
       }
@@ -245,8 +245,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Real results through personalised student journeys",
         color: "teal-text"
       }
@@ -281,8 +281,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven results through focused student journeys",
         color: "teal-text"
       }
@@ -317,8 +317,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Results built through each student's own learning journey.",
         color: "teal-text"
       }
@@ -389,8 +389,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student success stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Learners who moved forward with steady support.",
         color: "teal-text"
       }
@@ -425,8 +425,8 @@ export const sideBySideConfigs = {
         color: "blue-text"
       },
       {
-        number: "2K+",
-        title: "Student Success Stories",
+        number: "2600+",
+        title: "Students Taught",
         description: "Proven results through focused student journeys",
         color: "teal-text"
       }
