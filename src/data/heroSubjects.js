@@ -23,7 +23,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -58,7 +58,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -110,7 +110,7 @@ export const subjectPages = {
     eyebrowAboveTitle: true,
     title: "AP Tutors in Dubai Who Get You Ready for the May Exams",
     subtitle: "ADVANCED PLACEMENT (AP) TUTORING IN DUBAI",
-    description: "Our AP tutoring in Dubai covers the full College Board syllabus. You get weekly classes, regular mock exams and steady free-response practice, either in a small group or one-on-one, online or at our DIFC and JLT centres.",
+    description: "Our AP tutoring in Dubai covers the full College Board syllabus. You get weekly classes, regular mock exams and steady free-response practice, either in a small group or one-on-one, online or at our Sheikh Zayed Road and JLT centres.",
     infoRow: [
       {
         icon: "/assets/medal.webp",
@@ -125,7 +125,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Location:<br /> Dubai (DIFC, JLT)"
+        text: "Location:<br /> Sheikh Zayed Road and JLT"
       }
     ],
     buttons: [
@@ -155,7 +155,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -246,7 +246,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -307,7 +307,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -337,7 +337,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -367,7 +367,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -397,7 +397,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -427,7 +427,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -457,7 +457,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -487,7 +487,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -517,7 +517,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -547,7 +547,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "DIFC and JLT <br /> Centres"
+        text: "Sheikh Zayed Road and JLT <br /> Centres"
       }
     ],
     buttons: [
@@ -577,7 +577,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -607,7 +607,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -667,7 +667,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "In Person At <br />DIFC & JLT"
+        text: "In Person At <br />Sheikh Zayed Road & JLT"
       }
     ],
     buttons: [
@@ -697,7 +697,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -757,7 +757,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -787,7 +787,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [
@@ -817,7 +817,7 @@ export const subjectPages = {
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road <br /> and JLT"
       }
     ],
     buttons: [

@@ -21,7 +21,7 @@ const MATHS_COURSES = [
       "Core and Extended content covered",
       "Exam-style questions and past papers",
       "Answers marked against the board mark scheme",
-      "Online or at our DIFC and JLT centres",
+      "Online or at our Sheikh Zayed Road and JLT centres",
     ],
     links: [{ label: "See our IGCSE maths tutors", href: "/courses/igcse-tutors-in-dubai" }],
   },

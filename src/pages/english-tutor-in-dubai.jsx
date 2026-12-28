@@ -64,7 +64,7 @@ const EnglishTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online English Tutoring As Well As In-Person In Dubai?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most students searching for an English tutor near me end up using both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most students searching for an English tutor near me end up using both formats across the year."
                     }
                 },
                 {
@@ -108,7 +108,7 @@ const EnglishTutorsInDubai = ({ headerHeight }) => {
             "@type": "Course",
             "@id": "https://ignitetraininginstitute.com/english-tutor-in-dubai",
             "name": "English Tutoring in Dubai (IB, IGCSE, A-Level, AP)",
-            "description": "English tutoring in Dubai for IB (MYP and IBDP), IGCSE/GCSE, and A-Level students, with English preparation for ACT, AP, and UCAT. Lessons focus on writing, reading, and analysis, delivered online and in person at the DIFC and JLT centres.",
+            "description": "English tutoring in Dubai for IB (MYP and IBDP), IGCSE/GCSE, and A-Level students, with English preparation for ACT, AP, and UCAT. Lessons focus on writing, reading, and analysis, delivered online and in person at the Sheikh Zayed Road and JLT centres.",
             "url": "https://ignitetraininginstitute.com/english-tutor-in-dubai",
             "image": "https://ignitetraininginstitute.com/assets/subject-tutoring.webp",
             "educationalLevel": "Secondary and senior secondary (MYP, IGCSE/GCSE, A-Level, IBDP)",

@@ -112,7 +112,7 @@ const homeschoolingSchema = [
         "name": "Does Ignite Offer One-On-One And Small Group Homeschooling Sessions?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. The Customised One-on-One Programme suits students who need fully individualised pacing, mid-year curriculum switches, or focused weak-subject support. The Full Syllabus Group Programme runs 3-6 students in small cohorts across a 10-month structured calendar. Both programmes are available online and in-person at the DIFC and JLT centres."
+          "text": "Yes. The Customised One-on-One Programme suits students who need fully individualised pacing, mid-year curriculum switches, or focused weak-subject support. The Full Syllabus Group Programme runs 3-6 students in small cohorts across a 10-month structured calendar. Both programmes are available online and in-person at the Sheikh Zayed Road and JLT centres."
         }
       },
       {

@@ -615,7 +615,7 @@ export const startStepsConfig = {
       {
         number: "3",
         title: "Begin your lessons",
-        text: "Learn with a maths tutor at our DIFC or JLT centre, or take one-to-one classes online. Sessions usually run 60 minutes a week in term time, and 90 minutes during exam preparation.",
+        text: "Learn with a maths tutor at our Sheikh Zayed Road or JLT centre, or take one-to-one classes online. Sessions usually run 60 minutes a week in term time, and 90 minutes during exam preparation.",
       },
     ],
   },
@@ -822,7 +822,7 @@ export const courseGalleryConfig = {
     titlePrefix: "Inside Our",
     titleHighlight: "Maths Classes",
     description:
-      "Here's a look at maths tuition at Ignite. Lessons are hands-on: you work through problems with your tutor and practise past paper questions, so you're doing far more than listening. Join us at DIFC or JLT, or learn online.",
+      "Here's a look at maths tuition at Ignite. Lessons are hands-on: you work through problems with your tutor and practise past paper questions, so you're doing far more than listening. Join us on Sheikh Zayed Road or in JLT, or learn online.",
     dialogLabel: "Maths classes photo gallery",
     images: courseGalleryImages,
   },
@@ -852,7 +852,7 @@ export const courseGalleryConfig = {
     titlePrefix: "A Look Inside Our",
     titleHighlight: "AP Classes",
     description:
-      "Small groups, a tutor at the board, and students working through problems together. That is what an AP class looks like at our Ignite Training Institute, whether you join us at DIFC, in JLT or live online.",
+      "Small groups, a tutor at the board, and students working through problems together. That is what an AP class looks like at our Ignite Training Institute, whether you join us on Sheikh Zayed Road, in JLT or live online.",
     dialogLabel: "AP classes photo gallery",
     images: courseGalleryImages,
   },

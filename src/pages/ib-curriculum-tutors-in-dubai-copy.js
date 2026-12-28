@@ -213,7 +213,7 @@ const IBC = ({ headerHeight }) => {
       "@type": "Course",
       "@id": "https://ignitetraininginstitute.com/ib-curriculum-tutors-in-dubai",
       "name": "IB Tutoring in Dubai",
-      "description": "Expert IB tutoring in Dubai across all IB subjects at HL and SL. Personalised support for Grade 8 to 12 students preparing for IBDP and MYP, delivered online and in-person in DIFC and JLT.",
+      "description": "Expert IB tutoring in Dubai across all IB subjects at HL and SL. Personalised support for Grade 8 to 12 students preparing for IBDP and MYP, delivered online and in-person on Sheikh Zayed Road and in JLT.",
       "url": "https://ignitetraininginstitute.com/ib-curriculum-tutors-in-dubai",
       "image": "https://ignitetraininginstitute.com/assets/ibc_bg_main.webp",
       "educationalLevel": "Grade 8 to Grade 12",

@@ -265,7 +265,7 @@ const MathsTutorsInDubai = ({ headerHeight }) => {
                     <section data-scroll-section>
                         <CourseCentres
                             title="Visit Our Maths Tuition Centres"
-                            intro="Whether you search for a math tutor near me or maths tuition near me, we have two centres in Dubai, in DIFC and JLT. Learn in person at either one, or take one-to-one lessons online from anywhere in the UAE."
+                            intro="Whether you search for a math tutor near me or maths tuition near me, we have two centres in Dubai, on Sheikh Zayed Road and in JLT. Learn in person at either one, or take one-to-one lessons online from anywhere in the UAE."
                         />
                     </section>
                 </LazySection>

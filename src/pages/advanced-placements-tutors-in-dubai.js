@@ -389,7 +389,7 @@ const ap = ({ headerHeight }) => {
           <section data-scroll-section>
             <CourseCentres
               title="Our AP Centres in Dubai"
-              intro="Visit our DIFC or JLT centre in Dubai, or join live online AP classes from anywhere in the UAE."
+              intro="Visit our Sheikh Zayed Road or JLT centre in Dubai, or join live online AP classes from anywhere in the UAE."
             />
           </section>
         </LazySection>

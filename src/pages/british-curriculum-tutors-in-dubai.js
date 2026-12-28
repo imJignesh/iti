@@ -59,7 +59,7 @@ const BC = ({ headerHeight }) => {
           "name": "Is Ignite's British Curriculum Tutoring Available Online And In Person?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Both formats are available across Year 8 to Year 13. In-person sessions run from our DIFC and JLT centres in Dubai. Online sessions run live with interactive whiteboards, real-time mark-scheme annotation, and recordings for review. Many students switch between formats depending on the subject and the week."
+            "text": "Both formats are available across Year 8 to Year 13. In-person sessions run from our Sheikh Zayed Road and JLT centres in Dubai. Online sessions run live with interactive whiteboards, real-time mark-scheme annotation, and recordings for review. Many students switch between formats depending on the subject and the week."
           }
         },
         {
@@ -214,7 +214,7 @@ const BC = ({ headerHeight }) => {
       "@type": "Course",
       "@id": "https://ignitetraininginstitute.com/british-curriculum-tutors-in-dubai",
       "name": "British Curriculum Tutoring in Dubai",
-      "description": "Expert British curriculum tutoring in Dubai for IGCSE, GCSE, AS, and A-Level students from Year 8 to Year 13. Subject-specialist support aligned to Edexcel, Cambridge (CAIE), and Oxford International AQA, delivered online and in-person in DIFC and JLT.",
+      "description": "Expert British curriculum tutoring in Dubai for IGCSE, GCSE, AS, and A-Level students from Year 8 to Year 13. Subject-specialist support aligned to Edexcel, Cambridge (CAIE), and Oxford International AQA, delivered online and in-person on Sheikh Zayed Road and in JLT.",
       "url": "https://ignitetraininginstitute.com/british-curriculum-tutors-in-dubai",
       "image": "https://ignitetraininginstitute.com/assets/bc_bg_main.webp",
       "educationalLevel": "Year 8 to Year 13",

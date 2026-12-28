@@ -64,7 +64,7 @@ const FrenchTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online French Tutoring As Well As In-Person In Dubai?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most students searching for a French tutor near me end up using both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most students searching for a French tutor near me end up using both formats across the year."
                     }
                 },
                 {
@@ -108,7 +108,7 @@ const FrenchTutorsInDubai = ({ headerHeight }) => {
             "@type": "Course",
             "@id": "https://ignitetraininginstitute.com/french-tutor-in-dubai",
             "name": "French Tutoring in Dubai",
-            "description": "French tutoring in Dubai for IB, IGCSE, A-Level, and AP students. Sessions build reading, writing, listening, and speaking skills, with support for grammar, vocabulary, comprehension, and exam preparation. Delivered online and in-person across Dubai, including DIFC and JLT.",
+            "description": "French tutoring in Dubai for IB, IGCSE, A-Level, and AP students. Sessions build reading, writing, listening, and speaking skills, with support for grammar, vocabulary, comprehension, and exam preparation. Delivered online and in-person across Dubai, including Sheikh Zayed Road and JLT.",
             "url": "https://ignitetraininginstitute.com/french-tutor-in-dubai",
             "image": "https://ignitetraininginstitute.com/assets/subject-tutoring.webp",
             "educationalCredentialAwarded": "IB, IGCSE/GCSE, A-Level, and AP French Qualification",

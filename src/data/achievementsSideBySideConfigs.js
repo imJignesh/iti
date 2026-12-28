@@ -355,7 +355,7 @@ export const sideBySideConfigs = {
       {
         number: "2",
         title: "Dubai centres",
-        description: "(DIFC and JLT), plus live online classes.",
+        description: "(Sheikh Zayed Road and JLT), plus live online classes.",
         color: "teal-text"
       }
     ],
