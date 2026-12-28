@@ -103,7 +103,7 @@ const AccountingTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online Accounting Tutoring As Well As In-Person?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many students searching for an accounting tutor near me end up using both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many accounting students end up using both formats across the year."
                     }
                 },
                 {
