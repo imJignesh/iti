@@ -632,6 +632,72 @@ export const subjectSupportConfig = {
         description: "This is for students who are finishing their A-Levels. We go through the advanced topics, build up your analytical skills and get you ready for the final papers, the ones that count towards university entry."
       }
     ]
+  },
+  ibc: {
+    subHeading: "OUR COURSES",
+    heading: "Find the Right IB Tutoring Programme for Your Child",
+    accordionItems: [
+      {
+        title: "One-to-One IB Tutoring, Built Around Your Child",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "We start with an assessment to spot learning gaps",
+          "Lesson plans are tailored, and scheduling is flexible",
+          "Regular assessments, with feedback on how they're doing",
+          "Coursework help that fits your child's programme"
+        ],
+        description: "Year-round individual tutoring for MYP and Diploma students. Our IB tutoring in Dubai is available online and in person. Every lesson follows their school syllabus, moves at their pace and works toward their goals."
+      },
+      {
+        title: "IB MYP eAssessment Preparation in Groups",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Small groups, so every student gets noticed",
+          "Practice for school assessments",
+          "Revision that stays subject-specific",
+          "Progress checked as we go"
+        ],
+        description: "Made for students heading into their final MYP assessments. We mix subject revision with regular tests and feedback that targets what needs work."
+      },
+      {
+        title: "IBDP Final Exam Preparation in Groups",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Syllabus revision that stays on what matters",
+          "Practice with IB-style questions",
+          "Mock examinations",
+          "A detailed look at how they performed"
+        ],
+        description: "Diploma students nearing their final exams get structured preparation here. We cover subject content, question practice and exam techniques."
+      },
+      {
+        title: "Pre-IBDP Summer Bridge Course",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A first taste of Diploma-level learning",
+          "Preparation for what each subject demands",
+          "Getting to know IA and Extended Essay expectations",
+          "Assessments to check they're ready"
+        ],
+        description: "Get ready for the Diploma Programme before the school year starts. Students learn the key subject concepts and see what IB assessments expect of them."
+      },
+      {
+        title: "IBDP Spring Revision Course",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Revisiting the topics they find hard",
+          "Past paper practice",
+          "Mock examinations",
+          "Feedback on answers and exam technique"
+        ],
+        description: "Revision that gets students back to the tough topics before their final Diploma exams. They also practise answering questions under timed conditions."
+      }
+    ]
   }
 };
 

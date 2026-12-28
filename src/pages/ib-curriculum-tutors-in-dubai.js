@@ -11,18 +11,33 @@ import { accordionSections } from '@/data/accordionSections';
 
 const Accordion = dynamic(() => import('@/components/shared/Accordion'));
 const Blog = dynamic(() => import("@/components/ibc/Blog"));
-const IBCurriculumStages = dynamic(() => import('@/components/ibc/Curriculum.jsx'));
 const FAQSection = dynamic(() => import('@/components/shared/FaqSection'));
 const IgniteAchievements = dynamic(() => import('@/components/ibc/IgniteAchievements'));
 const OurApproach = dynamic(() => import("@/components/ibc/OurApproach"));
+const ProgrammeBlocks = dynamic(() => import("@/components/ibc/ProgrammeBlocks"));
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+const SubjectSupport = dynamic(() => import('@/components/shared/SubjectSupport'));
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
 const Trainers = dynamic(() => import("@/components/ibc/Trainers"));
+const CourseGallery = dynamic(() => import('@/components/shared/CourseGallery'));
 const WhatWeOfferSection = dynamic(() => import('@/components/ibc/WhatWeOfferSection'));
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
-const ReviewsSection = dynamic(() => import('@/components/ibc/ReviewsSection'));
+const ReviewsSection = dynamic(() => import('@/components/shared/ReviewsSection'));
+import { getReviewsData } from '@/data/reviewsData';
 const SubjectsCard = dynamic(() => import('@/components/ibc/SubjectCard'));
+const BoardsAndStructure = dynamic(() => import('@/components/ibc/BoardsAndStructure'));
 import OurPromise from '@/components/shared/OurPromise';
 import { getOurPromiseData } from '@/data/ourPromiseConfig';
 import { getMarqueeData } from "@/data/marqueeConfig";
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+  getCourseGalleryData,
+  getStartStepsData,
+  getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+
+const ibcReviews = getReviewsData("ibc");
 
 
 // 1. ACCEPT the headerHeight prop
@@ -36,88 +51,14 @@ const IBC = ({ headerHeight }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which IB Subjects Do Ignite's IB Tutors In Dubai Cover At SL And HL?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ignite's IB tutors in Dubai cover Maths AA, Maths AI, Physics, Chemistry, Biology, Economics, Business Management, Computer Science, English Language and Literature, French Ab Initio and B, Spanish, and Psychology. All subjects are supported at both Standard Level and Higher Level, including HL extension topics and Paper 3 components where applicable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Ignite's IB Tutoring Aligned With The Latest IB Curriculum And Assessment Criteria?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Ignite's IB tutoring follows the current IB syllabus documents and assessment criteria for each subject, including the latest IA rubrics, Extended Essay supervision guidelines, and TOK essay prescribed titles. Tutors update their teaching materials with each IB curriculum revision so students are prepared for the exact paper they will sit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Does Ignite's IB Tutoring Support Internal Assessments, The Extended Essay, And TOK?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tutors guide students through IA topic selection, criteria-based drafting (Criteria A to E depending on subject), and final polish before submission. Extended Essay support covers research question framing, supervisor meeting preparation, and 4,000-word structuring. For TOK, students work through essay prompts and exhibition object selection with markscheme-aligned feedback."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Students Try A Free Demo Class Before Enrolling In IB Tuition At Ignite?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every new student is offered a free demo class with the matched IB tutor before any enrolment commitment. The demo lets students assess teaching style, ask subject-specific questions, and see how a real session runs. Parents typically use it to confirm fit before discussing a regular schedule."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Ignite Offer One-On-One IB Tutoring Or Small Group Tutoring (SGT) In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Both formats are available. One-on-one IB tutoring suits students who need fully individualised pacing or are working on weak HL subjects close to exams. Small Group Tutoring (SGT) runs with 2 to 4 students at similar levels and works well for Economics, Business Management, and English Literature where group discussion adds value."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Online IB Tutoring Available For Students Outside Dubai Or In Other Emirates?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Online IB tutoring is available for students in Abu Dhabi, Sharjah, Ajman, and across the wider UAE, as well as international IB students in different time zones. Sessions run live with interactive whiteboards, real-time mark scheme annotation, and session recordings so students can review the lesson later."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Early Should Students Start IB Tuition In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most students benefit from starting IB tuition in Dubai at MYP Year 4 (Grade 9) or the start of DP Year 1 (Grade 11). MYP Year 4 assists in the process of subject selection and facilitates learning based on rubrics. DP Year 1 prevents the second-term IA workload pile-up. Students switching curricula often start earlier."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How Many IB Coaching Sessions Per Week Does A Student Usually Need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most IB students benefit from 1 to 2 sessions per week per weak subject during the regular term. Closer to mock exams or the May or November sittings, students often increase to 3 sessions per week or add intensive revision blocks. Frequency is reviewed every few weeks based on the student's pace."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are Ignite's IB Classes Suitable For Students Transferring Mid-Year Or Switching From CBSE, IGCSE, Or A-Levels?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Mid-year transfers and curriculum-switch students are common at Ignite, especially from CBSE, ICSE, IGCSE, and A-Level backgrounds. We run a diagnostic in the first session to map gaps against the IB syllabus, then build an accelerated catch-up plan that prioritises the highest-weight topics and IB-specific skills like criterion-based assessment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What Should Parents Look For When Hiring An IB Tutor In Dubai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Look for subject and level match (Maths AA HL is different from AI SL), genuine IB curriculum knowledge, transparent progress reporting, and a teaching style your child responds to. Ask whether the tutor has taught your child's exact subject and level before. A free demo class helps confirm fit before committing."
-          }
+      "mainEntity": faqSections.ibc.faqData.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": typeof answer === "string" ? answer : ""
         }
-      ]
+      }))
     },
     {
       "@context": "https://schema.org",
@@ -420,13 +361,21 @@ const IBC = ({ headerHeight }) => {
           </section>
         </LazySection>
 
-        {/* <section data-scroll-section>
-                    <StudentAchievements />
-                </section> */}
+        <LazySection>
+          <section data-scroll-section>
+            <ProgrammeBlocks />
+          </section>
+        </LazySection>
 
         <LazySection>
           <section data-scroll-section>
-            <IBCurriculumStages />
+            <YearPlanner config={getYearPlannerData('ibc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <SubjectSupport config={getSubjectSupportData('ibc')} />
           </section>
         </LazySection>
 
@@ -435,6 +384,13 @@ const IBC = ({ headerHeight }) => {
             <SubjectsCard />
           </section>
         </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <BoardsAndStructure />
+          </section>
+        </LazySection>
+
         <LazySection>
           <section data-scroll-section>
             <MarqueeBanner config={getMarqueeData('standard')} />
@@ -443,13 +399,22 @@ const IBC = ({ headerHeight }) => {
 
         <LazySection>
           <section data-scroll-section>
-            <ReviewsSection />
+            <ReviewsSection
+              testimonials={ibcReviews}
+              title="What Families Tell Us About Ignite's IB Tutoring in Dubai"
+            />
           </section>
         </LazySection>
 
         <LazySection>
           <section data-scroll-section>
             <Trainers />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseGallery config={getCourseGalleryData('ibc')} />
           </section>
         </LazySection>
 
@@ -466,6 +431,21 @@ const IBC = ({ headerHeight }) => {
         <LazySection>
           <section data-scroll-section>
             <OurPromise config={getOurPromiseData('ibc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <StartSteps config={getStartStepsData('ibc')} />
+          </section>
+        </LazySection>
+
+        <LazySection>
+          <section data-scroll-section>
+            <CourseCentres
+              title="Visit Our IB Tutoring Centres in Dubai"
+              intro="If you are searching for IB tutors near you, Ignite offers in-person classes at two Dubai centres, alongside online tutoring for students who prefer to study remotely."
+            />
           </section>
         </LazySection>
 

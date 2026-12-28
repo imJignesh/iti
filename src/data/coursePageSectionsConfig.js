@@ -522,6 +522,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  ibc: {
+    subHeading: "SUPPORT AT EVERY IB STAGE",
+    title: "When Should Your Child Start IB Tutoring in Dubai?",
+    description:
+      "It really depends on where your child is right now, how well they understand the subjects and what assessments are coming up. Our tutors step in at whichever stage of the IB journey your child needs us.",
+    items: [
+      {
+        period: "MYP GRADES 8–9",
+        title: "Build Strong Foundations",
+        description:
+          "Get the subject basics right early, and learn the skills IB assessments expect.",
+      },
+      {
+        period: "MYP GRADE 10",
+        title: "Get Ready for eAssessments",
+        description:
+          "Revise with focus and get help with the MYP Personal Project.",
+      },
+      {
+        period: "PRE-IBDP",
+        title: "Ease Into the Transition",
+        description:
+          "Get comfortable with Diploma-level ideas, question styles and what assessors look for.",
+      },
+      {
+        period: "DP YEAR 1",
+        title: "Stay on Top of Coursework",
+        description:
+          "Understand subjects better and get early help with IAs, the Extended Essay and TOK.",
+      },
+      {
+        period: "DP YEAR 2",
+        title: "Aim for Your Target Grades",
+        description:
+          "Close the gaps that are left, plan your assessment prep and push your grades higher.",
+      },
+      {
+        period: "EXAM SEASON",
+        title: "Zero In on Exam Prep",
+        description:
+          "Go over key topics, work through past papers and sharpen your exam technique before the finals.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -820,6 +864,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  ibc: {
+    subHeading: "HOW TO GET STARTED",
+    title: "Start IB Tutoring in Three Simple Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a Free Demo",
+        text: "Tell us your child's year group, their IB subjects and what they need academically.",
+      },
+      {
+        number: "02",
+        title: "Meet Your IB Tutor",
+        text: "Join a demo lesson and talk about learning needs, tough subjects and goals.",
+      },
+      {
+        number: "03",
+        title: "Begin Your Lessons",
+        text: "Start a personalised plan that suits how fast your child learns and the curriculum they follow.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -951,6 +1018,16 @@ export const courseGalleryConfig = {
     description:
       "See how students work through challenging topics, practise exam-style questions and receive individual guidance in a focused and supportive classroom environment.",
     dialogLabel: "British Curriculum classes photo gallery",
+    images: courseGalleryImages,
+  },
+  ibc: {
+    id: "ibc-gallery",
+    subHeading: "LEARNING AT IGNITE",
+    titlePrefix: "A Peek Inside Our",
+    titleHighlight: "IB Tutoring Classes",
+    description:
+      "Take a look our learning spaces, interactive sessions and study resources at Ignite's Dubai centres, where students get support one-on-one or in small groups.",
+    dialogLabel: "IB tutoring classes photo gallery",
     images: courseGalleryImages,
   },
 };

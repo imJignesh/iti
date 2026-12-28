@@ -702,6 +702,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    ibc: {
+      title: "What Can Students Expect from Our <span class=\"highlight\">IB Tutoring</span> in Dubai?",
+      mobileTitle: "What Can Students Expect from Our <span class=\"highlight\">IB Tutoring</span> in Dubai?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Real IB Specialists" width={205} height={134} />,
+          title: "Real IB Specialists",
+          desc: "Your tutors know the IB content and how it's actually assessed.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Personal Attention" width={221} height={134} />,
+          title: "Personal Attention",
+          desc: "Get real focus, one-to-one or in small groups.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Coursework Support" width={221} height={134} />,
+          title: "Coursework Support",
+          desc: "Know what's expected in your IAs, Extended Essay and TOK.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Exam Readiness" width={226} height={134} />,
+          title: "Exam Readiness",
+          desc: "Practise IB-style questions, past papers and timed mocks until exams feel familiar.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Topics That Click" width={222} height={134} />,
+          title: "Topics That Click",
+          desc: "Stuck on a tricky topic? We work through it until the gaps start to close.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Handy Study Resources" width={229} height={134} />,
+          title: "Handy Study Resources",
+          desc: "Study materials that go hand in hand with what's taught in class and your revision.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Personal Study Plans" width={214} height={134} />,
+          title: "Personal Study Plans",
+          desc: "Lessons that fit the way you learn and what you want to achieve.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress Checks" width={221} height={134} />,
+          title: "Progress Checks",
+          desc: "Assessments and tutor feedback show you exactly where to improve.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

@@ -187,27 +187,29 @@ export const whatWeOfferData = {
     ]
   },
   "ibc": {
-    heading: "Comprehensive Guidance For Every Academic",
+    subHeading: "MORE THAN CLASSROOM LEARNING",
+    heading: "Academic Guidance at Every Stage of the IB Curriculum",
+    fullHeading: true,
     steps: [
       {
         number: "01",
-        title: "SCHOOL OPTIONS",
-        description: "Discover schools that align with your core strengths & goals."
+        title: "School Options",
+        description: "Look at school options that suit what your child needs academically."
       },
       {
         number: "02",
-        title: "IDEAL CURRICULUM",
-        description: "Choose the right-fit curriculum for lasting academic success."
+        title: "Curriculum Guidance",
+        description: "Get to know the IB pathway so you can make confident curriculum choices."
       },
       {
         number: "03",
-        title: "SUBJECT CHOICES",
-        description: "Choose subjects that match your career & higher education goals."
+        title: "Subject Choices",
+        description: "Pick subjects and HL or SL combinations that fit your child's strengths and future goals."
       },
       {
         number: "04",
-        title: "UNIVERSITY PATHWAYS",
-        description: "Map a clear, strategic path to top international universities."
+        title: "University Pathways",
+        description: "See how today's academic choices connect to future university plans."
       }
     ]
   },

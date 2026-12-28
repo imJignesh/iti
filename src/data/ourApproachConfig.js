@@ -56,20 +56,21 @@ export const getOurApproachData = (key) => {
       ],
     },
     ibc: {
-      title: "How We Make IB Learning Truly",
-      highlightText: "Effective",
+      subHeading: "OUR APPROACH",
+      title: "How We Help Students Understand the IB",
+      highlightText: "Curriculum",
       items: [
         {
-          heading: "TRAINING",
-          text: "Interactive lessons led by experts to build strong foundations.",
+          heading: "Training",
+          text: "Lessons built around your child, so tough IB concepts finally make sense and the gaps get filled.",
         },
         {
-          heading: "RESOURCES",
-          text: "Comprehensive study guides to support independent learning.",
+          heading: "Resources",
+          text: "IB-focused notes and past paper questions that students can pick up and revise from on their own.",
         },
         {
-          heading: "TESTING",
-          text: "Regular tests & mocks to measure growth & sharpen exam skills.",
+          heading: "Testing",
+          text: "Regular assessments and mock exams, with feedback that shows what still needs work.",
         },
       ],
     },
