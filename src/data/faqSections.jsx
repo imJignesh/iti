@@ -684,34 +684,42 @@ export const faqSections = {
   },
 
   "business": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Business Studies </highlight> Tutoring",
-    "description": "Here are some of the most common questions we receive about our Business Studies tutoring services in Dubai.",
+    "subHeading": "FAQs",
+    "title": "Everything You Need to Know About <highlight>Business Studies</highlight> Tutoring",
+    "description": "Find answers to common questions about supported curricula, lesson formats, teaching methods and examination preparation at Ignite Training Institute.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Business Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's business tutors in Dubai cover Cambridge IGCSE Business Studies (0450, and the 9-1 graded 0986), Edexcel International GCSE Business, Cambridge International AS and A-Level Business (9609), UK A-Level Business boards, IB Business Management (SL and HL, and MYP), and the new AP Business with Personal Finance course. Tutoring is matched to the exact board and level your school follows, since the assessment style differs across them."
+        "question": "Which Business Studies curricula does Ignite offer tutoring for?",
+        "answer": "Ignite supports Cambridge and Pearson Edexcel IGCSE Business, AS and A-Level Business, IB Business Management at HL and SL, business-related MYP learning and AP Business with Personal Finance. Our tutors match lessons to the student's particular curriculum and examination requirements."
       },
       {
-        "question": "Is IB Business Management The Same As Business Studies?",
-        "answer": "They are closely related but not identically named. At IGCSE and A-Level, the subject is called Business Studies. In the IB Diploma, the same broad subject is officially called Business Management, and it sits in Group 3 (Individuals and Societies). The content overlaps heavily across marketing, finance, human resources, and operations, but the IB assessment structure and the case-study approach are distinct, which is why tutoring should be matched to the specific course."
+        "question": "How can an IGCSE Business Studies tutor help my child?",
+        "answer": "An IGCSE Business Studies tutor can help your child make sense of topics like marketing, business finance, operations and human resources. In lessons, they also work on reading case studies, organising their answers, doing financial calculations and practising with past papers."
       },
       {
-        "question": "Is There An AP Business Course?",
-        "answer": "Yes, and it is new. The College Board is launching AP Business with Personal Finance for the 2026 to 2027 school year as part of its AP Career Kickstart programme. The course covers entrepreneurship, marketing, finance, accounting, and management alongside personal finance, and it is built around real-world application and a business project rather than pure theory. Our AP tutors prepare students for this course and its project-based assessment."
+        "question": "Is Business Studies difficult at A Level?",
+        "answer": "It can be, mainly because learning definitions by heart isn't enough. A Level Business asks students to use what they know, look closely at business information and judge which decisions make sense. Our tutors explain the harder ideas in a simpler way and give students regular questions to practise these skills."
       },
       {
-        "question": "Do You Offer Online Business Studies Tutoring As Well As In-Person?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online business studies tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, calculations, and past paper questions. Many students use a mix of both formats across the year."
+        "question": "Do you offer tutoring for IB Business Management HL and SL?",
+        "answer": "Yes, we do. Whether your child is taking Higher Level or Standard Level, they can work with an experienced IB business tutor. Support covers business management concepts, financial calculations, case study questions and getting ready for exams. Students can also get guidance on researching and planning their Internal Assessment."
       },
       {
-        "question": "How Do Tutors Help With Business Case Studies And Exam Essays?",
-        "answer": "Business marks are won on application and evaluation, not memorised definitions. Our tutors teach students to read a case study quickly, apply theory to that specific business rather than in the abstract, and build the analysis-to-evaluation chains that higher-mark questions reward. We work through command words, essay structure, and the longer questions (such as the IGCSE high-mark evaluation question) where most marks are gained or lost."
+        "question": "How do Business Studies tutors help with case studies and exam technique?",
+        "answer": "A case study can have a lot going on, so our tutors show students how to pick out what matters. Students then learn to link those details to the right business ideas and build a well-supported answer. They also practise responding to command words, managing their time and writing conclusions backed by clear reasons."
       },
       {
-        "question": "How Soon Before Exams Should A Student Start Business Tutoring?",
-        "answer": "For IGCSE and A-Level Business, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit from starting early, since the Internal Assessment research project runs across the course. Earlier starts let us spread case-study practice, quantitative finance work, and past papers across the full preparation arc rather than cramming theory at the end."
+        "question": "Are online Business Studies lessons available in Dubai?",
+        "answer": "Yes, Ignite offers one-to-one lessons online, as well as in person at our Sheikh Zayed Road and JLT centres. With online sessions, students anywhere in the UAE can get teaching that suits their needs, go through exam questions and practise business calculations."
+      },
+      {
+        "question": "When should my child start Business Studies tuition?",
+        "answer": "Your child can get extra help at any stage of the course. If they're studying IGCSE or A Level, try to start three to six months before the main exams. This gives them enough time to go over topics and practise exam questions. For IB students, an earlier start may work better because they have coursework to complete as well as exams."
+      },
+      {
+        "question": "Can I book a free Business Studies demo class before enrolling?",
+        "answer": "Yes, you can. Before you decide, you and your child can attend a free demo class with our Business Studies tutors in Dubai. You'll see how we teach at Ignite and can tell us what your child needs help with. You'll also get a clearer idea of how our tuition can support their learning goals."
       }
     ]
   },

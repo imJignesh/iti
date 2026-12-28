@@ -876,6 +876,82 @@ export const subjectSupportConfig = {
         description: "Whether your child takes AP Microeconomics or AP Macroeconomics, the help fits their course. We link economic models to everyday situations and get students used to the AP exam format."
       }
     ]
+  },
+  business: {
+    subHeading: "Our Courses",
+    heading: "Business Studies Tuition for the Course You're Taking",
+    accordionItems: [
+      {
+        title: "Personalised One-to-One Business Studies Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Lessons planned around what each student needs",
+          "Timings that suit you, at a pace the student sets",
+          "Help with the business ideas you find hard",
+          "Worksheets and revision notes that match your curriculum",
+          "Regular tests, with useful feedback",
+          "Focused practice for school tests and final exams"
+        ],
+        description: "In our one-to-one classes, students get the time and attention they need to make sense of tricky business ideas. Our Business Studies tutors in Dubai plan each lesson around what the student needs, what they want to achieve and what their school teaches."
+      },
+      {
+        title: "IGCSE & GCSE Business Studies Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Help with Cambridge and Pearson Edexcel Business courses",
+          "Clear lessons on business activity, marketing and finance",
+          "Human resources and operations management topics",
+          "Practice with data response and case study questions",
+          "Exam technique for Papers 1 and 2, where your course has them",
+          "Past papers and mock exams for your exam board"
+        ],
+        description: <>An experienced IGCSE Business Studies tutor can help students see how businesses run, handle their money and react when the market changes. In class, students also practise using what they know to answer structured questions and case studies. Take a look at our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a> for more help with your curriculum.</>
+      },
+      {
+        title: "AS & A-Level Business Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Help with AS and A-Level Business topics",
+          "Notes and worksheets that match your exam board",
+          "Practice with financial calculations and reading business data",
+          "Learning to analyse and judge business decisions",
+          "Practice with long-answer and case study questions",
+          "Timed mock exams, followed by a review of your paper"
+        ],
+        description: <>An A Level Business tutor helps students go further than learning the theory, so they can study business situations, judge big business decisions and write detailed answers backed by evidence. Read more about our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "IB Business Management Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Help with IB Business Management HL and SL",
+          "Clear lessons on business management tools and ideas",
+          "Practice with financial data and number-based questions",
+          "Learning to read case studies and analyse businesses",
+          "Guidance on researching and planning your Internal Assessment",
+          "Practice for IB-style exam questions"
+        ],
+        description: <>Our IB Business Management tutor helps Diploma Programme students at both Higher Level (HL) and Standard Level (SL), with lessons that follow their course. We also help with business topics in the IB Middle Years Programme (MYP). See our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a> to learn more about help with the Diploma Programme.</>
+      },
+      {
+        title: "AP Business with Personal Finance Tutoring",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Learning about entrepreneurship and how to plan a business",
+          "Help with marketing and management topics",
+          "The basics of accounting and business finance",
+          "Understanding how to manage personal money",
+          "Using business knowledge in real situations",
+          "Guidance on course assessments and getting projects ready"
+        ],
+        description: "If you're taking AP Business with Personal Finance, we can help you with entrepreneurship, marketing, accounting, business management and money matters. In lessons, students work on understanding what's in the course and using it in real business situations."
+      }
+    ]
   }
 };
 

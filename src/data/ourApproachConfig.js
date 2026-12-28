@@ -334,6 +334,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    business: {
+      subHeading: "Our Approach",
+      title: "How We Help You Get Better at",
+      highlightText: "Business Studies",
+      items: [
+        {
+          heading: "TRAINING",
+          text: "We explain business ideas in simple words, use real-life examples and get you involved in every lesson.",
+        },
+        {
+          heading: "RESOURCES",
+          text: "You get case studies, worksheets, past exam papers and other study material that matches your curriculum.",
+        },
+        {
+          heading: "TESTING",
+          text: "We check your progress with regular tests and mock exams, then tell you exactly where you need more work.",
+        },
+      ],
+    },
   };
 
   return config[key];

@@ -698,6 +698,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  business: {
+    subHeading: "Where You Are in Business Studies",
+    title: "When Should Students Start Business Studies Tuition in Dubai?",
+    description:
+      "Your child might have just started Business Studies, or they might be preparing for their final exams. In both cases, experienced Business Studies tutors in Dubai can help them understand the subject and feel more confident about preparing for it.",
+    items: [
+      {
+        period: "When Starting the Course",
+        title: "Start With the Basics",
+        description:
+          "Learn the main business ideas first, so you find the harder topics easier to follow later on.",
+      },
+      {
+        period: "During the School Year",
+        title: "Understand the Subject Better",
+        description:
+          "Go through the hard topics and clear your doubts before they make the next lessons difficult to follow.",
+      },
+      {
+        period: "Before School Assessments",
+        title: "Prepare for School Tests",
+        description:
+          "Revise the important topics and practise questions on them before your next school assessment.",
+      },
+      {
+        period: "Before Mock Exams",
+        title: "Get Better at Writing Your Exams",
+        description:
+          "Try some case study questions and get used to finishing them on time before your mocks begin.",
+      },
+      {
+        period: "Before Final Exams",
+        title: "Put Your Time into Final Revision",
+        description:
+          "Go back over the topics you find hard, work through past papers and practise writing stronger answers before your finals.",
+      },
+      {
+        period: "Before Resit Exams",
+        title: "Work on the Areas You Struggled With",
+        description:
+          "See where you lost marks last time and spend more time on the topics you still need to get better at.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1088,6 +1132,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  business: {
+    subHeading: "Getting Started",
+    title: "Your Business Studies Tuition Can Begin in Three Easy Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Try a Free Demo Class",
+        text: "Meet one of our tutors, tell them about the syllabus you're studying and see for yourself how we teach at Ignite.",
+      },
+      {
+        number: "02",
+        title: "Find Out Where You Stand",
+        text: "Next, you'll take a diagnostic assessment. It shows us what you're already good at and which topics still need some work, so we know exactly where to help.",
+      },
+      {
+        number: "03",
+        title: "Start Learning With Your Own Plan",
+        text: "Your Business Studies lessons then begin, with a study plan built around you, your curriculum and the results you're hoping to achieve.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1259,6 +1326,16 @@ export const courseGalleryConfig = {
     description:
       "Here's how our students learn at Ignite, in focused one-to-one lessons or small group chats, and what they work through before their exams.",
     dialogLabel: "Economics class photo gallery",
+    images: courseGalleryImages,
+  },
+  business: {
+    id: "business-gallery",
+    subHeading: "Inside Ignite",
+    titlePrefix: "What Our",
+    titleHighlight: "Business Studies Classes Look Like",
+    description:
+      "See how our students learn with experienced tutors, talk through the topics they find hard and get ready for their exams with support that suits each of them.",
+    dialogLabel: "Business Studies class photo gallery",
     images: courseGalleryImages,
   },
 };

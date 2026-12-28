@@ -864,6 +864,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    business: {
+      title: "How Will Business Studies Tuition at <span class=\"highlight\">Ignite</span> Help Your Child?",
+      mobileTitle: "How Will Business Studies Tuition at <span class=\"highlight\">Ignite</span> Help Your Child?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Tutors Who Know the Subject" width={205} height={134} />,
+          title: "Tutors Who Know the Subject",
+          desc: "Your child learns from tutors who know the Business Studies subject well. They also understand what each curriculum expects students to know and show.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Seeing How Business Works in Real Life" width={221} height={134} />,
+          title: "Seeing How Business Works in Real Life",
+          desc: "Students can see how the theories from class work in real businesses. We use examples that your child can easily understand and relate to.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Support That Fits Your Child" width={221} height={134} />,
+          title: "Support That Fits Your Child",
+          desc: "Every student learns differently, and we keep this in mind while teaching. We guide each one based on their needs, goals and school curriculum.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Lessons They Can Take Part In" width={226} height={134} />,
+          title: "Lessons They Can Take Part In",
+          desc: "Students join in discussions that help them think things through more clearly. These lessons also help them get much better at solving different problems.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Timings That Work for You" width={222} height={134} />,
+          title: "Timings That Work for You",
+          desc: "You can pick the lesson timings that suit your daily routine best. You can also choose a learning format that works well for you.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Getting Ready for Exams" width={229} height={134} />,
+          title: "Getting Ready for Exams",
+          desc: "Students practise exam questions so they feel more ready for their papers. They also learn to write clear answers supported by the right points.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Stronger Subject Confidence" width={214} height={134} />,
+          title: "Stronger Subject Confidence",
+          desc: "With regular practice and guidance, difficult topics slowly start to make more sense, and students feel surer of themselves.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Regular Progress Tracking" width={221} height={134} />,
+          title: "Regular Progress Tracking",
+          desc: "Assessments, paper reviews and tutor feedback show us where a student needs to improve.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

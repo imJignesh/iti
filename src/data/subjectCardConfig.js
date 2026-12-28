@@ -613,6 +613,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  business: {
+    subHeading: "Topics We Cover",
+    title: 'Making Every <span class="highlight">Business Studies</span> Topic Easier to Understand',
+    subjectRows: [
+      ["Business Activity", "Business Objectives", "Types of Business Organisations", "Entrepreneurship"],
+      ["Marketing", "Market Research", "Human Resource Management (HR)", "Operations Management"],
+      ["Business Finance", "Cash Flow", "Costs and Revenue", "Break-Even Analysis"],
+      ["Business Growth", "Business Strategy", "Case Study Analysis"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "business studies tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

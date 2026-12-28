@@ -453,6 +453,33 @@ export const whatWeOfferData = {
         description: "Think about which subject mix suits your child's chosen university and career."
       }
     ]
+  },
+  "business": {
+    subHeading: "What Else Can We Help With?",
+    heading: "Support at Every Stage of Your Business Studies",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Help with Case Studies",
+        description: "Learn how to pick out the right evidence and link it to business decisions."
+      },
+      {
+        number: "02",
+        title: "Financial Calculations",
+        description: "Go through the financial figures and understand what they mean for a business."
+      },
+      {
+        number: "03",
+        title: "Planning Your Answers",
+        description: "Practise writing clear answers that explain business decisions and give good reasons for them."
+      },
+      {
+        number: "04",
+        title: "Revision Priorities",
+        description: "Use assessment feedback to decide which topics need more revision time."
+      }
+    ]
   }
 };
 

@@ -346,31 +346,32 @@ export const subjectPages = {
   },
 
   "business": {
-    title: "Business Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Driven To Succeed Responsibly",
-    description: "Elevate your journey with Dubai's top Business Studies tutors. Our experts blend in-depth subject knowledge with personalized, goal-oriented guidance to help you confidently master key business concepts.",
+    eyebrowAboveTitle: true,
+    title: "Business Studies Tutors in Dubai for Exam Success",
+    subtitle: "Curriculum-Specific Business Studies Tuition",
+    description: "Knowing business concepts is one thing; applying them correctly in exams is another. At Ignite Training Institute, our experienced Business Studies tutors in Dubai help students understand challenging topics, interpret case studies and write well-structured answers through lessons tailored to their curriculum.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Curriculum Support",
+        text: "IGCSE, A Level, IB & AP Support"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online & In-Person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai (Sheikh Zayed Road & JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
-        ariaLabel: "Get A Free Demo Class for Business Tutoring"
+        ariaLabel: "Get a Free Demo Class for Business Tutoring"
       }
     ]
   },

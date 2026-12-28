@@ -1,27 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import BusinessTutorsChooseApp from '@/components/business-tutoring/choose-app';
-import BusinessTutorsSubjectSyllabus from '@/components/business-tutoring/SubjectSyllabus';
-import BusinessTutorsUsps from "@/components/business-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/business-tutoring/Trainers"));
-import BusinessTutorsIgniteAchievements from '@/components/business-tutoring/IgniteAchievements';
-import BusinessTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/business-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> BusinessTutorsInDubai
@@ -53,56 +69,14 @@ const BusinessTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Business Courses And Boards Do Ignite's Tutors Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's business tutors in Dubai cover Cambridge IGCSE Business Studies (0450, and the 9-1 graded 0986), Edexcel International GCSE Business, Cambridge International AS and A-Level Business (9609), UK A-Level Business boards, IB Business Management (SL and HL, and MYP), and the new AP Business with Personal Finance course. Tutoring is matched to the exact board and level your school follows, since the assessment style differs across them."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is IB Business Management The Same As Business Studies?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "They are closely related but not identically named. At IGCSE and A-Level, the subject is called Business Studies. In the IB Diploma, the same broad subject is officially called Business Management, and it sits in Group 3 (Individuals and Societies). The content overlaps heavily across marketing, finance, human resources, and operations, but the IB assessment structure and the case-study approach are distinct, which is why tutoring should be matched to the specific course."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is There An AP Business Course?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes, and it is new. The College Board is launching AP Business with Personal Finance for the 2026 to 2027 school year as part of its AP Career Kickstart programme. The course covers entrepreneurship, marketing, finance, accounting, and management alongside personal finance, and it is built around real-world application and a business project rather than pure theory. Our AP tutors prepare students for this course and its project-based assessment."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do You Offer Online Business Studies Tutoring As Well As In-Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online business studies tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through case studies, calculations, and past paper questions. Many students use a mix of both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Tutors Help With Business Case Studies And Exam Essays?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Business marks are won on application and evaluation, not memorised definitions. Our tutors teach students to read a case study quickly, apply theory to that specific business rather than in the abstract, and build the analysis-to-evaluation chains that higher-mark questions reward. We work through command words, essay structure, and the longer questions (such as the IGCSE high-mark evaluation question) where most marks are gained or lost."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Before Exams Should A Student Start Business Tutoring?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Business, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit from starting early, since the Internal Assessment research project runs across the course. Earlier starts let us spread case-study practice, quantitative finance work, and past papers across the full preparation arc rather than cramming theory at the end."
-                    }
+            "mainEntity": faqSections.business.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         },
         {
             "@context": "https://schema.org/",
@@ -223,48 +197,104 @@ const BusinessTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('business')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('business')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('business')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('business')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BusinessTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="What Students and Parents Say About Ignite"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BusinessTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("business-tutoring")}
+                            title="Meet the People Who Help You Learn Business Studies"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('business')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('business')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('business')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('business')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BusinessTutorsIgniteAchievements />
+                        <StartSteps config={getStartStepsData('business')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BusinessTutorsUsps />
+                        <CourseCentres
+                            title="Our Business Studies Tuition Centres in Dubai"
+                            intro="Meet our Business Studies tutors in Dubai at either of our two centres, or attend online lessons from home."
+                        />
                     </section>
                 </LazySection>
+
                 <LazySection>
                     <section data-scroll-section>
-                        <BusinessTutorsFAQSection {...faqSections.business} />
+                        <FAQSection {...faqSections.business} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="Useful Reading for Business Studies Students and Parents" />
                     </section>
                 </LazySection>
 
