@@ -379,29 +379,30 @@ export const subjectPages = {
   },
 
   "chemistry": {
-    title: "CHEMISTRY TUTORS IN DUBAI <br /> – IB, IGCSE, A-LEVELS, & AP",
-    subtitle: "Success Begins With Good Mentors",
-    description: "Achieve academic success in Chemistry with Dubai's top tutors. Our expert mentors provide comprehensive instruction to simplify complex topics and help you excel in your exams.",
+    eyebrowAboveTitle: true,
+    title: "Chemistry Tutors in Dubai for IGCSE, GCSE, A-Level, IB and AP",
+    subtitle: "Understand Chemistry, One Question at a Time",
+    description: "Can your child balance an equation but struggle to calculate how many grams of product will form? At Ignite, a private Chemistry tutor can help your child work through mole calculations and practise similar questions from past papers.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Tuition Format",
+        text: "One-to-one tuition"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online or in person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road and JLT"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a free Chemistry demo",
         href: "/join-free-demo-class",
         ariaLabel: "Chemistry Tutors"
       }

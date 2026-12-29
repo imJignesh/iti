@@ -72,8 +72,8 @@ export const trainersData = {
   "chemistry-tutoring": [
     { name: "RUSTHA", img: "/images/team/rustha.webp", subtitle: "Chemistry", experience: "3+ YEARS", color: "green" },
     { name: "FREEZY", img: "/images/team/freezy.webp", subtitle: "Chemistry", experience: "4+ YEARS", color: "green" },
-    { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Chemistry", experience: "9+ YEARS", color: "blue" },
     { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Chemistry", experience: "6+ YEARS", color: "blue" },
+    { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Chemistry", experience: "9+ YEARS", color: "blue" },
   ],
   "computer-tutoring": [
     { name: "IRTIQA", img: "/images/team/Irtiqa.webp", subtitle: "Computer Science, ICT", experience: "6+ YEARS", color: "blue" },

@@ -534,6 +534,33 @@ export const whatWeOfferData = {
         description: "Learn how to match each answer to the question being asked."
       }
     ]
+  },
+  "chemistry": {
+    subHeading: "Help with difficult topics",
+    heading: "Which part of Chemistry needs more practice?",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Physical chemistry",
+        description: "Work out which mole ratio to use in a calculation."
+      },
+      {
+        number: "02",
+        title: "Organic chemistry",
+        description: "Follow each step of a reaction to explain the products."
+      },
+      {
+        number: "03",
+        title: "Inorganic chemistry",
+        description: "Use periodic patterns to explain why elements behave so differently."
+      },
+      {
+        number: "04",
+        title: "Practical skills",
+        description: "Interpret titration results and identify possible sources of experimental error."
+      }
+    ]
   }
 };
 

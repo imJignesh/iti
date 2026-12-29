@@ -830,6 +830,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  chemistry: {
+    subHeading: "Chemistry study planner",
+    title: "When should your child start Chemistry tuition?",
+    description:
+      "Our Chemistry tutors in Dubai suggest the following revision windows for IGCSE, A-Level, IB Diploma and AP students. For MYP and GCSE, use the study tips below to decide what to focus on first.",
+    items: [
+      {
+        period: "During MYP",
+        title: "Build a science foundation",
+        description:
+          "Connect patterns in the periodic table with how different elements behave.",
+      },
+      {
+        period: "3–6 months before May/June exams",
+        title: "Start IGCSE revision",
+        description:
+          "Allow time for weekly calculation practice, theory questions and practical skills.",
+      },
+      {
+        period: "During GCSE revision",
+        title: "Check the exam board",
+        description:
+          "Choose practice papers that match the Chemistry qualification your child studies.",
+      },
+      {
+        period: "3–6 months before May/June exams",
+        title: "Prepare for A-Level papers",
+        description:
+          "Spread calculation practice and organic reaction mechanisms across weekly revision sessions.",
+      },
+      {
+        period: "Early in IB Diploma Year 1",
+        title: "Plan the investigation",
+        description:
+          "Narrow down a research question before deciding which measurements to take.",
+      },
+      {
+        period: "At least 4 months before May",
+        title: "Prepare for AP Chemistry",
+        description:
+          "Leave time to revisit difficult topics before practising complete exam questions.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1289,6 +1333,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  chemistry: {
+    subHeading: "Getting started",
+    title: "Start Chemistry tuition in three steps",
+    ctaText: "Book your free Chemistry class",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a free demo",
+        text: "Tell us your child’s grade, school and current Chemistry course.",
+      },
+      {
+        number: "02",
+        title: "Take a diagnostic assessment",
+        text: "The tutor identifies strengths and topics that need more practice.",
+      },
+      {
+        number: "03",
+        title: "Follow a study plan",
+        text: "Lessons focus on the topics identified in your child’s assessment.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1490,6 +1557,16 @@ export const courseGalleryConfig = {
     description:
       "See where students meet their tutors, work through questions and study between lessons.",
     dialogLabel: "Biology tutoring centres photo gallery",
+    images: courseGalleryImages,
+  },
+  chemistry: {
+    id: "chemistry-gallery",
+    subHeading: "Inside Ignite",
+    titlePrefix: "A look inside our",
+    titleHighlight: "Dubai classrooms",
+    description:
+      "See where students work through questions with their tutors at Ignite.",
+    dialogLabel: "Chemistry classrooms photo gallery",
     images: courseGalleryImages,
   },
 };

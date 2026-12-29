@@ -761,34 +761,42 @@ export const faqSections = {
   },
 
   "chemistry": {
-    "subHeading": "FAQS",
-    "title": "Frequently Asked Questions About <br /> <highlight> Chemistry Tutoring</highlight>",
-    "description": "Find answers to common questions about our Chemistry tutoring programs in Dubai.",
+    "subHeading": "FAQs",
+    "title": "Questions parents ask about <highlight>Chemistry</highlight> tutors in Dubai",
+    "description": "Find out how lessons work, which courses we cover and how to book a free demo.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Chemistry Courses And Boards Do Ignite's Tutors Cover?",
-        "answer": "Ignite's Chemistry tutors in Dubai cover Cambridge IGCSE Chemistry (0620, and the 9-1 graded 0971), GCSE Chemistry (AQA, OCR, Edexcel), Cambridge International AS and A-Level Chemistry (9701), IB Chemistry (SL and HL, plus MYP Sciences), and AP Chemistry from the College Board. Tutoring is matched to the exact board and level your school follows, since paper structures and mark schemes differ across them."
+        "question": "How do I know which Chemistry tutor my child needs?",
+        "answer": "Start with the course name and code on a school syllabus or past paper. For example, 0620 identifies Cambridge IGCSE Chemistry, while 9701 identifies Cambridge International AS & A Level Chemistry. The code helps us match your child with a tutor who knows those papers."
       },
       {
-        "question": "What Changed In The New IB Chemistry Syllabus (First Exams 2025)?",
-        "answer": "The IB Chemistry curriculum has been restructured based on two central themes, Structure and Reactivity, superseding the previous eleven-topic framework. The four option topics (Materials, Biochemistry, Energy, Medicinal Chemistry) were removed, with some content folded into the core. The standalone Paper 3 was removed and its data-analysis element absorbed into Paper 1B. Calculators are now allowed on all papers, and the Internal Assessment remains worth 20%."
+        "question": "Can my child get help with just one topic, such as moles?",
+        "answer": "Yes. If your child understands equations but gets stuck converting moles into grams, the tutor can work through that step first. They can then try another question to see whether they can use the method independently."
       },
       {
-        "question": "How Do Ignite's Tutors Support The IB Chemistry Internal Assessment?",
-        "answer": "The IB Chemistry Internal Assessment is a scientific investigation worth 20% of the final grade, with a 3,000-word limit. Our tutors help students choose a focused research question, design a safe and valid method, process and graph data correctly, and write the analysis and evaluation against the IB criteria. The most common mark loss is a research question that's too broad or a method that can't produce meaningful data, so we settle both early."
+        "question": "How does an online Chemistry tutor check my child's working?",
+        "answer": "Our tutors use screen sharing to go through calculations, draw reaction mechanisms and review past paper answers. Your child can ask about a particular step as they work through it together."
       },
       {
-        "question": "Do Sessions Cover Organic, Inorganic, And Physical Chemistry Separately?",
-        "answer": "Yes. Chemistry splits into three branches, and most students are stronger in some than others. Physical chemistry (moles, energetics, equilibrium, kinetics) is where calculation-heavy marks are won or lost. Organic chemistry rewards pattern recognition across reaction mechanisms. Inorganic chemistry covers periodicity, bonding, and the behaviour of elements and compounds. We diagnose which branch is costing marks and weight sessions accordingly rather than teaching all three at one pace."
+        "question": "How can I find a Chemistry tutor near me in Dubai?",
+        "answer": "Our Sheikh Zayed Road centre is near Emirates Towers Metro Station. Our JLT centre is in Tiffany Tower, Cluster W. If neither location suits the school run, your child can take one-to-one lessons online."
       },
       {
-        "question": "Are Private Chemistry Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most students searching for a chemistry tutor near me use both formats across the year."
+        "question": "Can I book a Biology and Chemistry tutor for both subjects?",
+        "answer": "Several Ignite tutors teach both subjects. Share both course names and levels when you enquire so the team can check whether one tutor is a suitable match. You can also explore our Biology tutors in Dubai."
       },
       {
-        "question": "How Soon Should A Student Start Chemistry Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and A-Level Chemistry, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment runs across the course. AP Chemistry students need at least four months before the May exam. Earlier starts let us spread calculation practice, mechanism work, and past papers across the full preparation arc."
+        "question": "Does my child need to revise practical skills for a written exam?",
+        "answer": "Yes. For example, Cambridge IGCSE Chemistry Paper 6 asks students to work with experimental information on paper. They still need to interpret measurements, spot possible errors and draw conclusions from results."
+      },
+      {
+        "question": "How much help can my child get with the IB Chemistry Internal Assessment?",
+        "answer": "A tutor can help your child narrow the research question, consider how to collect useful data and assess whether the results support a conclusion. Your child carries out the investigation and writes the report in their own words."
+      },
+      {
+        "question": "How do I book a free Chemistry demo class?",
+        "answer": "Use the free demo form to request a Chemistry class. You can also call +971 58 858 9958 to discuss online lessons or either Dubai centre."
       }
     ]
   },

@@ -679,6 +679,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  chemistry: {
+    subHeading: "Topics we teach",
+    title: 'Where does your child get stuck in <span class="highlight">Chemistry</span>?',
+    subjectRows: [
+      ["Atomic structure", "The periodic table", "Chemical bonding", "Moles"],
+      ["Stoichiometry", "Titration", "Acids and bases", "Energetics"],
+      ["Rates of reaction", "Equilibrium", "Organic chemistry", "Reaction mechanisms"],
+      ["Inorganic chemistry", "Practical skills"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "chemistry tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

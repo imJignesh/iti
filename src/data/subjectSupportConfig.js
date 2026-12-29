@@ -1079,6 +1079,82 @@ export const subjectSupportConfig = {
         description: <>Your child may recognise the topic in an AP Biology question but feel unsure which results support their answer. Tutors help students select the relevant evidence and explain how it supports a conclusion. Explore our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutoring Dubai</a> programme for subject-specific exam preparation.</>
       }
     ]
+  },
+  chemistry: {
+    subHeading: "Chemistry courses",
+    heading: "Which Chemistry course is your child studying?",
+    accordionItems: [
+      {
+        title: "1. IGCSE and GCSE Chemistry",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge IGCSE Chemistry 0620 and the 9–1 syllabus, 0971",
+          "GCSE support for AQA, OCR and Pearson Edexcel",
+          "Stoichiometry practice using balanced equations and mole ratios",
+          "Questions on interpreting observations, measurements and experimental results",
+          "Practice with Cambridge Core or Extended theory questions",
+          "Preparation for Cambridge Paper 5 or Paper 6"
+        ],
+        description: <>An IGCSE Chemistry tutor starts with your child&apos;s syllabus and paper choices so they can practise the questions they&apos;ll actually face. Explore our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>.</>
+      },
+      {
+        title: "2. AS and A-Level Chemistry",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge International AS & A Level Chemistry 9701",
+          "Calculations involving energy changes, rates and equilibrium",
+          "Organic reaction mechanisms and patterns in chemical behaviour",
+          "Past paper practice with feedback on how marks are awarded",
+          "Periodic trends and the properties of elements and compounds",
+          "Practical skills, including data analysis and evaluation of experiments"
+        ],
+        description: <>An A Level Chemistry tutor can help your child see why a reaction happens and show each step of the mechanism. Meet our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "3. IB Diploma Chemistry",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Standard Level (SL) and Higher Level (HL) support",
+          "Practice interpreting unfamiliar data for Paper 1B",
+          "Guidance on research questions, variables and methods",
+          "Feedback on graphs, analysis and evaluation for the Internal Assessment",
+          "Practice identifying patterns in organic reaction mechanisms",
+          "Support with calculations involving moles, energy changes and equilibrium"
+        ],
+        description: <>An IB Chemistry tutor helps your child connect ideas across Structure and Reactivity and plan their own scientific investigation in stages. Learn more with our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a>.</>
+      },
+      {
+        title: "4. MYP Sciences",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Chemistry topics within your child's MYP Sciences course",
+          "Links between atomic structure, bonding and properties",
+          "Patterns in the behaviour of elements and compounds",
+          "Practice explaining observations using scientific terms",
+          "Guidance on how teachers assess work against MYP criteria",
+          "Regular feedback on answers and areas for further practice"
+        ],
+        description: "If your child can describe what happened in an experiment but struggles to explain why, lessons can focus on that connection."
+      },
+      {
+        title: "5. AP Chemistry",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Lessons matched to the College Board AP Chemistry course",
+          "Practice with moles, reaction rates and equilibrium",
+          "Questions that combine calculations with chemical reasoning",
+          "Review of difficult topics ahead of the May exam",
+          "Multiple-choice questions on atomic structure and chemical bonding",
+          "Timed practice with free-response questions and mock exams"
+        ],
+        description: <>For the May exam, students work through the Chemistry behind a calculation before practising how to explain their answer in writing. Explore our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutoring Dubai</a> programme for additional support with AP Chemistry and exam preparation.</>
+      }
+    ]
   }
 };
 

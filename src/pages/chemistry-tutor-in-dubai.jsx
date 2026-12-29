@@ -1,27 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import SEO from "@/components/SEO";
 import JsonLd from "@/components/JsonLd";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import ChemistryTutorsChooseApp from '@/components/chemistry-tutoring/choose-app';
-import ChemistryTutorsSubjectSyllabus from '@/components/chemistry-tutoring/SubjectSyllabus';
-import ChemistryTutorsUsps from "@/components/chemistry-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/chemistry-tutoring/Trainers"));
-import ChemistryTutorsIgniteAchievements from '@/components/chemistry-tutoring/IgniteAchievements';
-import ChemistryTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/chemistry-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> ChemistryTutorsInDubai
@@ -73,56 +89,14 @@ const ChemistryTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Chemistry Courses And Boards Do Ignite's Tutors Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's Chemistry tutors in Dubai cover Cambridge IGCSE Chemistry (0620, and the 9-1 graded 0971), GCSE Chemistry (AQA, OCR, Edexcel), Cambridge International AS and A-Level Chemistry (9701), IB Chemistry (SL and HL, plus MYP Sciences), and AP Chemistry from the College Board. Tutoring is matched to the exact board and level your school follows, since paper structures and mark schemes differ across them."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Changed In The New IB Chemistry Syllabus (First Exams 2025)?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The IB Chemistry curriculum has been restructured based on two central themes, Structure and Reactivity, superseding the previous eleven-topic framework. The four option topics (Materials, Biochemistry, Energy, Medicinal Chemistry) were removed, with some content folded into the core. The standalone Paper 3 was removed and its data-analysis element absorbed into Paper 1B. Calculators are now allowed on all papers, and the Internal Assessment remains worth 20%."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Ignite's Tutors Support The IB Chemistry Internal Assessment?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The IB Chemistry Internal Assessment is a scientific investigation worth 20% of the final grade, with a 3,000-word limit. Our tutors help students choose a focused research question, design a safe and valid method, process and graph data correctly, and write the analysis and evaluation against the IB criteria. The most common mark loss is a research question that's too broad or a method that can't produce meaningful data, so we settle both early."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do Sessions Cover Organic, Inorganic, And Physical Chemistry Separately?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Chemistry splits into three branches, and most students are stronger in some than others. Physical chemistry (moles, energetics, equilibrium, kinetics) is where calculation-heavy marks are won or lost. Organic chemistry rewards pattern recognition across reaction mechanisms. Inorganic chemistry covers periodicity, bonding, and the behaviour of elements and compounds. We diagnose which branch is costing marks and weight sessions accordingly rather than teaching all three at one pace."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Private Chemistry Tutoring Sessions In Dubai Available Online Or In Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for working through calculations, mechanisms, and past paper questions. Most chemistry students use both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Should A Student Start Chemistry Tutoring Before Their Board Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Chemistry, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment runs across the course. AP Chemistry students need at least four months before the May exam. Earlier starts let us spread calculation practice, mechanism work, and past papers across the full preparation arc."
-                    }
+            "mainEntity": faqSections.chemistry.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         }
     ];
     // ----------------------------------------------------
@@ -223,49 +197,104 @@ const ChemistryTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('chemistry')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('chemistry')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('chemistry')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('chemistry')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ChemistryTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="What Families Say About Learning at Ignite"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ChemistryTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("chemistry-tutoring")}
+                            title="Who teaches Chemistry at Ignite?"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('chemistry')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('chemistry')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('chemistry')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('chemistry')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ChemistryTutorsIgniteAchievements />
+                        <StartSteps config={getStartStepsData('chemistry')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ChemistryTutorsUsps />
+                        <CourseCentres
+                            title="Where can my child attend Chemistry lessons in Dubai?"
+                            intro="Meet our Chemistry tutors in Dubai at either centre or arrange online lessons. Call +971 58 858 9958 to discuss your child’s course."
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ChemistryTutorsFAQSection {...faqSections.chemistry} />
+                        <FAQSection {...faqSections.chemistry} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="Study guides for your child’s next Chemistry paper" />
                     </section>
                 </LazySection>
 

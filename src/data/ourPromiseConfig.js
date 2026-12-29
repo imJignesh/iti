@@ -1026,6 +1026,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    chemistry: {
+      title: "What can your child expect from <span class=\"highlight\">Chemistry tuition</span>?",
+      mobileTitle: "What can your child expect from <span class=\"highlight\">Chemistry tuition</span>?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Individual attention" width={205} height={134} />,
+          title: "Individual attention",
+          desc: "Your child can pause and ask about any unfamiliar step.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Course planning" width={221} height={134} />,
+          title: "Course planning",
+          desc: "The tutor selects questions that match your child's school syllabus.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Clear explanations" width={221} height={134} />,
+          title: "Clear explanations",
+          desc: "Tutors connect new ideas to topics your child already understands.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Worked examples" width={226} height={134} />,
+          title: "Worked examples",
+          desc: "Students see how each calculation follows from the balanced equation.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Exam practice" width={222} height={134} />,
+          title: "Exam practice",
+          desc: "Past papers help students recognise how examiners phrase different questions.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Personal feedback" width={229} height={134} />,
+          title: "Personal feedback",
+          desc: "Tutors explain where an answer lost marks and suggest improvements.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Progress reviews" width={214} height={134} />,
+          title: "Progress reviews",
+          desc: "Regular checks show which topics still need a little practice.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Flexible lessons" width={221} height={134} />,
+          title: "Flexible lessons",
+          desc: "Families can choose online tuition or attend either Dubai centre.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

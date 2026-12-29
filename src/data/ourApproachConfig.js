@@ -391,6 +391,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    chemistry: {
+      subHeading: "Our teaching approach",
+      title: "How we help your child work through a",
+      highlightText: "Chemistry question",
+      items: [
+        {
+          heading: "Teaching",
+          text: "Your child can use a balanced equation to find the correct mole ratio.",
+        },
+        {
+          heading: "Resources",
+          text: "Past papers give students practice with the calculations their exam board asks for.",
+        },
+        {
+          heading: "Assessment",
+          text: "Tutors can review written answers to see where your child is losing marks.",
+        },
+      ],
+    },
   };
 
   return config[key];
