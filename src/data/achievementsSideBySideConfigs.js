@@ -652,6 +652,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "chemistry tutors in dubai"
   },
+
+  english: {
+    title: "Ignite Training Institute in <highlight>numbers</highlight>",
+    subtitle: "These figures cover students and subjects across Ignite's programmes.",
+    description: "These figures cover students and subjects across Ignite's programmes.",
+    stats: [
+      {
+        number: "12+",
+        title: "Years of experience",
+        description: "Ignite has supported students across international curricula for at least twelve years.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam preparation resources",
+        description: "Students can draw on practice materials across the subjects taught at Ignite.",
+        color: "blue-text"
+      },
+      {
+        number: "7/7",
+        title: "IB scores across subjects",
+        description: "Ignite students have achieved the highest grade in a range of subjects.",
+        color: "blue-text"
+      },
+      {
+        number: "2,600+",
+        title: "Students taught",
+        description: "This figure includes students across all subjects and programmes taught at Ignite.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Book a free demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "english tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

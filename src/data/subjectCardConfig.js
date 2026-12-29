@@ -701,6 +701,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  english: {
+    subHeading: "English skills",
+    title: 'What would your child like <span class="highlight">help with</span>?',
+    subjectRows: [
+      ["Reading comprehension", "Essay planning", "Unseen poetry", "Set texts"],
+      ["Close reading", "Choosing quotations", "Paragraph structure", "Writing for different audiences"],
+      ["Prose", "Drama", "Non-fiction", "Individual Oral"],
+      ["Higher Level Essay", "Past papers", "Timed writing"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "english tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

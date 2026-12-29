@@ -471,29 +471,30 @@ export const subjectPages = {
   },
 
   "english": {
-    title: "ENGLISH TUTORS IN DUBAI <br /> – IB, IGCSE, A-LEVELS, & AP",
-    subtitle: "Success Begins With Good Mentors",
-    description: "Enhance your language skills with Dubai's top English tutors. Our expert mentors offer tailored instruction to improve writing, reading, and analysis across multiple curricula.",
+    eyebrowAboveTitle: true,
+    title: "English tutors in Dubai for stronger essays and closer reading",
+    subtitle: "One-to-one English tuition",
+    description: "Your child can tell you what happens in a novel. Can they explain why the writer chose a particular word? Our English tutors in Dubai help students turn what they notice into a clear argument, one paragraph at a time.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Curriculum Support",
+        text: "IB, GCSE, IGCSE, A Level & AP"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online or in person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road & JLT"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a free English demo",
         href: "/join-free-demo-class",
         ariaLabel: "English Tutors"
       }

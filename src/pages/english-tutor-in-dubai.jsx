@@ -1,27 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import SEO from "@/components/SEO";
 import JsonLd from "@/components/JsonLd";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import EnglishTutorsChooseApp from '@/components/english-tutoring/choose-app';
-import EnglishTutorsSubjectSyllabus from '@/components/english-tutoring/SubjectSyllabus';
-import EnglishTutorsUsps from "@/components/english-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/english-tutoring/Trainers"));
-import EnglishTutorsIgniteAchievements from '@/components/english-tutoring/IgniteAchievements';
-import EnglishTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/english-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> EnglishTutorsInDubai
@@ -34,56 +50,14 @@ const EnglishTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "What English Courses and Boards are Covered by Ignite's Tutors?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's English tutors in Dubai cover Cambridge IGCSE First Language English (0500 / 0990), Literature in English (0475 / 0992), and English as a Second Language (0510 / 0993), Cambridge AS and A-Level English Language (9093) and Literature in English (9695), UK A-Level boards, IB English A (Language and Literature, Literature) and English B, plus AP English Language and AP English Literature."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Is The Difference Between IB English A Language And Literature, And IB English A Literature?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "IB English A has two routes. Language and Literature mixes literary works with non-literary text types (news articles, advertising, political speeches, image-based texts), which is now the more commonly taken course. Literature focuses purely on literary texts: novels, plays, poetry, and short stories. Both run at SL and HL. The right choice depends on whether a student prefers analysing a wider range of text types or going deeper into literary works."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Is The Difference Between AP English Language And AP English Literature?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The College Board runs two distinct AP English courses. AP English Language and Composition focuses on rhetorical analysis of non-fiction prose, argumentation, and synthesis essays using multiple sources. AP English Literature and Composition focuses on prose, poetry, and drama analysis, with a literary-criticism approach. Many US-curriculum students take both, usually AP Language in Grade 11 and AP Literature in Grade 12. We tutor for both exams."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do You Offer Online English Tutoring As Well As In-Person In Dubai?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most English students end up using both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Tutors Help With English Essays And Unseen Text Analysis?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "English marks at every level are won on textual evidence and structured argument. We teach students to read a text closely, identify the technique and purpose, then build a paragraph around the AQA / Cambridge / IB / College Board criteria with a clear point, embedded quotation, analysis, and link back to the argument. Unseen text and unseen poetry work uses past paper material under timed conditions, marked against the actual mark scheme."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Before Exams Should A Student Start English Tutoring?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and GCSE English (First Language, Literature, or ESL), three to six months of weekly sessions before the May/June series is sensible. IB Diploma students benefit from starting early in DP1, since the Individual Oral and Higher Level Essay run across the course. AP English students need at least four months before the May exams. Earlier starts let us spread set-text reading, essay practice, and past papers across the preparation arc."
-                    }
+            "mainEntity": faqSections.english.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         },
         {
             "@context": "https://schema.org",
@@ -438,49 +412,104 @@ const EnglishTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('english')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('english')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('english')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('english')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EnglishTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="What families say about learning at Ignite"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EnglishTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("english-tutoring")}
+                            title="Who will work with your child on their English?"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('english')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('english')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('english')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('english')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EnglishTutorsIgniteAchievements />
+                        <StartSteps config={getStartStepsData('english')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EnglishTutorsUsps />
+                        <CourseCentres
+                            title="Where to find our English tutors in Dubai"
+                            intro="Choose the centre that fits your school run, or book a one-to-one lesson online."
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <EnglishTutorsFAQSection {...faqSections.english} />
+                        <FAQSection {...faqSections.english} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="English revision guides for your child" />
                     </section>
                 </LazySection>
 

@@ -561,6 +561,33 @@ export const whatWeOfferData = {
         description: "Interpret titration results and identify possible sources of experimental error."
       }
     ]
+  },
+  "english": {
+    subHeading: "Support throughout the course",
+    heading: "From the first reading to the final paper",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Comprehension",
+        description: "Find the details that answer the question in front of you."
+      },
+      {
+        number: "02",
+        title: "Textual evidence",
+        description: "Choose a quotation that gives your reader a reason to agree."
+      },
+      {
+        number: "03",
+        title: "Essay structure",
+        description: "Arrange your points so each paragraph builds on the previous one."
+      },
+      {
+        number: "04",
+        title: "Exam technique",
+        description: "Practise writing a complete answer within the time the paper allows."
+      }
+    ]
   }
 };
 

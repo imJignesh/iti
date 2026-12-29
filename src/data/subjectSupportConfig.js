@@ -1155,6 +1155,72 @@ export const subjectSupportConfig = {
         description: <>For the May exam, students work through the Chemistry behind a calculation before practising how to explain their answer in writing. Explore our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutoring Dubai</a> programme for additional support with AP Chemistry and exam preparation.</>
       }
     ]
+  },
+  english: {
+    subHeading: "English courses",
+    heading: "Which English course is your child taking?",
+    accordionItems: [
+      {
+        title: "GCSE and IGCSE English",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Reading comprehension and textual analysis",
+          "Creative and directed writing practice",
+          "Poetry, prose and drama analysis",
+          "Past papers and exam techniques"
+        ],
+        description: "An IGCSE English tutor can work on comprehension, writing or literature, depending on the papers your child takes. For GCSE, share the exam board and set texts so the tutor can focus on the right questions."
+      },
+      {
+        title: "AS and A-Level English",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Language analysis and audience awareness",
+          "Literary interpretation and critical thinking",
+          "Essay planning and argument development",
+          "Unseen text and poetry analysis"
+        ],
+        description: <>An A Level English tutor can help your child explore how a writer adapts language for an audience or develop an interpretation of a literary work. See how our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a> support students across subjects.</>
+      },
+      {
+        title: "IB MYP and Diploma English",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "MYP reading and writing development",
+          "Literary and non-literary text analysis",
+          "Individual Oral preparation and practice",
+          "Higher Level Essay writing guidance"
+        ],
+        description: <>In the MYP, students practise explaining what they notice as they read. For the Diploma, our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a> support English A and English B. For IB Language and Literature, students explore how literary works and everyday texts, such as adverts, communicate ideas.</>
+      },
+      {
+        title: "AP English Language and AP English Literature",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Rhetorical analysis of non-fiction texts",
+          "Argumentative and synthesis essay writing",
+          "Poetry, fiction and drama interpretation",
+          "Timed essay and exam practice"
+        ],
+        description: <>Does your child need to build an argument from several sources or interpret a poem? These tasks belong to different AP courses. Explore both options in our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutoring Dubai</a> programme.</>
+      },
+      {
+        title: "ACT English and UCAT Preparation",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "ACT grammar and punctuation practice",
+          "Sentence structure and language precision",
+          "ACT English exam preparation strategies",
+          "UCAT verbal reasoning and comprehension"
+        ],
+        description: <>Students read passages and decide which edits make the writing clearer. Our <a href="/act-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>ACT tutors in Dubai</a> help them practise choosing words, correcting punctuation and improving sentence structure under time pressure. Ignite also offers UCAT English support. Mention the UCAT when you enquire so the team can direct you to the right tutor.</>
+      }
+    ]
   }
 };
 

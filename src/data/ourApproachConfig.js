@@ -410,6 +410,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    english: {
+      subHeading: "Our approach",
+      title: "What happens in an",
+      highlightText: "English lesson?",
+      items: [
+        {
+          heading: "Close reading",
+          text: "Read a short passage together and pick out the words that matter.",
+        },
+        {
+          heading: "Essay writing",
+          text: "Build a paragraph around one idea and support it with a quotation.",
+        },
+        {
+          heading: "Exam practice",
+          text: "Answer a timed question and see where the mark scheme awards credit.",
+        },
+      ],
+    },
   };
 
   return config[key];

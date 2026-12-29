@@ -874,6 +874,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  english: {
+    subHeading: "Planning your child’s tuition",
+    title: "When should your child start English tuition?",
+    description:
+      "The best time depends on what’s coming up at school. A first essay, a new set text or a mock paper can give you a useful starting point.",
+    items: [
+      {
+        period: "During the IB MYP",
+        title: "Reading beyond the plot",
+        description:
+          "Ask your child which words helped them picture a character or understand their feelings.",
+      },
+      {
+        period: "When a set text begins",
+        title: "Choosing quotations",
+        description:
+          "Start collecting short quotations and note what each reveals about a character or theme.",
+      },
+      {
+        period: "After a marked essay",
+        title: "Making sense of feedback",
+        description:
+          "Look for comments that come up repeatedly and practise revising one paragraph at home.",
+      },
+      {
+        period: "3–6 months before GCSE or IGCSE exams",
+        title: "Weekly exam practice",
+        description:
+          "Allow time for weekly lessons covering comprehension, essay planning and practice with past papers.",
+      },
+      {
+        period: "Early in IB Diploma Year 1",
+        title: "Preparing for assessments",
+        description:
+          "Start preparing for the Individual Oral and, where applicable, the IB Higher Level Essay.",
+      },
+      {
+        period: "At least four months before AP exams",
+        title: "Timed writing practice",
+        description:
+          "Work backwards from the May exams to make room for regular timed writing practice.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1356,6 +1400,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  english: {
+    subHeading: "Getting started",
+    title: "Book English tuition in three steps",
+    ctaText: "Request a free English class",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Request a free demo",
+        text: "Tell us your child’s year group, school and the English course they follow.",
+      },
+      {
+        number: "02",
+        title: "Pick a learning format",
+        text: "Choose online lessons or visit our English tutors in Dubai at either centre.",
+      },
+      {
+        number: "03",
+        title: "Choose a starting point",
+        text: "Share a recent essay or exam question your child found difficult at school.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1567,6 +1634,16 @@ export const courseGalleryConfig = {
     description:
       "See where students work through questions with their tutors at Ignite.",
     dialogLabel: "Chemistry classrooms photo gallery",
+    images: courseGalleryImages,
+  },
+  english: {
+    id: "english-gallery",
+    subHeading: "Inside Ignite",
+    titlePrefix: "A look inside our",
+    titleHighlight: "English classes",
+    description:
+      "See where your child can sit down with a tutor to read a passage, plan an essay or work through a past paper.",
+    dialogLabel: "English classes photo gallery",
     images: courseGalleryImages,
   },
 };

@@ -1080,6 +1080,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    english: {
+      title: "What can your child do with the <span class=\"highlight\">feedback</span> they receive?",
+      mobileTitle: "What can your child do with the <span class=\"highlight\">feedback</span> they receive?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Follow the narrator" width={205} height={134} />,
+          title: "Follow the narrator",
+          desc: "Spot when a narrator's account differs from what the other characters say.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Develop an interpretation" width={221} height={134} />,
+          title: "Develop an interpretation",
+          desc: "Explain how a character's actions challenge the first impression they gave you.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Use evidence" width={221} height={134} />,
+          title: "Use evidence",
+          desc: "Weave a short quotation into a sentence without losing the main point.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Recognise purpose" width={226} height={134} />,
+          title: "Recognise purpose",
+          desc: "Explain why a speech and a newspaper report sound different in tone.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Stay on topic" width={222} height={134} />,
+          title: "Stay on topic",
+          desc: "Remove sentences that retell the story without answering the question being asked.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Discuss a text" width={229} height={134} />,
+          title: "Discuss a text",
+          desc: "Talk through an interpretation and respond to questions about the writer's choices.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Revise a paragraph" width={214} height={134} />,
+          title: "Revise a paragraph",
+          desc: "Replace a vague comment with a precise explanation of the writer's meaning.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Edit for clarity" width={221} height={134} />,
+          title: "Edit for clarity",
+          desc: "Read a sentence aloud and rewrite any part that sounds unnecessarily complicated.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

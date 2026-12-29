@@ -876,34 +876,58 @@ export const faqSections = {
   },
 
   "english": {
-    "subHeading": "FAQS",
-    "title": "Your Questions About <highlight> English</highlight> Tutoring In Dubai Answered",
-    "description": "Learn how Ignite’s expert English tutors help improve fluency, writing, & exam performance.",
+    "subHeading": "Frequently asked questions",
+    "title": "What parents ask before booking <highlight>English</highlight> tuition",
+    "description": "Here's how to choose a tutor, find the right course and decide what to bring to the first lesson.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "What English Courses & Boards Are Covered By Ignite's Tutors?",
-        "answer": "Ignite's English tutors in Dubai cover Cambridge IGCSE First Language English (0500 / 0990), Literature in English (0475 / 0992), and English as a Second Language (0510 / 0993), Cambridge AS and A-Level English Language (9093) and Literature in English (9695), UK A-Level boards, IB English A (Language and Literature, Literature) and English B, plus AP English Language and AP English Literature."
+        "question": "How do I choose a private English tutor in Dubai?",
+        "answer": "Start with a piece of work your child found difficult. If they understood the passage but lost marks explaining it, ask the tutor to show how they would work through that answer during a free demo."
       },
       {
-        "question": "What Is The Difference Between IB English A Language And Literature, And IB English A Literature?",
-        "answer": "IB English A has two routes. Language and Literature mixes literary works with non-literary text types (news articles, advertising, political speeches, image-based texts), which is now the more commonly taken course. Literature focuses purely on literary texts: novels, plays, poetry, and short stories. Both run at SL and HL. The right choice depends on whether a student prefers analysing a wider range of text types or going deeper into literary works."
+        "question": "Does my child need help with English Language or English Literature?",
+        "answer": "Look at the task on their last paper. Writing for a particular audience or answering comprehension questions usually points to Language. If the difficulty is explaining a character, theme or poem from a set text, start with Literature."
       },
       {
-        "question": "What Is The Difference Between AP English Language And AP English Literature?",
-        "answer": "The College Board runs two distinct AP English courses. AP English Language and Composition focuses on rhetorical analysis of non-fiction prose, argumentation, and synthesis essays using multiple sources. AP English Literature and Composition focuses on prose, poetry, and drama analysis, with a literary-criticism approach. Many US-curriculum students take both, usually AP Language in Grade 11 and AP Literature in Grade 12. We tutor for both exams."
+        "question": "Can a GCSE English tutor use my child's school texts?",
+        "answer": "Yes. Share the titles of the books, plays or poems your child is studying, along with their exam board. The tutor can then work on relevant passages and exam questions."
       },
       {
-        "question": "Do You Offer Online English Tutoring As Well As In-Person In Dubai?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online English tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through texts, essay planning, and past paper questions step by step. Most students searching for an English tutor near me end up using both formats across the year."
+        "question": "What do Cambridge 0500 and 0475 mean?",
+        "answer": "Cambridge IGCSE First Language English (0500) focuses on reading and writing. Cambridge IGCSE Literature in English (0475) asks students to interpret literary works. If both appear on your child's timetable, bring a recent question from each course."
       },
       {
-        "question": "How Do Tutors Help With English Essays And Unseen Text Analysis?",
-        "answer": "English marks at every level are won on textual evidence and structured argument. We teach students to read a text closely, identify the technique and purpose, then build a paragraph around the AQA / Cambridge / IB / College Board criteria with a clear point, embedded quotation, analysis, and link back to the argument. Unseen text and unseen poetry work uses past paper material under timed conditions, marked against the actual mark scheme."
+        "question": "Does every Edexcel English student complete coursework?",
+        "answer": "No. For International GCSE English Language A, one route includes coursework and the other uses exams only. Check which route your child's school follows before choosing practice papers."
       },
       {
-        "question": "How Soon Before Exams Should A Student Start English Tutoring?",
-        "answer": "For IGCSE and GCSE English (First Language, Literature, or ESL), three to six months of weekly sessions before the May/June series is sensible. IB Diploma students benefit from starting early in DP1, since the Individual Oral and Higher Level Essay run across the course. AP English students need at least four months before the May exams. Earlier starts let us spread set-text reading, essay practice, and past papers across the preparation arc."
+        "question": "What does \"more analysis needed\" mean in an essay?",
+        "answer": "Your child may have identified a technique without explaining its effect. If they spot repetition in a speech, for example, the next step is to explain what the speaker wants the audience to remember."
+      },
+      {
+        "question": "How do students approach a poem they've never seen?",
+        "answer": "They start by asking who is speaking and what changes as the poem unfolds. They then choose words that support their interpretation and practise writing about them under timed conditions."
+      },
+      {
+        "question": "What's the difference between the two IB English A courses?",
+        "answer": "Language and Literature pairs literary works with texts such as adverts, articles and speeches. Literature focuses on works such as novels, plays and poetry. Both courses are available at Standard Level and Higher Level."
+      },
+      {
+        "question": "Can an IB English tutor help with the Individual Oral?",
+        "answer": "Yes. Students can practise explaining their interpretation aloud and referring to specific details in a text. Starting early in the Diploma gives them time to develop these skills alongside their written work."
+      },
+      {
+        "question": "Which AP English course covers argument and synthesis essays?",
+        "answer": "AP English Language and Composition covers both. Students use material from several sources to develop an argument. AP English Literature and Composition focuses on interpreting fiction, poetry and drama."
+      },
+      {
+        "question": "How do online English lessons work?",
+        "answer": "The tutor shares the screen so your child can follow the same passage, essay plan or past paper question. Online lessons are one-to-one and follow the same structure as lessons at our Dubai centres."
+      },
+      {
+        "question": "What should we bring to a free demo class?",
+        "answer": "A recent marked essay is a useful starting point. If you don't have one, bring a reading passage, a poem or a question your child would like to discuss."
       }
     ]
   },
