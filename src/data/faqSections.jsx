@@ -663,34 +663,58 @@ export const faqSections = {
   },
 
   "biology": {
-    "subHeading": "FAQS",
-    "title": "Everything You Need To Know About <br /> <highlight> Biology</highlight> Tutoring",
-    "description": "Here are some of the most common questions about our Biology tutoring services.",
+    "subHeading": "Frequently Asked Questions",
+    "title": "Choosing a <highlight>Biology</highlight> Tutor for Your Child",
+    "description": "Here's what parents often want to know about lessons, practical work and exam preparation.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Which Biology Courses Do Ignite's Biology Tutors In Dubai Cover?",
-        "answer": "Ignite's Biology tutors in Dubai cover Cambridge IGCSE Biology (0610), GCSE Biology (AQA, OCR, Edexcel), Cambridge International AS and A-Level Biology (9700), UK A-Level Biology boards, IB Biology (SL and HL, plus MYP Sciences), and AP Biology from the College Board. Most students join us between Year 7 and Year 13, or Grades 11 to 12. Tutoring is matched to the exact board and level your school follows."
+        "question": "Which courses do your Biology tutors in Dubai cover?",
+        "answer": "We teach Cambridge IGCSE, GCSE, AS and A-Level Biology, IB MYP Sciences, IB Diploma Biology and AP Biology. If you're unsure which course your child takes, look for the exam board and course code on their school syllabus."
       },
       {
-        "question": "What Modifications Were Made to the Updated IB Biology Syllabus (First Examinations 2025)?",
-        "answer": "The IB Biology course was significantly redesigned, with first exams in May 2025. Content is now organised around four themes (Unity and Diversity, Form and Function, Interaction and Interdependence, Continuity and Change) rather than numbered topics. Paper 3 has been removed, so students now sit only Paper 1 and Paper 2. The optional topics were folded into the core, and the Internal Assessment remains worth 20%."
+        "question": "How do I choose a Biology tutor near me?",
+        "answer": "Start with your child's course, then consider the journey after school. We offer lessons near Emirates Towers Metro Station and in JLT. A free demo gives your child a chance to see how the tutor explains a topic."
       },
       {
-        "question": "How Do Ignite's Tutors Support The IB Biology Internal Assessment?",
-        "answer": "The IB Biology Internal Assessment is an individual investigation worth 20% of the final grade, completed in around 10 hours of class time. Our tutors support students through choosing a focused research question, designing a valid method, processing data, and writing the analysis and evaluation against the IB criteria. The most common mark loss is a research question that's too broad, so we narrow it early before any data is collected."
+        "question": "Can an online Biology tutor help my child with diagrams and graphs?",
+        "answer": "Yes. In one-to-one online lessons, the tutor shares their screen so your child can follow a diagram, read a graph or review a past paper with them. The same teaching team runs our online and in-centre lessons."
       },
       {
-        "question": "Are Private Biology Tutoring Sessions In Dubai Available Online Or In Person?",
-        "answer": "Both. We run in-centre sessions at our two Dubai locations (DIFC and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for diagrams, data questions, and past paper review. Most students searching for a biology tutor near me use both formats across the year, switching to online during heavy exam weeks."
+        "question": "My child knows the topic but loses marks. How can a tutor help?",
+        "answer": "A tutor can review an answer alongside the mark scheme. For example, if a question asks why a result changed, describing the change alone may leave out the explanation needed for full marks."
       },
       {
-        "question": "Which Biology Topics Do Students Most Often Need Help With?",
-        "answer": "The topics students struggle with most are genetics and inheritance, cell biology and biochemistry, human physiology, and ecology. Genetics tends to cause problems because it combines abstract concepts with problem-solving, while physiology has a heavy volume of interlinked detail. There are also numerous requests for assistance with questions related to data analysis and graph interpretation, which now hold considerable importance in IB, IGCSE, A-Level, and AP examinations."
+        "question": "Does my child need to sit a separate IGCSE Biology practical exam?",
+        "answer": "It depends on the board. Cambridge 0610 students take either a practical test or a written alternative. Pearson Edexcel 4BI1 assesses practical skills within the two written papers."
       },
       {
-        "question": "How Soon Should A Student Start Biology Tutoring Before Their Board Exams?",
-        "answer": "For IGCSE and A-Level Biology, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment investigation runs across the course. AP Biology students need at least four months before the May AP exam window. Earlier starts let us spread practical work, past papers, and data-question practice across the full preparation arc."
+        "question": "How much help can an IB Biology tutor give with the Internal Assessment?",
+        "answer": "The investigation is the student's own work and counts for 20% of the final Biology grade. Tutors can help students focus their question, think through a method and understand how to evaluate their findings."
+      },
+      {
+        "question": "Can I find a Biology and Chemistry tutor at Ignite?",
+        "answer": "Yes. Several tutors on our team teach both subjects. Mention both courses when booking your demo so we can discuss a suitable match. You can also explore our Chemistry tutors in Dubai."
+      },
+      {
+        "question": "Is three months enough to prepare for Biology exams?",
+        "answer": "For IGCSE and A-Level Biology, we usually recommend three to six months of weekly tuition before the May or June exams. If your child has three months, a recent paper can help identify which topics and question types deserve the most time."
+      },
+      {
+        "question": "Can my child try a lesson before we decide?",
+        "answer": "Yes. Book a free Biology demo class and tell us which course your child follows. You can bring a question from a recent lesson to see how the tutor explains it."
+      },
+      {
+        "question": "Which topics should my child revise first?",
+        "answer": "Start with questions your child found difficult in a recent test. For instance, if they can define inheritance but struggle to predict an outcome, practise genetics problems together before revisiting definitions."
+      },
+      {
+        "question": "Does IB Diploma Biology still have a Paper 3?",
+        "answer": "No. Since the first exams under the revised syllabus in 2025, both Standard Level and Higher Level students sit Paper 1 and Paper 2. The individual investigation is assessed separately."
+      },
+      {
+        "question": "Can we switch to online lessons during exam weeks?",
+        "answer": "Yes. Students can combine centre visits with online lessons during the year. The same teaching team follows the same lesson structure in both formats."
       }
     ]
   },

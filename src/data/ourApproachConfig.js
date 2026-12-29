@@ -372,6 +372,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    biology: {
+      subHeading: "How We Teach",
+      title: "How We Help Students Make Sense of",
+      highlightText: "Biology",
+      items: [
+        {
+          heading: "Training",
+          text: "Tutors use diagrams to explain complex processes one step at a time.",
+        },
+        {
+          heading: "Resources",
+          text: "Students revisit difficult topics with study materials matched to their course.",
+        },
+        {
+          heading: "Testing",
+          text: "Past paper reviews show students where they lost marks and why.",
+        },
+      ],
+    },
   };
 
   return config[key];

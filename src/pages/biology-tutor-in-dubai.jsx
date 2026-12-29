@@ -1,26 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import BiologyTutorsChooseApp from '@/components/biology-tutoring/choose-app';
-import BiologyTutorsSubjectSyllabus from '@/components/biology-tutoring/SubjectSyllabus';
-import BiologyTutorsUsps from "@/components/biology-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/biology-tutoring/Trainers"));
-import BiologyTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/biology-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> BiologyTutorsInDubai
@@ -72,56 +89,14 @@ const BiologyTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Biology Courses Do Ignite's Biology Tutors In Dubai Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's Biology tutors in Dubai cover Cambridge IGCSE Biology (0610), GCSE Biology (AQA, OCR, Edexcel), Cambridge International AS and A-Level Biology (9700), UK A-Level Biology boards, IB Biology (SL and HL, plus MYP Sciences), and AP Biology from the College Board. Most students join us between Year 7 and Year 13, or Grades 11 to 12. Tutoring is matched to the exact board and level your school follows."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What Modifications Were Made to the Updated IB Biology Syllabus (First Examinations 2025)?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The IB Biology course was significantly redesigned, with first exams in May 2025. Content is now organised around four themes (Unity and Diversity, Form and Function, Interaction and Interdependence, Continuity and Change) rather than numbered topics. Paper 3 has been removed, so students now sit only Paper 1 and Paper 2. The optional topics were folded into the core, and the Internal Assessment remains worth 20%."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Ignite's Tutors Support The IB Biology Internal Assessment?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The IB Biology Internal Assessment is an individual investigation worth 20% of the final grade, completed in around 10 hours of class time. Our tutors support students through choosing a focused research question, designing a valid method, processing data, and writing the analysis and evaluation against the IB criteria. The most common mark loss is a research question that's too broad, so we narrow it early before any data is collected."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Are Private Biology Tutoring Sessions In Dubai Available Online Or In Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-centre sessions at our two Dubai locations (Sheikh Zayed Road and JLT), plus one-to-one online sessions for students across the wider UAE or with packed schedules. Online sessions use the same tutors and lesson structure as in-centre ones, with screen-sharing for diagrams, data questions, and past paper review. Most biology students use both formats across the year, switching to online during heavy exam weeks."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Which Biology Topics Do Students Most Often Need Help With?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The topics students struggle with most are genetics and inheritance, cell biology and biochemistry, human physiology, and ecology. Genetics tends to cause problems because it combines abstract concepts with problem-solving, while physiology has a heavy volume of interlinked detail. There are also numerous requests for assistance with questions related to data analysis and graph interpretation, which now hold considerable importance in IB, IGCSE, A-Level, and AP examinations."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Should A Student Start Biology Tutoring Before Their Board Exams?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Biology, three to six months of weekly sessions before the May/June series is the sensible window. IB Diploma students benefit most from starting early in DP1, since the Internal Assessment investigation runs across the course. AP Biology students need at least four months before the May AP exam window. Earlier starts let us spread practical work, past papers, and data-question practice across the full preparation arc."
-                    }
+            "mainEntity": faqSections.biology.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         }
     ];
     // ----------------------------------------------------
@@ -223,43 +198,104 @@ const BiologyTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('biology')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('biology')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('biology')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('biology')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BiologyTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="What Families Say About Ignite Training Institute"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BiologyTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("biology-tutoring")}
+                            title="Meet Our Biology Tutors in Dubai"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('biology')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('biology')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('biology')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('biology')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BiologyTutorsUsps />
+                        <StartSteps config={getStartStepsData('biology')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <BiologyTutorsFAQSection {...faqSections.biology} />
+                        <CourseCentres
+                            title="Our Biology Tuition Centres in Dubai"
+                            intro="Choose the centre that works best for your school run. To ask about in-person Biology lessons, call +971 58 858 9958."
+                        />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <FAQSection {...faqSections.biology} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="Biology Revision Guides for Students and Parents" />
                     </section>
                 </LazySection>
 

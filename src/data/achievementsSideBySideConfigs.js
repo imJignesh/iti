@@ -580,6 +580,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "accounting tutors in dubai"
   },
+
+  biology: {
+    title: "Ignite Training Institute in <highlight>Numbers</highlight>",
+    subtitle: "These figures cover Ignite's wider teaching experience, resources and student achievements across subjects.",
+    description: "These figures cover Ignite's wider teaching experience, resources and student achievements across subjects.",
+    stats: [
+      {
+        number: "12+",
+        title: "Years of Experience",
+        description: "Ignite has at least 12 years of experience supporting students across international curricula.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Preparation Resources",
+        description: "Students use worksheets, practice questions and past papers to prepare for exams.",
+        color: "blue-text"
+      },
+      {
+        number: "A*",
+        title: "Grades Across Subjects",
+        description: "Ignite students have achieved A* grades in a range of A-Level subjects.",
+        color: "blue-text"
+      },
+      {
+        number: "2,600+",
+        title: "Students Taught",
+        description: "Ignite has taught at least 2,600 students across its programmes.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Book a Free Demo Class",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "biology tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

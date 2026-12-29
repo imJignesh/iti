@@ -1018,6 +1018,67 @@ export const subjectSupportConfig = {
         description: "Students practise writing answers the way their exam board wants to see them. A Financial Accounting tutor can spot mistakes in their calculations or layout, explain how marks are given and help them revise the areas that need work."
       }
     ]
+  },
+  biology: {
+    subHeading: "Biology Courses",
+    heading: "Find the Biology Course Your Child Studies at School",
+    accordionItems: [
+      {
+        title: "1. IGCSE and GCSE Biology",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge IGCSE Biology 0610 and Pearson Edexcel International GCSE Biology",
+          "GCSE support for AQA, OCR and Edexcel",
+          "Practice with diagrams, practical questions and mark schemes"
+        ],
+        description: <>An IGCSE Biology tutor can help your child recognise what a question asks. For example, &ldquo;describe&rdquo; calls for the pattern in a graph, while &ldquo;explain&rdquo; asks for the Biology behind it. Meet our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a>.</>
+      },
+      {
+        title: "2. AS and A-Level Biology",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge International AS & A Level Biology 9700 and UK A-Level support",
+          "Practice interpreting tables, graphs and experimental results",
+          "Feedback on past papers for your child's exam board"
+        ],
+        description: <>Our AS Level Biology tutors help students connect topics such as cell structure and biochemistry. An A Level Biology tutor can then help them apply those ideas to unfamiliar experiments and longer exam questions. Explore tuition with our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a>.</>
+      },
+      {
+        title: "3. IB Middle Years Programme Sciences",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Biology topics within MYP Sciences",
+          "Clear explanations of scientific vocabulary",
+          "Practice interpreting observations and results"
+        ],
+        description: <>In MYP Sciences, students learn to use evidence to explain what they observe. A tutor can help your child read a diagram, pick out relevant details and explain the science in their own words. Meet our <a href="/courses/myp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>MYP tutors in Dubai</a>.</>
+      },
+      {
+        title: "4. IB Diploma Biology",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "IB Biology HL and SL, covering Higher Level and Standard Level",
+          "Paper 1 and Paper 2 practice",
+          "Guidance on research questions, methods, data analysis and evaluation"
+        ],
+        description: <>An IB Biology tutor helps students prepare for written papers and plan their own scientific investigation. Students learn how to turn a broad interest into a question they can investigate. Meet our <a href="/courses/ibdp-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IBDP tutors in Dubai</a>.</>
+      },
+      {
+        title: "5. AP Biology",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Preparation for College Board AP Biology",
+          "Practice with graphs and experimental data",
+          "Review of exam questions and written explanations"
+        ],
+        description: <>Your child may recognise the topic in an AP Biology question but feel unsure which results support their answer. Tutors help students select the relevant evidence and explain how it supports a conclusion. Explore our <a href="/advanced-placements-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>AP tutoring Dubai</a> programme for subject-specific exam preparation.</>
+      }
+    ]
   }
 };
 

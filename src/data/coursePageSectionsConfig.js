@@ -786,6 +786,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  biology: {
+    subHeading: "Biology Study Planner",
+    title: "When Should Your Child Start Biology Tuition?",
+    description:
+      "The right time depends on the course and where your child needs help. Our Biology tutors in Dubai can use a recent test to identify which topics need the most attention. Here’s how we suggest planning for each stage.",
+    items: [
+      {
+        period: "During MYP",
+        title: "Build a Science Foundation",
+        description:
+          "Work through unfamiliar terms and practise explaining what a diagram shows.",
+      },
+      {
+        period: "3–6 months before IGCSE exams",
+        title: "Start Weekly Revision",
+        description:
+          "Leave time for practical questions, past papers and a second look at difficult topics.",
+      },
+      {
+        period: "3–6 months before A-Level exams",
+        title: "Prepare for Exam Papers",
+        description:
+          "Practise linking ideas across topics and interpreting results from unfamiliar experiments.",
+      },
+      {
+        period: "Early in IB Diploma Year 1",
+        title: "Plan the Investigation",
+        description:
+          "Start narrowing down a research question before collecting data for the Internal Assessment.",
+      },
+      {
+        period: "At least 4 months before the May AP exam",
+        title: "Begin AP Biology Practice",
+        description:
+          "Give your child time to work through data questions and review their answers.",
+      },
+      {
+        period: "After a practice paper",
+        title: "Decide What to Revisit",
+        description:
+          "Check whether lost marks came from a gap in knowledge or a misread question.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1222,6 +1266,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  biology: {
+    subHeading: "Getting Started",
+    title: "Start Biology Tuition in Three Steps",
+    ctaText: "Book My Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a free demo class with one of our Biology tutors in Dubai",
+        text: "Tell us your child’s grade, school and Biology course so we can match them with a tutor.",
+      },
+      {
+        number: "02",
+        title: "Identify the difficult areas",
+        text: "Discuss a recent test or a topic your child finds difficult. The tutor can help pinpoint where they need support.",
+      },
+      {
+        number: "03",
+        title: "Begin regular lessons",
+        text: "Choose online or in-person tuition and follow a study plan based on your child’s course and learning goals.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1413,6 +1480,16 @@ export const courseGalleryConfig = {
     description:
       "See the learning spaces, teaching sessions and study resources available to students at Ignite.",
     dialogLabel: "Accounting tutoring centres photo gallery",
+    images: courseGalleryImages,
+  },
+  biology: {
+    id: "biology-gallery",
+    subHeading: "Inside Ignite",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Dubai Centres",
+    description:
+      "See where students meet their tutors, work through questions and study between lessons.",
+    dialogLabel: "Biology tutoring centres photo gallery",
     images: courseGalleryImages,
   },
 };

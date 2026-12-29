@@ -507,6 +507,33 @@ export const whatWeOfferData = {
         description: "Let's talk about which subjects make sense if your child likes accounting, finance, business or economics."
       }
     ]
+  },
+  "biology": {
+    subHeading: "Study Guidance",
+    heading: "What Should Your Child Work On Next?",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Course requirements",
+        description: "Identify which topics and papers your child needs to prepare for."
+      },
+      {
+        number: "02",
+        title: "Revision priorities",
+        description: "Use recent answers to choose which topics to work on first."
+      },
+      {
+        number: "03",
+        title: "Practical skills",
+        description: "Review how to plan experiments and explain what the results mean."
+      },
+      {
+        number: "04",
+        title: "Exam technique",
+        description: "Learn how to match each answer to the question being asked."
+      }
+    ]
   }
 };
 

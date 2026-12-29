@@ -972,6 +972,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    biology: {
+      title: "What Will Your Child Get from <span class=\"highlight\">Biology Tuition</span>?",
+      mobileTitle: "What Will Your Child Get from <span class=\"highlight\">Biology Tuition</span>?",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Subject expertise" width={205} height={134} />,
+          title: "Subject expertise",
+          desc: "Ask a Biology specialist about the part of a topic that feels unclear.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Clear explanations" width={221} height={134} />,
+          title: "Clear explanations",
+          desc: "Follow a process from one step to the next using diagrams.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Individual attention" width={221} height={134} />,
+          title: "Individual attention",
+          desc: "Spend more time on the questions your child finds hardest.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Flexible lessons" width={226} height={134} />,
+          title: "Flexible lessons",
+          desc: "Choose online or in-person sessions around your child's school commitments.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Course-specific practice" width={222} height={134} />,
+          title: "Course-specific practice",
+          desc: "Work with questions that match the syllabus taught at school.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Practical understanding" width={229} height={134} />,
+          title: "Practical understanding",
+          desc: "Connect what happens in an experiment with the theory behind it.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Exam feedback" width={214} height={134} />,
+          title: "Exam feedback",
+          desc: "Compare answers with mark schemes to see where marks were missed.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress reviews" width={221} height={134} />,
+          title: "Progress reviews",
+          desc: "Track which skills have improved and which still need practice.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

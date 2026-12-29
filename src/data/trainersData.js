@@ -63,8 +63,8 @@ export const trainersData = {
     { name: "RUSTHA", img: "/images/team/rustha.webp", subtitle: "Biology", experience: "3+ YEARS", color: "green" },
     { name: "IPSITA", img: "/images/team/ipsita.webp", subtitle: "Biology", experience: "7+ YEARS", color: "blue" },
     { name: "FREEZY", img: "/images/team/freezy.webp", subtitle: "Biology", experience: "4+ YEARS", color: "green" },
-    { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Biology", experience: "9+ YEARS", color: "blue" },
     { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology", experience: "6+ YEARS", color: "green" },
+    { name: "DR. HAYA", img: "/images/team/dr-haya-placeholder.png", subtitle: "Biology", experience: "9+ YEARS", color: "blue" },
   ],
   "business-tutoring": [
     { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Business", experience: "10+ YEARS", color: "blue" },

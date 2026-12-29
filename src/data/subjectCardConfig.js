@@ -657,6 +657,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  biology: {
+    subHeading: "Inside a Biology Lesson",
+    title: 'Which <span class="highlight">Biology</span> Topics Can We Help With?',
+    subjectRows: [
+      ["Cell biology", "Genetics", "Inheritance", "Ecology"],
+      ["Biochemistry", "Human physiology", "Osmosis", "Diffusion"],
+      ["Active transport", "Enzymes", "Photosynthesis", "Practical skills"],
+      ["Graph interpretation", "Data analysis", "Experimental design"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "biology tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

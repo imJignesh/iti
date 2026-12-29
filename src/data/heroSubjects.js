@@ -317,29 +317,30 @@ export const subjectPages = {
   },
 
   "biology": {
-    title: "Biology Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Success Begins With Good Mentors",
-    description: "Excel in Biology with Dubai's top tutors. Our expert mentors simplify complex biological concepts and help you master the subject with clarity and confidence.",
+    eyebrowAboveTitle: true,
+    title: "Biology Tutors in Dubai for IGCSE, GCSE, A-Level, IB and AP",
+    subtitle: "Personalised Biology Tuition",
+    description: "Help your child understand difficult Biology topics, develop practical skills and prepare for exams with personalised tuition matched to their curriculum and exam board.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Tuition Format",
+        text: "One-to-one tuition"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online or in person"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Sheikh Zayed Road and JLT"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Book a Free Biology Class",
         href: "/join-free-demo-class",
         ariaLabel: "Biology Tutors"
       }
