@@ -64,7 +64,7 @@ const FrenchTutorsInDubai = ({ headerHeight }) => {
                     "name": "Do You Offer Online French Tutoring As Well As In-Person In Dubai?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most students searching for a French tutor near me end up using both formats across the year."
+                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online French tutoring for students across the wider UAE or with packed schedules. Virtual sessions employ the same instructors and framework as in-person sessions, utilizing screen-sharing to facilitate text analysis, spoken practice, and review of previous examination questions. Most French students end up using both formats across the year."
                     }
                 },
                 {

@@ -383,7 +383,7 @@ const SpanishTutorsInDubai = ({ headerHeight }) => {
                     <section data-scroll-section>
                         <CourseCentres
                             title="Learn Spanish Close to Home or School"
-                            intro="Searching for Spanish classes near me? Visit either centre."
+                            intro="Looking for Spanish classes in Dubai? Visit either centre."
                         />
                     </section>
                 </LazySection>

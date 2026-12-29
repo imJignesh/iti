@@ -24,12 +24,12 @@ const trainersData = [
   },
 ];
 
-export default function GmbTutors() {
+export default function GmbTutors({ location = "JLT Dubai" }) {
   return (
     <Trainers
       trainers={trainersData}
       subHeading="OUR TUTORS"
-      title={<>Meet the Private Tutors in <span className="trainersHighlight">JLT Dubai</span> Behind Our Lessons</>}
+      title={<>Meet the Private Tutors in <span className="trainersHighlight">{location}</span> Behind Our Lessons</>}
     />
   );
 }

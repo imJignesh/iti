@@ -30,9 +30,9 @@ const faqEntries = [
     answer: "Both work well. It depends on how your child likes to learn. In-person classes suit students who focus better face to face. Online classes save travel time and fit busy school days. Ignite offers both, and you can switch if your needs change. Our tutors use the same plan and resources in both ways of learning.",
   },
   {
-    question: "Do you have tuition centres near me?",
-    answer: "If you live or work near Sheikh Zayed Road or Jumeirah Lakes Towers, our centres are close to you. Our Sheikh Zayed Road centre is at Al Moosa Tower 1, near Emirates Towers Metro. Our JLT centre is at Tiffany Tower, Level 11, Cluster W. If you live in another area, our online classes work from home.",
-    renderAnswer: () => <>If you live or work near Sheikh Zayed Road or Jumeirah Lakes Towers, our centres are close to you. Our Sheikh Zayed Road centre is at Al Moosa Tower 1, near Emirates Towers Metro. Our <a href="/tutors-in-jlt-dubai">JLT centre</a> is at Tiffany Tower, Level 11, Cluster W. If you live in another area, our online classes work from home.</>,
+    question: "Where are your tuition centres in Dubai?",
+    answer: "We have two tuition centres in Dubai. Our Sheikh Zayed Road centre is at Al Moosa Tower 1, near Emirates Towers Metro. Our JLT centre is at Tiffany Tower, Level 11, Cluster W. Students can visit whichever centre is closer to home or school. If you live in another area, our online classes work from home.",
+    renderAnswer: () => <>We have two tuition centres in Dubai. Our Sheikh Zayed Road centre is at Al Moosa Tower 1, near Emirates Towers Metro. Our <a href="/tutors-in-jlt-dubai">JLT centre</a> is at Tiffany Tower, Level 11, Cluster W. Students can visit whichever centre is closer to home or school. If you live in another area, our online classes work from home.</>,
   },
   {
     question: "Do you offer a free demo class?",
