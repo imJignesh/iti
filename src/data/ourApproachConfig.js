@@ -353,6 +353,25 @@ export const getOurApproachData = (key) => {
         },
       ],
     },
+    accounting: {
+      subHeading: "OUR APPROACH",
+      title: "How Our Accounting Tutors in Dubai Help",
+      highlightText: "Students Learn",
+      items: [
+        {
+          heading: "Training",
+          text: "Work through accounting principles and calculations with an experienced subject tutor.",
+        },
+        {
+          heading: "Resources",
+          text: "Practise with syllabus-specific notes, worksheets and past examination questions.",
+        },
+        {
+          heading: "Testing",
+          text: "Check understanding, identify recurring mistakes and improve exam technique through assessments.",
+        },
+      ],
+    },
   };
 
   return config[key];

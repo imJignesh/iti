@@ -1,27 +1,43 @@
 import LazySection from "@/components/LazySection";
 import dynamic from "next/dynamic";
 import Head from "next/head";
-// 1. Import the reusable schema component
 import JsonLd from "@/components/JsonLd";
 import SEO from "@/components/SEO";
-// Assuming shared components are kept in their original path
 const MarqueeBanner = dynamic(() => import('@/components/shared/MarqueeBanner'));
 import { getMarqueeData } from '@/data/marqueeConfig';
-import ReviewsSection from '@/components/english-tutoring/ReviewsSection';
-// import Hero from '@/components/home/Hero';
-
-// Updated imports to new duplicated components (assuming a new folder for components)
 import Accordion from '@/components/shared/Accordion';
 import { accordionSections } from '@/data/accordionSections';
 import InfoCardLeft from '@/components/shared/InfoCardLeft';
 import InfoCardForm from '@/components/shared/InfoCardForm';
 import { subjectPages, subjectFormConfigs } from '@/data/heroSubjects';
-import AccountingTutorsChooseApp from '@/components/accounting-tutoring/choose-app';
-import AccountingTutorsSubjectSyllabus from '@/components/accounting-tutoring/SubjectSyllabus';
-import AccountingTutorsUsps from "@/components/accounting-tutoring/Usps";
-const Trainers = dynamic(() => import("@/components/accounting-tutoring/Trainers"));
-import AccountingTutorsIgniteAchievements from '@/components/accounting-tutoring/IgniteAchievements';
-import AccountingTutorsFAQSection from '@/components/shared/FaqSection';
+import OurApproach from '@/components/shared/OurApproach';
+import { getOurApproachData } from '@/data/ourApproachConfig';
+const YearPlanner = dynamic(() => import('@/components/shared/YearPlanner'));
+import SubjectSupport from '@/components/shared/SubjectSupport';
+import { getSubjectSupportData } from '@/data/subjectSupportConfig';
+import SubjectCard from '@/components/shared/SubjectCard';
+import { getSubjectCardData } from '@/data/subjectCardConfig';
+const BoardsAndStructure = dynamic(() => import('@/components/accounting-tutoring/BoardsAndStructure'));
+import ReviewsSection from '@/components/shared/ReviewsSection';
+import { getReviewsData } from '@/data/reviewsData';
+const Trainers = dynamic(() => import('@/components/shared/Trainers'));
+import { getTrainersData } from '@/data/trainersData';
+import CourseGallery from '@/components/shared/CourseGallery';
+import WhatWeOfferSection from '@/components/shared/WhatWeOfferSection';
+import { getWhatWeOfferData } from '@/data/whatWeOfferConfig';
+import IgniteAchievementsSideBySide from '@/components/shared/IgniteAchievementsSideBySide';
+import { getSideBySideConfig } from '@/data/achievementsSideBySideConfigs';
+import OurPromise from '@/components/shared/OurPromise';
+import { getOurPromiseData } from '@/data/ourPromiseConfig';
+import StartSteps from '@/components/shared/StartSteps';
+import CourseCentres from '@/components/shared/CourseCentres';
+import {
+    getCourseGalleryData,
+    getStartStepsData,
+    getYearPlannerData,
+} from '@/data/coursePageSectionsConfig';
+import SharedBlog from '@/components/SharedBlog';
+import FAQSection from '@/components/shared/FaqSection';
 import { faqSections } from '@/data/faqSections';
 //comment
 // Renamed main component: SubjectTutoring -> AccountingTutorsInDubai
@@ -73,56 +89,14 @@ const AccountingTutorsInDubai = ({ headerHeight }) => {
         {
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Which Accounting Courses And Boards Do Ignite's Tutors Cover?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ignite's accounting tutors in Dubai cover Cambridge IGCSE Accounting (0452, and the 9-1 graded 0985), Edexcel International GCSE Accounting, Cambridge International AS and A-Level Accounting (9706), and Edexcel International A Level Accounting (WAC11 and WAC12). We also support IB Diploma students with the Finance and Accounts unit of Business Management, and accounting fundamentals within the new AP Business with Personal Finance course launching in 2026."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Does The IB Diploma Offer A Standalone Accounting Course?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No, it does not. IB Group 3 (Individuals and Societies) has ten subjects, and Accounting is not one of them. Accounting content sits inside IB Business Management as Unit 3 (Finance and Accounts), covering final accounts, ratio analysis, cash flow, sources of finance, and investment appraisal. Many IB students still need tutoring on this material, which we provide as Business Management support rather than a separate IB Accounting course."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is There An AP Accounting Course?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "There is no standalone AP Accounting course either. The closest fit is the new AP Business with Personal Finance, launching nationally for the 2026 to 2027 school year as part of AP Career Kickstart, which covers accounting as one of five core disciplines alongside entrepreneurship, marketing, finance, and management. Our AP tutors support students on the accounting content within that course, including financial statements and basic analysis."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Do You Offer Online Accounting Tutoring As Well As In-Person?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Both. We run in-person sessions at our two Dubai centres (Sheikh Zayed Road and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many students searching for an accounting tutor near me end up using both formats across the year."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Do Tutors Help With The Calculation-Heavy Parts Of Accounting?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Accounting marks are won on accuracy and presentation, not just final answers. Our tutors drill the double-entry logic first, since most calculation errors trace back to a misapplied debit or credit. We then build the format discipline that mark schemes reward: correct headings, dates, narrations, and balance carrying-forward. Past paper questions are marked against the actual board mark scheme so students see exactly where method marks are being lost."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How Soon Before Exams Should A Student Start Accounting Tutoring?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For IGCSE and A-Level Accounting, three to six months of weekly sessions before the May/June series is the sensible window. Accounting is cumulative, so foundation gaps from earlier in the course quietly break later topics, which is why earlier starts work better. Students taking the IB Business Management Finance and Accounts unit benefit from starting at the beginning of DP1, since the material carries through to the Internal Assessment."
-                    }
+            "mainEntity": faqSections.accounting.faqData.map(({ question, answer }) => ({
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": answer
                 }
-            ]
+            }))
         }
     ];
     // ----------------------------------------------------
@@ -223,49 +197,104 @@ const AccountingTutorsInDubai = ({ headerHeight }) => {
 
                 <LazySection>
                     <section data-scroll-section>
+                        <OurApproach config={getOurApproachData('accounting')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <YearPlanner config={getYearPlannerData('accounting')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectSupport config={getSubjectSupportData('accounting')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SubjectCard config={getSubjectCardData('accounting')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <BoardsAndStructure />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
                         <MarqueeBanner config={getMarqueeData('standard')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <AccountingTutorsChooseApp />
+                        <ReviewsSection
+                            testimonials={getReviewsData("homeCopy")}
+                            title="What Families Say About Learning at Ignite"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <AccountingTutorsSubjectSyllabus />
+                        <Trainers
+                            trainers={getTrainersData("accounting-tutoring")}
+                            title="Learn With an Experienced Accounting Tutor"
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <ReviewsSection />
+                        <CourseGallery config={getCourseGalleryData('accounting')} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <WhatWeOfferSection config={getWhatWeOfferData('accounting')} />
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <IgniteAchievementsSideBySide config={getSideBySideConfig('accounting')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <Trainers />
+                        <OurPromise config={getOurPromiseData('accounting')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <AccountingTutorsIgniteAchievements />
+                        <StartSteps config={getStartStepsData('accounting')} />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <AccountingTutorsUsps />
+                        <CourseCentres
+                            title="Find Our Accounting Tutors in Dubai"
+                            intro="If you have been searching for &quot;accounting tutors near me&quot;, you can access face-to-face lessons at either of our Dubai centres or choose online tutoring."
+                        />
                     </section>
                 </LazySection>
 
                 <LazySection>
                     <section data-scroll-section>
-                        <AccountingTutorsFAQSection {...faqSections.accounting} />
+                        <FAQSection {...faqSections.accounting} />
+                    </section>
+                </LazySection>
+
+                <LazySection>
+                    <section data-scroll-section>
+                        <SharedBlog title="Useful Reading for Accounting Students and Parents" />
                     </section>
                 </LazySection>
 

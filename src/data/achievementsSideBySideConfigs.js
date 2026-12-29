@@ -544,6 +544,42 @@ export const sideBySideConfigs = {
     backgroundImage: "/assets/Rectangle125.webp",
     altText: "business studies tutors in dubai"
   },
+
+  accounting: {
+    title: "How We Have <highlight>Helped Students Improve</highlight>",
+    subtitle: "We've spent years teaching different subjects, preparing students for exams and helping them individually.",
+    description: "We've spent years teaching different subjects, preparing students for exams and helping them individually.",
+    stats: [
+      {
+        number: "10+",
+        title: "Years of Experience",
+        description: "We've helped students following international curricula.",
+        color: "teal-text"
+      },
+      {
+        number: "1K+",
+        title: "Exam Preparation Resources",
+        description: "Study material to help you revise and practise.",
+        color: "blue-text"
+      },
+      {
+        number: "A*",
+        title: "Grades Across A Level Subjects",
+        description: "Subject-wise exam preparation that supports good grades.",
+        color: "blue-text"
+      },
+      {
+        number: "2K+",
+        title: "Student Success Stories",
+        description: "Students we've guided based on their needs.",
+        color: "teal-text"
+      }
+    ],
+    buttonText: "Get a Free Demo",
+    buttonLink: "/join-free-demo-class",
+    backgroundImage: "/assets/Rectangle125.webp",
+    altText: "accounting tutors in dubai"
+  },
 };
 
 export const getSideBySideConfig = (pageKey) => {

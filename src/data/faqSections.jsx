@@ -623,29 +623,41 @@ export const faqSections = {
 
   "accounting": {
     "subHeading": "FAQS",
-    "title": "Which Accounting Courses And Boards Do <br /> <highlight> Ignite's</highlight> Tutors Cover?",
-    "description": "Ignite's accounting tutors in Dubai cover Cambridge IGCSE Accounting (0452, and the 9-1 graded 0985), Edexcel International GCSE Accounting, Cambridge International AS and A-Level Accounting (9706), and Edexcel International A Level Accounting (WAC11 and WAC12). We also support IB Diploma students with the Finance and Accounts unit of Business Management, and accounting fundamentals within the new AP Business with Personal Finance course launching in 2026.",
+    "title": "Frequently Asked Questions About <highlight>Accounting</highlight> Tuition",
+    "description": "Find out how our Accounting tutors in Dubai can support your child's syllabus, exam preparation and learning needs.",
     "backgroundImage": "/assets/faqbg.webp",
     "faqData": [
       {
-        "question": "Does The IB Diploma Offer A Standalone Accounting Course?",
-        "answer": "No, it does not. IB Group 3 (Individuals and Societies) has ten subjects, and Accounting is not one of them. Accounting content sits inside IB Business Management as Unit 3 (Finance and Accounts), covering final accounts, ratio analysis, cash flow, sources of finance, and investment appraisal. Many IB students still need tutoring on this material, which we provide as Business Management support rather than a separate IB Accounting course."
+        "question": "Which Accounting exam boards do Ignite's tutors cover?",
+        "answer": "We support Cambridge IGCSE Accounting (0452 and 0985), Pearson Edexcel International GCSE Accounting, Cambridge International AS & A Level Accounting (9706), and Pearson Edexcel International A Level Accounting (WAC11 and WAC12). Tuition is matched to the qualification your child is studying."
       },
       {
-        "question": "Is There An AP Accounting Course?",
-        "answer": "There is no standalone AP Accounting course either. The closest fit is the new AP Business with Personal Finance, launching nationally for the 2026 to 2027 school year as part of AP Career Kickstart, which covers accounting as one of five core disciplines alongside entrepreneurship, marketing, finance, and management. Our AP tutors support students on the accounting content within that course, including financial statements and basic analysis."
+        "question": "Can IGCSE Accounting tutoring help students who struggle with bookkeeping?",
+        "answer": "Yes. If bookkeeping is confusing you, we start again with debits and credits, then look at how you enter transactions in ledgers and draw up a trial balance. Once you get these, preparing and understanding financial statements gets much easier."
       },
       {
-        "question": "Do You Offer Online Accounting Tutoring As Well As In-Person?",
-        "answer": "Both. We run in-person sessions at our two Dubai centres (DIFC and JLT) and one-to-one online accounting tutoring for students across the wider UAE or with packed schedules. Online sessions use the same tutors and structure as in-centre ones, with screen-sharing for working through ledger entries, trial balances, and full statements line by line. Many students searching for an accounting tutor near me end up using both formats across the year."
+        "question": "How is A Level Accounting different from IGCSE Accounting?",
+        "answer": "IGCSE is where you learn the basics, like how to record and report business transactions. In AS and A Level, you study financial and management accounting in more detail, including analysis and decision-making. We match lessons to your level and exam board."
       },
       {
-        "question": "How Do Tutors Help With The Calculation-Heavy Parts Of Accounting?",
-        "answer": "Accounting marks are won on accuracy and presentation, not just final answers. Our tutors drill the double-entry logic first, since most calculation errors trace back to a misapplied debit or credit. We then build the format discipline that mark schemes reward: correct headings, dates, narrations, and balance carrying-forward. Past paper questions are marked against the actual board mark scheme so students see exactly where method marks are being lost."
+        "question": "Do you offer online Accounting tutoring in Dubai?",
+        "answer": "Yes. Students can take live, one-to-one online lessons across the UAE or attend lessons at our Sheikh Zayed Road or JLT centre. Online lessons include screen-sharing to work through accounting entries, calculations and financial statements step by step."
       },
       {
-        "question": "How Soon Before Exams Should A Student Start Accounting Tutoring?",
-        "answer": "For IGCSE and A-Level Accounting, three to six months of weekly sessions before the May/June series is the sensible window. Accounting is cumulative, so foundation gaps from earlier in the course quietly break later topics, which is why earlier starts work better. Students taking the IB Business Management Finance and Accounts unit benefit from starting at the beginning of DP1, since the material carries through to the Internal Assessment."
+        "question": "Can Ignite help if my child needs a finance tutor for IB or AP?",
+        "answer": "Ignite supports the Finance and Accounts unit of IB Diploma Business Management and the Accounting content within AP Business with Personal Finance, introduced for the 2026–27 school year. This support is specific to those curriculum topics, rather than a separate Finance tutoring programme. Neither IB nor AP offers a standalone Accounting course."
+      },
+      {
+        "question": "How do tutors help students prepare for Accounting exams?",
+        "answer": "Students solve exam-style questions and past papers with our tutors, using official mark schemes. So, they get better at calculations and at writing answers properly. We also point out where they're slipping and what to practise."
+      },
+      {
+        "question": "When should my child start Accounting tuition before exams?",
+        "answer": "If your child is preparing for IGCSE or AS & A Level, try to start regular tuition about three to six months before the May/June exams. That gives them time to work on weak areas and practise. And if the basics feel hard, it's better to start even sooner."
+      },
+      {
+        "question": "Can my child try an Accounting lesson before enrolling?",
+        "answer": "Yes, of course! Ignite has a free demo class, so your child can see how we teach and tell us where they need help. You can also ask us about class formats, timings and fees before joining."
       }
     ]
   },

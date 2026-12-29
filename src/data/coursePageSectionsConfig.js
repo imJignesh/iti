@@ -742,6 +742,50 @@ export const yearPlannerConfig = {
       },
     ],
   },
+  accounting: {
+    subHeading: "ACCOUNTING STUDY PLANNER",
+    title: "When to Start Accounting Tuition in Dubai",
+    description:
+      "The best time depends on what your child understands now, their course and upcoming tests. Here's when some extra help can really count.",
+    items: [
+      {
+        period: "01",
+        title: "Beginning of IGCSE",
+        description:
+          "Help them get comfortable with debits, credits and bookkeeping before they start on financial statements.",
+      },
+      {
+        period: "02",
+        title: "After School Assessments",
+        description:
+          "Go through recent test mistakes together and go over the topics still tripping them up.",
+      },
+      {
+        period: "03",
+        title: "Before Starting AS Level",
+        description:
+          "Brush up on main IGCSE ideas and get ready for tougher sixth form questions.",
+      },
+      {
+        period: "04",
+        title: "During AS & A Level",
+        description:
+          "Stay on top of the syllabus and get better at calculations as lessons get harder.",
+      },
+      {
+        period: "05",
+        title: "Three to Six Months Before Finals",
+        description:
+          "Set aside time to revise topics, try past papers and get feedback before final exams.",
+      },
+      {
+        period: "06",
+        title: "Before a Resit",
+        description:
+          "Focus on the questions and accounting methods that caused marks to be lost previously.",
+      },
+    ],
+  },
 };
 
 export const startStepsConfig = {
@@ -1155,6 +1199,29 @@ export const startStepsConfig = {
       },
     ],
   },
+  accounting: {
+    subHeading: "HOW TO BEGIN",
+    title: "Start Accounting Tuition in Three Easy Steps",
+    ctaText: "Book Your Free Demo",
+    ctaHref: "/join-free-demo-class",
+    steps: [
+      {
+        number: "01",
+        title: "Book a Free Demo",
+        text: "Meet the tutor, say where your child is struggling and try a lesson.",
+      },
+      {
+        number: "02",
+        title: "Find the Gaps",
+        text: "A diagnostic test shows which topics and question types need more work.",
+      },
+      {
+        number: "03",
+        title: "Start Personalised Tuition",
+        text: "Your child then follows a plan that suits their syllabus, pace and exam goals.",
+      },
+    ],
+  },
 };
 
 export const courseGalleryConfig = {
@@ -1336,6 +1403,16 @@ export const courseGalleryConfig = {
     description:
       "See how our students learn with experienced tutors, talk through the topics they find hard and get ready for their exams with support that suits each of them.",
     dialogLabel: "Business Studies class photo gallery",
+    images: courseGalleryImages,
+  },
+  accounting: {
+    id: "accounting-gallery",
+    subHeading: "LIFE AT IGNITE",
+    titlePrefix: "A Look Inside Our",
+    titleHighlight: "Dubai Tutoring Centres",
+    description:
+      "See the learning spaces, teaching sessions and study resources available to students at Ignite.",
+    dialogLabel: "Accounting tutoring centres photo gallery",
     images: courseGalleryImages,
   },
 };

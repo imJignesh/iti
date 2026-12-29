@@ -21,7 +21,7 @@ export const trainersData = {
     { name: "DEEPAK", img: "/images/team/deepak.webp", subtitle: "Physics & Maths", experience: "13+ YEARS", color: "green" },
   ],
   "accounting-tutoring": [
-    { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Accounting", experience: "10+ YEARS", color: "green" },
+    { name: "MASAB", img: "/images/team/masab-placeholder.png", subtitle: "Mathematics & Accounting", experience: "10+ YEARS", color: "green" },
   ],
   ap: [
     { name: "SHWETHA", img: "/images/team/shwetha.webp", subtitle: "Biology & Chemistry", experience: "6+ YEARS", color: "green" },

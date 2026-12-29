@@ -286,29 +286,30 @@ export const subjectPages = {
   },
 
   "accounting": {
-    title: "Accounting Tutors In Dubai <br /> – IB, IGCSE, A-Levels, & AP",
-    subtitle: "Success Begins With Good Mentors",
-    description: "Master the art of numbers with Dubai's top Accounting tutors. Our expert mentors provide detailed guidance and a deep understanding of financial principles, helping you achieve academic excellence.",
+    eyebrowAboveTitle: true,
+    title: "Accounting Tutors in Dubai for IGCSE & A Level",
+    subtitle: "PERSONALISED ACCOUNTING TUITION",
+    description: "When your child understands why each entry is made, Accounting becomes much easier to follow. At Ignite Training Institute, our tutors help students build that understanding, work through challenging calculations and prepare for their school assessments and final exams. Lessons follow their specific syllabus and learning needs.",
     infoRow: [
       {
         icon: "/assets/checkmark-tall.webp",
-        iconAlt: "Grade Support",
-        text: "Assured Grade <br /> Improvement"
+        iconAlt: "Qualification Support",
+        text: "IGCSE, AS & A Level Support"
       },
       {
         icon: "/assets/person.webp",
         iconAlt: "Learning Mode",
-        text: "Online <br /> & In-Person"
+        text: "Online & In-Person Lessons"
       },
       {
         icon: "/assets/location.webp",
         iconAlt: "Location",
-        text: "Dubai <br /> (DIFC, JLT)"
+        text: "Dubai (Sheikh Zayed Road & JLT)"
       }
     ],
     buttons: [
       {
-        text: "Get A Free Demo",
+        text: "Get a Free Demo",
         href: "/join-free-demo-class",
         ariaLabel: "Accounting Tutors"
       }

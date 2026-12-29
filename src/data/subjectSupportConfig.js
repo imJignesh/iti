@@ -952,6 +952,72 @@ export const subjectSupportConfig = {
         description: "If you're taking AP Business with Personal Finance, we can help you with entrepreneurship, marketing, accounting, business management and money matters. In lessons, students work on understanding what's in the course and using it in real business situations."
       }
     ]
+  },
+  accounting: {
+    subHeading: "ACCOUNTING COURSES",
+    heading: "Find the Right Accounting Tuition for Your Child",
+    accordionItems: [
+      {
+        title: "IGCSE Accounting Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.3) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Support for both Cambridge IGCSE and Pearson Edexcel International GCSE",
+          "Double-entry bookkeeping, ledgers and the trial balance",
+          "Depreciation, year-end adjustments and how to use ratios",
+          "Questions for your exam board and past paper practice"
+        ],
+        description: <>An IGCSE Accounting tutor helps students understand how business transactions are recorded, checked and turned into financial statements. Lessons build the foundations needed to approach both classroom work and examinations independently. From 2027, the new Cambridge IGCSE syllabus adds ethical issues, technology and sustainability, updates accounting ratios and has a longer multiple-choice paper. See our <a href="/courses/igcse-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>IGCSE tutors in Dubai</a> for help with other subjects.</>
+      },
+      {
+        title: "AS & A Level Accounting Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.5) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Cambridge International AS & A Level and Pearson Edexcel IAL support",
+          "Financial statements and interpretation of accounting information",
+          "Costing and management accounting, according to the syllabus",
+          "Exam-style questions and mark scheme review"
+        ],
+        description: <>An A Level Accounting tutor helps students use financial and management accounting concepts in harder questions. In lessons, we fill knowledge gaps and work on the accuracy, presentation and reasoning that exam answers need. Explore our <a href="/courses/a-level-tutors-in-dubai" style={{ textDecoration: "underline", color: "inherit" }}>A Level tutors in Dubai</a> for support across other sixth-form subjects.</>
+      },
+      {
+        title: "Personalised One-to-One Accounting Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.7) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "A diagnostic test to find the gaps in learning",
+          "Lesson plans made for each student, with flexible timings",
+          "Step-by-step help with the tricky questions",
+          "Regular tests and feedback"
+        ],
+        description: "Every student gets stuck on different topics. So in one-to-one lessons, the tutor works on what your child needs, whether that's going back over missed concepts, explaining a new method or changing the pace."
+      },
+      {
+        title: "Online Accounting Tuition",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 0.9) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Live one-to-one tutoring anywhere in the UAE",
+          "Ledger entries and calculations explained as you go",
+          "Study material and practice questions that match the syllabus",
+          "Flexible timings for students with packed schedules"
+        ],
+        description: "Our online Accounting tutor uses screen-sharing to go through entries, calculations and full accounts with students. These live one-to-one lessons cover the subject just like our in-centre classes do, but they're easier to fit around school."
+      },
+      {
+        title: "Accounting Exam Preparation & Revision",
+        bg: "linear-gradient(269.48deg,rgba(231, 246, 255, 1) 2.74%,rgba(163, 202, 245, 0.3) 93.4%)",
+        mobileBg: "linear-gradient(135deg, #E3F2FD, #BBDEFB)",
+        highlights: [
+          "Topic-wise revision and past examination papers",
+          "Practice in setting out workings and accounts correctly",
+          "Mark scheme-based feedback and correction of errors",
+          "Mock exams and time-management techniques"
+        ],
+        description: "Students practise writing answers the way their exam board wants to see them. A Financial Accounting tutor can spot mistakes in their calculations or layout, explain how marks are given and help them revise the areas that need work."
+      }
+    ]
   }
 };
 

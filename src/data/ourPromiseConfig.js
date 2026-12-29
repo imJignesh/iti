@@ -918,6 +918,60 @@ export const getOurPromiseData = (key) => {
         },
       ],
     },
+    accounting: {
+      title: "What Students Gain From Our <span class=\"highlight\">Accounting Tutors</span> in Dubai",
+      mobileTitle: "What Students Gain From Our <span class=\"highlight\">Accounting Tutors</span> in Dubai",
+      uspItems: [
+        {
+          number: "01",
+          icon: <img src="/assets/01.webp" alt="Subject Expertise" width={205} height={134} />,
+          title: "Subject Expertise",
+          desc: "An experienced subject tutor helps students understand why accounting methods work.",
+        },
+        {
+          number: "02",
+          icon: <img src="/assets/02.webp" alt="Practical Learning" width={221} height={134} />,
+          title: "Practical Learning",
+          desc: "Students use accounting rules on business transactions, records and realistic examples.",
+        },
+        {
+          number: "03",
+          icon: <img src="/assets/03.webp" alt="Exam Technique" width={221} height={134} />,
+          title: "Exam Technique",
+          desc: "Students learn to lay out workings, label entries and answer exams correctly.",
+        },
+        {
+          number: "04",
+          icon: <img src="/assets/04.webp" alt="Clear Explanations" width={226} height={134} />,
+          title: "Clear Explanations",
+          desc: "Tough topics get split into small steps before students try harder problems.",
+        },
+        {
+          number: "05",
+          icon: <img src="/assets/05.webp" alt="Flexible Tuition" width={222} height={134} />,
+          title: "Flexible Tuition",
+          desc: "Go online or meet face-to-face, whichever fits around school and other plans.",
+        },
+        {
+          number: "06",
+          icon: <img src="/assets/06.webp" alt="Personalised Lessons" width={229} height={134} />,
+          title: "Personalised Lessons",
+          desc: "If an accounting topic feels tricky, your child can take their time with it.",
+        },
+        {
+          number: "07",
+          icon: <img src="/assets/07.webp" alt="Greater Confidence" width={214} height={134} />,
+          title: "Greater Confidence",
+          desc: "With help, familiar questions and good feedback, they start working alone.",
+        },
+        {
+          number: "08",
+          icon: <img src="/assets/08.webp" alt="Progress Tracking" width={221} height={134} />,
+          title: "Progress Tracking",
+          desc: "We go through tests and repeat mistakes to see what needs work.",
+        },
+      ],
+    },
   };
 
   return config[key] || config.tutors;

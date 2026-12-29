@@ -635,6 +635,28 @@ export const subjectCardConfig = {
     bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
     hideRightDecoration: true,
   },
+  accounting: {
+    subHeading: "ACCOUNTING TOPICS WE COVER",
+    title: 'Get Comfortable With the <span class="highlight">Accounting</span> Topics That Really Matter',
+    subjectRows: [
+      ["Accounting Fundamentals", "Accounting Equation", "Double-Entry Bookkeeping", "Journals & Ledgers"],
+      ["Trial Balance", "Bank Reconciliation", "Control Accounts", "Correction of Errors"],
+      ["Depreciation", "Accruals & Prepayments", "Financial Statements", "Profitability & Liquidity Ratios"],
+      ["Inventory Valuation", "Cost & Management Accounting", "Budgeting", "Investment Appraisal"],
+    ],
+    titleTag: "h2",
+    bubbleTag: "div",
+    bubblePadding: "11px 24px",
+    bubblePadding1199: "10px 20px",
+    bubblePaddingMobile: "0.5rem 1rem",
+    altText: "accounting tutors in dubai",
+    background: "url(/images/subject-bg.webp) center / cover no-repeat",
+    innerPadding: "55px 45px",
+    gridMaxWidth: "1400px",
+    rowGap: "15px",
+    bubbleFontSize: "clamp(16px, 1.05vw, 22px)",
+    hideRightDecoration: true,
+  },
 };
 
 export const getSubjectCardData = (key) => subjectCardConfig[key];

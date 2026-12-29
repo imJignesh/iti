@@ -480,6 +480,33 @@ export const whatWeOfferData = {
         description: "Use assessment feedback to decide which topics need more revision time."
       }
     ]
+  },
+  "accounting": {
+    subHeading: "BEYOND THE LESSONS",
+    heading: "Helping Students Plan What to Study Next",
+    fullHeading: true,
+    steps: [
+      {
+        number: "01",
+        title: "Curriculum Guidance",
+        description: "See how the Accounting qualifications differ, and pick the syllabus that fits your child's study plans."
+      },
+      {
+        number: "02",
+        title: "Subject Choices",
+        description: "Find out how Accounting works with other commerce subjects and which combinations would suit further study."
+      },
+      {
+        number: "03",
+        title: "IGCSE to A Level",
+        description: "Get ready for sixth form by building the accounting basics your child will need at a higher level."
+      },
+      {
+        number: "04",
+        title: "Future Study Pathways",
+        description: "Let's talk about which subjects make sense if your child likes accounting, finance, business or economics."
+      }
+    ]
   }
 };
 
