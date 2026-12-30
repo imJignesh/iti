@@ -25,7 +25,7 @@ const gmbFaqs = [
   { question: "Where is your JLT tuition centre, and when is it open?", answer: "Our centre is in Tiffany Tower, Cluster W, on Level 11. The nearest metro station is DMCC Metro, and it is also easy to reach from Dubai Marina and JBR. We are open every day from 9:30 am to 9 pm. Use the map on this page for live directions." },
   { question: "Do your tutors teach at home in JLT, or only at the centre?", answer: "Lessons take place at our Tiffany Tower centre in JLT or live online with the same tutors. Many students use a mix of both." },
   { question: "Which curricula and exams do your tutors in JLT Dubai teach?", answer: "We teach IB (Diploma and MYP), IGCSE and GCSE, A-Levels, AP and the ACT. We also support homeschooled students and private candidates. Tutors teach to your child's exam board, such as Cambridge CAIE, Pearson Edexcel, AQA, IBO or College Board." },
-  { question: "Which subjects can my child study at the JLT centre?", answer: "Maths, Physics, Chemistry, Biology, Computer Science, Economics, English, Business Studies, Accounting, Psychology, French and Spanish. If you are unsure which subject to start with, our maths tutor in Dubai page is a good place to begin." },
+  { question: "Which subjects can my child study at the JLT centre?", answer: "Maths, Physics, Chemistry, Biology, Computer Science, Economics, English, Business Studies, Accounting, Psychology, French and Spanish. If you are unsure which subject to start with, Maths is a good place to begin. See how our maths tutors in Dubai teach." },
   { question: "Which year groups do you teach?", answer: "Our lessons are for students from Grade 6 to Year 13, across IB, IGCSE and GCSE, A-Level and AP. We also support ACT preparation and homeschooled students." },
   { question: "How do I book a free demo class at the JLT centre?", answer: "Fill in the demo form on this page and choose your course, or call or message us on WhatsApp at +971 58 858 9958. Tell us your child's curriculum, subject and year, and we will confirm a time at the centre or online. You can book a free demo class at any time." },
   { question: "What happens in the free demo class?", answer: "The tutor runs a short level check to see which topics your child understands and where they lose marks. If your child feels nervous about a new tutor, the demo is a low-pressure way to meet one first. You then hear what to work on first and which lesson format would suit them. There is no commitment to continue." },
@@ -137,6 +137,12 @@ export default function GmbLandingPage() {
           opacity: 1;
           visibility: visible;
           transform: none;
+        }
+        /* Tutor subjects were 0.7vw (about 10px on a laptop) at 50% opacity; keep them readable on this page only */
+        .gmbLandingPage .trainersSection .trainerCard .trainerSubtitle {
+          font-size: clamp(13px, 0.8vw, 15px);
+          opacity: 0.85;
+          color: #233467;
         }
       `}</style>
     </>
