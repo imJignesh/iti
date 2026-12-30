@@ -1,4 +1,6 @@
-const WP_API_URL = 'https://api.ignitetraininginstitute.com/wp-json/wp/v2'
+import blogList from '@/data/blog/list.json'
+import blogCategories from '@/data/blog/categories.json'
+
 const BASE_URL = 'https://ignitetraininginstitute.com'
 
 const STATIC_ROOT_PAGES = [
@@ -17,34 +19,6 @@ const STATIC_COURSES_PAGES = [
     'a-level-tutors-in-dubai', 'homeschooling-tutors-in-dubai',
     'ibdp-tutors-in-dubai', 'igcse-tutors-in-dubai', 'myp-tutors-in-dubai'
 ];
-
-async function fetchAllWordPressData(endpoint) {
-    let allItems = []
-    let page = 1
-    let morePagesAvailable = true
-
-    while (morePagesAvailable) {
-        try {
-            const res = await fetch(`${WP_API_URL}/${endpoint}?per_page=100&page=${page}&hide_empty=false`)
-            const data = await res.json()
-
-            if (Array.isArray(data) && data.length > 0) {
-                allItems = [...allItems, ...data]
-                if (data.length === 100) {
-                    page++
-                } else {
-                    morePagesAvailable = false
-                }
-            } else {
-                morePagesAvailable = false
-            }
-        } catch (error) {
-            console.error(`Error fetching page ${page}:`, error)
-            morePagesAvailable = false
-        }
-    }
-    return allItems
-}
 
 function generateSiteMap(posts, categories) {
     return `<?xml version="1.0" encoding="UTF-8"?>
@@ -69,33 +43,27 @@ function generateSiteMap(posts, categories) {
            <loc>${BASE_URL}/category/${slug}</loc>
        </url>`).join('')}
 
-     ${posts.map(({ slug, modified_gmt }) => `
+     ${posts.map(({ slug, modified_gmt, date }) => {
+        const lastMod = modified_gmt || date
+        return `
        <url>
            <loc>${BASE_URL}/blog/${slug}</loc>
-           <lastmod>${modified_gmt}+04:00</lastmod>
-       </url>`).join('')}
+           ${lastMod ? `<lastmod>${lastMod}+04:00</lastmod>` : ''}
+       </url>`
+    }).join('')}
    </urlset>`
 }
 
 export async function getServerSideProps({ res }) {
-    try {
-        const [posts, categories] = await Promise.all([
-            fetchAllWordPressData('posts'),
-            fetchAllWordPressData('categories')
-        ])
+    const posts = Array.isArray(blogList?.posts) ? blogList.posts : []
+    const categories = Array.isArray(blogCategories) ? blogCategories : []
+    const sitemap = generateSiteMap(posts, categories)
 
-        const sitemap = generateSiteMap(posts, categories)
-
-        res.setHeader('Content-Type', 'text/xml')
-        // Cache for 1 hour, serve stale for 1 minute while revalidating
-        res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=59')
-        res.write(sitemap)
-        res.end()
-    } catch (e) {
-        console.error(e)
-        res.statusCode = 500
-        res.end()
-    }
+    res.setHeader('Content-Type', 'text/xml')
+    // Cache for 1 hour, serve stale for 1 minute while revalidating
+    res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=59')
+    res.write(sitemap)
+    res.end()
 
     return { props: {} }
 }
