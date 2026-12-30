@@ -83,7 +83,7 @@ function ReviewText({ text, name, subtitle }) {
   );
 }
 
-export default function ReviewsSection({ testimonials = [], title = "" }) {
+export default function ReviewsSection({ testimonials = [], title = "", ratingLabel = "Google Reviews", note = "" }) {
   return (
     <>
       <section className={styles.testimonialSection}>
@@ -144,8 +144,9 @@ export default function ReviewsSection({ testimonials = [], title = "" }) {
             style={{ "--reveal-delay": "0.2s" }}
           >
             <span>4.9 </span>
-            Google Reviews
+            {ratingLabel}
           </p>
+          {note ? <p className={styles.reviewNote} style={{ textAlign: "center", maxWidth: 640, margin: "8px auto 0", fontSize: 16 }}>{note}</p> : null}
 
           <img
             src="/images/star-review.webp"

@@ -12,7 +12,7 @@ const STEPS = [
   {
     title: "Match with a tutor",
     description:
-      "Your child is matched with a tutor who teaches their curriculum and exam board, such as IB, IGCSE, A-Level or AP. You can choose one-to-one lessons or a small group.",
+      "We match your child with a tutor in JLT who teaches their curriculum and exam board, such as IB, IGCSE, A-Level or AP. You can choose one-to-one lessons or a small group.",
   },
   {
     title: "Track progress",
