@@ -31,8 +31,8 @@ export default function GmbHero() {
               <span>Weekday and weekend slots</span>
             </div>
             <div className="heroHighlight">
-              <strong>IB, IGCSE, A-Level and AP tutoring</strong>
-              <span>First class free: Meet the tutor before you commit</span>
+              <strong>IB, IGCSE, A-Level and AP</strong>
+              <span>Students from Grade 6 to Year 13</span>
             </div>
             <div className="heroHighlight">
               <strong>First class free</strong>

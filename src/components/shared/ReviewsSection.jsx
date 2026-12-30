@@ -146,7 +146,7 @@ export default function ReviewsSection({ testimonials = [], title = "", ratingLa
             <span>4.9 </span>
             {ratingLabel}
           </p>
-          {note ? <p className={styles.reviewNote} style={{ textAlign: "center", maxWidth: 640, margin: "8px auto 0", fontSize: 16 }}>{note}</p> : null}
+          {note ? <p className={styles.reviewNote} style={{ position: "relative", zIndex: 1, textAlign: "center", maxWidth: 640, margin: "10px auto 0", padding: "0 20px", fontFamily: "inherit", fontSize: 15, lineHeight: 1.5, color: "#233467" }}>{note}</p> : null}
 
           <img
             src="/images/star-review.webp"

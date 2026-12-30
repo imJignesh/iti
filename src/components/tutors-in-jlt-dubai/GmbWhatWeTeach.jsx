@@ -104,7 +104,7 @@ export default function GmbWhatWeTeach() {
         </div>
 
         <p className="teachNote">
-          Need help with numbers first? Our <a href="/maths-tutor-in-dubai">maths tutor in Dubai</a> page explains how we teach it.
+          Need help with numbers first? See how our <a href="/maths-tutor-in-dubai">maths tutors in Dubai</a> teach.
         </p>
       </div>
 

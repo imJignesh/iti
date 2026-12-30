@@ -286,8 +286,8 @@ export default function GmbFormSection() {
         .fieldGroup input:focus, .fieldGroup select:focus, .fieldGroup textarea:focus { background: #fff; border-color: #00a98f; box-shadow: 0 0 0 3px rgba(0,169,143,.1); }
         .fieldGroup input[aria-invalid="true"], .fieldGroup select[aria-invalid="true"] { border-color: #c66a3d; }
         .fieldError { display: block; margin-top: 5px; color: #a34125; font-size: 11px; font-weight: 600; }
-        .formFooter { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(22,22,100,.1); }
-        .formFooter p { max-width: 390px; margin: 0; color: var(--grey-text); font-size: 12px; line-height: 1.55; opacity: .68; }
+        .formFooter { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(22,22,100,.1); }
+        .formFooter p { max-width: 430px; margin: 0; color: var(--grey-text); font-size: 14px; line-height: 1.5; opacity: .9; }
         .formFooter button { display: inline-flex; min-width: 220px; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 8px 8px 20px; color: var(--blue-color); background: linear-gradient(90deg,var(--green-text),#e7f6ff); border: 0; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
         .formFooter button:disabled { cursor: wait; opacity: .72; }
         .formStatus { margin-top: 16px; padding: 11px 14px; color: #6b2400; background: #ffe29f; border-radius: 11px; font-size: 13px; font-weight: 600; text-align: center; }
