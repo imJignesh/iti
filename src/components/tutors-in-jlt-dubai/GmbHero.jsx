@@ -31,7 +31,7 @@ export default function GmbHero() {
               <span>Weekday and weekend slots</span>
             </div>
             <div className="heroHighlight">
-              <strong>Four curricula: IB, IGCSE, A-Level and AP</strong>
+              <strong>IB, IGCSE, A-Level and AP tutoring</strong>
               <span>First class free: Meet the tutor before you commit</span>
             </div>
             <div className="heroHighlight">
@@ -45,11 +45,10 @@ export default function GmbHero() {
           </div>
 
           <p className="description">
-            If your child is finding Maths, Sciences or exam preparation harder than it should be,
-            our tuition centre in Jumeirah Lake Towers is built for exactly that. Our team of tutors
-            in Dubai works with students from Grade 6 to Year 13, either face to face in Cluster W
-            or live online. We begin with a free demo class, so you can see how the lessons work
-            before paying anything.
+            If your child finds Maths, Sciences or exam preparation harder than it should be, our
+            tutors in JLT Dubai can help. Students from Grade 6 to Year 13 learn face to face at our
+            Tiffany Tower centre in Cluster W, or live online. Start with a free demo class and see
+            how a lesson works before you pay anything.
           </p>
 
           <div className="actions">

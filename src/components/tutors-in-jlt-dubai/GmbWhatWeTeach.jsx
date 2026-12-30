@@ -21,7 +21,7 @@ const CURRICULA = [
   },
   {
     category: "American curriculum", title: "AP and ACT", years: "American curriculum and standardised tests",
-    description: "We help students prepare for College Board AP exams and the ACT, in person or online. ACT lessons cover English, Maths, Reading, Science and the optional Writing section.",
+    description: "We help students prepare for College Board AP exams and the ACT, in person or online. ACT lessons cover English, Maths and Reading, plus the optional Science and Writing sections.",
     links: [{ label: "AP tutoring in Dubai", href: "/advanced-placements-tutors-in-dubai" }],
   },
   {

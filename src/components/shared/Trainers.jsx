@@ -583,7 +583,7 @@ export default function Trainers({ trainers, title, subHeading = "OUR TUTORS" })
                         <div data-color={index % 2 === 0 ? "green" : "blue"} className="trainerCard">
                           <div className="trainerName">{t.name}</div>
                           <div className="trainerImgWrap">
-                            <img src={t.img} alt={t.name} className="trainerImg" width={812} height={1017} loading="lazy" decoding="async" />
+                            <img src={t.img} alt={t.alt || t.name} className="trainerImg" width={812} height={1017} loading="lazy" decoding="async" />
                           </div>
                           <div className="trainerSubtitle">{t.subtitle}</div>
                           <div className="trainerExp">{t.experience}</div>
@@ -621,7 +621,7 @@ export default function Trainers({ trainers, title, subHeading = "OUR TUTORS" })
                       <div data-color={i % 2 === 0 ? "green" : "blue"} className="trainerCard">
                         <div className="trainerName">{t.name}</div>
                         <div className="trainerImgWrap">
-                          <img src={t.img} alt={t.name} className="trainerImg" width={812} height={1017} loading="lazy" decoding="async" />
+                          <img src={t.img} alt={t.alt || t.name} className="trainerImg" width={812} height={1017} loading="lazy" decoding="async" />
                         </div>
                         <div className="trainerSubtitle">{t.subtitle}</div>
                         <div className="trainerExp">{t.experience}</div>

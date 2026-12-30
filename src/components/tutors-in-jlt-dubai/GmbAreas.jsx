@@ -1,7 +1,7 @@
 const AREAS = [
   ["Jumeirah Lake Towers", "Students who live or study in JLT can reach our Tiffany Tower centre in Cluster W without a long journey, so after-school lessons are easy to fit in."],
   ["Dubai Marina and JBR", "Families in the Marina and JBR are a short drive or metro ride from the centre, with DMCC Metro close by."],
-  ["Jumeirah and schools near JLT", "We are open daily until 9 pm, so students from schools near JLT can come straight after school or after their activities."],
+  ["Schools near JLT", "We are open until 9 pm, so students can come straight from school or after their activities. We teach each student's own school syllabus and exam board, whichever school they attend."],
   ["Online or in-person", "If travelling is difficult, students can take lessons online with the same tutors, or mix online and in-person sessions through the term. One-to-one and small-group options are available either way."],
 ];
 
@@ -14,7 +14,7 @@ export default function GmbAreas() {
           <h3 id="jlt-areas-title" className="title">
             Tutors in JLT Dubai for Families Across <span className="highlight">Jumeirah Lake Towers and Nearby</span>
           </h3>
-          <p>Our centre in Jumeirah Lake Towers is a short distance from DMCC Metro, Dubai Marina and the international schools in the area. Here is how students from different neighbourhoods usually reach us.</p>
+          <p>Our Jumeirah Lake Towers tutors teach from a centre close to DMCC Metro, Dubai Marina and the international schools in the area. Here is how students from different neighbourhoods usually reach us.</p>
         </header>
         <ul className="grid">
           {AREAS.map(([name, text]) => (

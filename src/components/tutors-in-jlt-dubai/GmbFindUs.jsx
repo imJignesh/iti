@@ -51,7 +51,7 @@ export default function GmbFindUs() {
             <p className="hoursNote">Hours are listed on our Google Business Profile.</p>
             <p className="metroNote">
               <strong>Nearest metro:</strong> DMCC Metro Station
-              <span>Close to: Dubai Marina, JBR and Jumeirah</span>
+              <span>Close to: Dubai Marina and JBR</span>
             </p>
           </div>
 

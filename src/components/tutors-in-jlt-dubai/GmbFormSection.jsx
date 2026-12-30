@@ -237,7 +237,7 @@ export default function GmbFormSection() {
               </div>
 
               <div className="formFooter">
-                <p>We’ll contact you to confirm the right tutor and a suitable demo slot.</p>
+                <p>We will reply by phone or WhatsApp to confirm the right tutor and a demo time. The demo class is free.</p>
                 <button type="submit" disabled={loading}>
                   <span>{loading ? "Submitting..." : "Book a free demo"}</span>
                   <img src="/assets/rar.webp" alt="" width="36" height="36" aria-hidden="true" />
