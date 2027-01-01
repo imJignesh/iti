@@ -9,8 +9,8 @@ export const pageSchemas = {
         "@type": "AboutPage",
         "@id": "https://ignitetraininginstitute.com/about-us#webpage",
         "url": "https://ignitetraininginstitute.com/about-us",
-        "name": "About Us - Best Training Institute In The UAE",
-        "description": "Ignite Training Institute is the leading training center in the UAE, providing guidance in IB, IGCSE, A-Level, & AP to help students excel academically",
+        "name": "About Ignite Training Institute | Tutoring Centre in Dubai",
+        "description": "Meet Ignite Training Institute, a tutoring centre in Dubai for IB, IGCSE, A-Level and AP. Read our story, meet our founders and see how we support students.",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },
@@ -53,8 +53,8 @@ export const pageSchemas = {
         "@type": "ContactPage",
         "@id": "https://ignitetraininginstitute.com/contact-us#webpage",
         "url": "https://ignitetraininginstitute.com/contact-us",
-        "name": "Contact Us for Experienced Tutors In Dubai",
-        "description": "Get in touch with our academic experts to clearly understand the tutoring process & successfully kickstart your academic journey today!",
+        "name": "Contact Ignite Tutors in Dubai | Sheikh Zayed Road & JLT",
+        "description": "Contact Ignite Training Institute in Dubai. Call, email or WhatsApp us, or visit our Sheikh Zayed Road and JLT centres to ask about tutoring for your child.",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },
@@ -149,8 +149,8 @@ export const pageSchemas = {
         "@type": "WebPage",
         "@id": "https://ignitetraininginstitute.com/career#webpage",
         "url": "https://ignitetraininginstitute.com/career",
-        "name": "Career - Ignite Training Institute l Tutor Jobs In Dubai",
-        "description": "Join Ignite’s team of expert tutors in Dubai. Explore tutoring jobs, growth opportunities & benefits while helping students achieve academic success",
+        "name": "Tutor Jobs in Dubai | Careers at Ignite Training Institute",
+        "description": "Apply for tutor jobs in Dubai at Ignite Training Institute. Teach students in a flexible, supportive environment and send your details through our career form.",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },
@@ -193,8 +193,8 @@ export const pageSchemas = {
         "@type": "WebPage",
         "@id": "https://ignitetraininginstitute.com/join-free-demo-class#webpage",
         "url": "https://ignitetraininginstitute.com/join-free-demo-class",
-        "name": "Free Demo Class At Ignite Training Institute | Join Today",
-        "description": "Experience Ignite’s expert tutoring with a free demo class. Explore IB, IGCSE, A-Levels, AP & more with certified trainers in Dubai, UAE",
+        "name": "Free Demo Class in Dubai for IB, IGCSE and A-Level | Ignite",
+        "description": "Book a free demo class in Dubai with Ignite Training Institute. Try our tutoring for IB, IGCSE, A-Level or AP, in person or online, before you commit to it.",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },
@@ -318,8 +318,8 @@ export const pageSchemas = {
         "@type": "WebPage",
         "@id": "https://ignitetraininginstitute.com/test-series#webpage",
         "url": "https://ignitetraininginstitute.com/test-series",
-        "name": "Test Series | Ignite Training Institute",
-        "description": "Prepare smarter with Ignite's IGCSE, IB, and A-Level test series in Dubai. Practice real exam questions, identify gaps, and improve your scores",
+        "name": "IGCSE, A-Level and IBDP Test Series in Dubai | Ignite",
+        "description": "Join Ignite's test series in Dubai for IGCSE, A-Level and IBDP. Sit curriculum-specific papers, find weak areas early and improve your timing before finals.",
         "isPartOf": {
           "@id": "https://ignitetraininginstitute.com/#website"
         },
@@ -358,7 +358,7 @@ export const pageSchemas = {
         "@id": "https://ignitetraininginstitute.com/test-series#service",
         "name": "Exam test series",
         "serviceType": "Exam test series",
-        "description": "Prepare smarter with Ignite's IGCSE, IB, and A-Level test series in Dubai. Practice real exam questions, identify gaps, and improve your scores",
+        "description": "Join Ignite's test series in Dubai for IGCSE, A-Level and IBDP. Sit curriculum-specific papers, find weak areas early and improve your timing before finals.",
         "url": "https://ignitetraininginstitute.com/test-series",
         "provider": {
           "@id": "https://ignitetraininginstitute.com/#organization"

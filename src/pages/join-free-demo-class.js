@@ -88,8 +88,8 @@ const FreeDemo = ({ headerHeight }) => {
             <JsonLd schema={pageSchemas["join-free-demo-class"]} />
             <SEO
                 loadInnerStyles={true}
-                title="Free Demo Class At Ignite Training Institute | Join Today"
-                description="Experience Ignite’s expert tutoring with a free demo class. Explore IB, IGCSE, A-Levels, AP & more with certified trainers in Dubai, UAE"
+                title="Free Demo Class in Dubai for IB, IGCSE and A-Level | Ignite"
+                description="Book a free demo class in Dubai with Ignite Training Institute. Try our tutoring for IB, IGCSE, A-Level or AP, in person or online, before you commit to it."
                 url="https://ignitetraininginstitute.com/join-free-demo-class"
             />
             <Head>

@@ -19,8 +19,8 @@ const About = ({ headerHeight }) => {
 
   return (
     <>
-      <SEO title="About Us - Best Training Institute In The UAE"
-        description="Ignite Training Institute is the leading training center in the UAE, providing guidance in IB, IGCSE, A-Level, & AP to help students excel academically"
+      <SEO title="About Ignite Training Institute | Tutoring Centre in Dubai"
+        description="Meet Ignite Training Institute, a tutoring centre in Dubai for IB, IGCSE, A-Level and AP. Read our story, meet our founders and see how we support students."
         url="https://ignitetraininginstitute.com/about-us" />
       {/* 2. RENDER the JsonLd component and pass the schema data */}
       <JsonLd schema={pageSchemas["about-us"]} />

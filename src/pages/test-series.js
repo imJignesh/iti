@@ -45,8 +45,8 @@ const TestSeries = ({ headerHeight }) => {
             <JsonLd schema={pageSchemas["test-series"]} />
             <SEO
                 loadInnerStyles={true}
-                title="Test Series | Ignite Training Institute"
-                description="Prepare smarter with Ignite's IGCSE, IB, and A-Level test series in Dubai. Practice real exam questions, identify gaps, and improve your scores"
+                title="IGCSE, A-Level and IBDP Test Series in Dubai | Ignite"
+                description="Join Ignite's test series in Dubai for IGCSE, A-Level and IBDP. Sit curriculum-specific papers, find weak areas early and improve your timing before finals."
                 url="https://ignitetraininginstitute.com/test-series"
             />
 

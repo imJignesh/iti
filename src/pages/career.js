@@ -11,9 +11,9 @@ const act = ({ headerHeight }) => {
   return (
     <>
       <JsonLd schema={pageSchemas["career"]} />
-      <SEO title="Career - Ignite Training Institute l Tutor Jobs In Dubai"
+      <SEO title="Tutor Jobs in Dubai | Careers at Ignite Training Institute"
         url="https://ignitetraininginstitute.com/career"
-        description="Join Ignite’s team of expert tutors in Dubai. Explore tutoring jobs, growth opportunities & benefits while helping students achieve academic success" />
+        description="Apply for tutor jobs in Dubai at Ignite Training Institute. Teach students in a flexible, supportive environment and send your details through our career form." />
       {/* 2. RENDER THE SCHEMA COMPONENT, passing the combined array */}
 
       <div className='overflow-hidden innerpage page-content-padding'>
