@@ -68,6 +68,7 @@ export const trainersData = {
   ],
   "business-tutoring": [
     { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Business", experience: "10+ YEARS", color: "blue" },
+    { name: "BUSHRA", img: "/images/team/bushra-tutor.webp", subtitle: "Business", experience: "5+ YEARS", color: "green" },
   ],
   "chemistry-tutoring": [
     { name: "RUSTHA", img: "/images/team/rustha.webp", subtitle: "Chemistry", experience: "3+ YEARS", color: "green" },
