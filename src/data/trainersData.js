@@ -68,6 +68,7 @@ export const trainersData = {
   ],
   "business-tutoring": [
     { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Business", experience: "10+ YEARS", color: "blue" },
+    { name: "BUSHRA", img: "/images/team/bushra-tutor.webp", subtitle: "Business", experience: "5+ YEARS", color: "green" },
   ],
   "chemistry-tutoring": [
     { name: "RUSTHA", img: "/images/team/rustha.webp", subtitle: "Chemistry", experience: "3+ YEARS", color: "green" },
@@ -80,6 +81,7 @@ export const trainersData = {
   ],
   "economics-tutoring": [
     { name: "HARSHA", img: "/images/team/harsha.webp", subtitle: "Economics & Business", experience: "10+ YEARS", color: "blue" },
+    { name: "BUSHRA", img: "/images/team/bushra-tutor.webp", subtitle: "Economics & Business", experience: "5+ YEARS", color: "green" },
   ],
   "english-tutoring": [
     { name: "ANUJA", img: "/images/team/Anuja.webp", subtitle: "English", experience: "10+ YEARS", color: "green" },
