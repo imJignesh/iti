@@ -38,10 +38,6 @@ export const organizationSchemaNodes = [
         "name": "United Arab Emirates"
       }
     ],
-    "availableLanguage": [
-      "English",
-      "Arabic"
-    ],
     "knowsAbout": [
       "IB Diploma Programme",
       "IB MYP",
@@ -129,10 +125,6 @@ export const organizationSchemaNodes = [
         "name": "United Arab Emirates"
       }
     ],
-    "availableLanguage": [
-      "English",
-      "Arabic"
-    ],
     "sameAs": [
       "https://www.facebook.com/ignitetraininginstitute",
       "https://www.linkedin.com/company/ignite-training-institute",
@@ -204,10 +196,6 @@ export const organizationSchemaNodes = [
         "@type": "Country",
         "name": "United Arab Emirates"
       }
-    ],
-    "availableLanguage": [
-      "English",
-      "Arabic"
     ],
     "sameAs": [
       "https://www.facebook.com/ignitetraininginstitute",
