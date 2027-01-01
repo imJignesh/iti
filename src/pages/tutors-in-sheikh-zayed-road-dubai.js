@@ -120,7 +120,7 @@ export default function GmbLandingPage() {
     <>
       <SEO
         title="Tuition Centre in Sheikh Zayed Road Dubai | Ignite"
-        description="Tuition centre in Sheikh Zayed Road, Dubai, near Emirates Towers Metro. IB, IGCSE, A-Level and AP tutors, in person. Book a free demo class."
+        description="Tuition centre in Sheikh Zayed Road, Dubai, near Emirates Towers Metro. IB, IGCSE, A-Level, AP and ACT tutors, in person. Book your free demo class today."
         url={pageUrl}
       />
       <JsonLd schema={gmbSchema} />

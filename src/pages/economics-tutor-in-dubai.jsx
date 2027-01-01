@@ -110,7 +110,7 @@ const EconomicsTutorsInDubai = ({ headerHeight }) => {
             <SEO
                 loadInnerStyles={true}
                 title="Economics Tutors In Dubai For IB, IGCSE, A-Level, & AP"
-                description="Boost your exam grades with the best Economics tutors in Dubai, specializing in IB, IGCSE, A-Levels, & AP. Get expert guidance now"
+                description="Find an economics tutor in Dubai for IB, IGCSE, A-Level and AP. Build concepts and exam technique at our centres or online. Book a free demo class with Ignite."
                 url="https://ignitetraininginstitute.com/economics-tutor-in-dubai"
             />
             <Head>

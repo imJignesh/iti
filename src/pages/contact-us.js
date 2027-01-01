@@ -163,8 +163,8 @@ const Contact = ({ headerHeight }) => {
     return (
         <>
             <SEO
-                loadInnerStyles={true} title="Contact Us for Experienced Tutors In Dubai"
-                description="Get in touch with our academic experts to clearly understand the tutoring process & successfully kickstart your academic journey today!"
+                loadInnerStyles={true} title="Contact Ignite Tutors in Dubai | Sheikh Zayed Road & JLT"
+                description="Contact Ignite Training Institute in Dubai. Call, email or WhatsApp us, or visit our Sheikh Zayed Road and JLT centres to ask about tutoring for your child."
                 url="https://ignitetraininginstitute.com/contact-us" />
             <Head>
                 <link rel="stylesheet" href="/styles/contact.css" />
